@@ -453,5 +453,25 @@
   "at": "2026-11-30T10:55-05:00",
   "id": "18121489015799758",
   "status": "posted"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "am",
+  "platform": "facebook",
+  "theme": "closing_soon",
+  "at": "2026-11-30T10:55-05:00",
+  "id": "1471999489323697_122113467975546057",
+  "status": "posted",
+  "comment": "failed: (#200) insufficient permissions"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "pm",
+  "platform": "facebook",
+  "theme": "closing_soon",
+  "at": "2026-11-30T10:55-05:00",
+  "id": "122113468047546057",
+  "status": "scheduled",
+  "scheduled_for": "15:00"
  }
 ]
