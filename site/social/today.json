@@ -17,22 +17,6 @@
   "counties": 13,
   "items": [
    {
-    "county": "Brevard",
-    "agency": "Brevard County BOCC",
-    "title": "County Service Complex - Titusville - Building B Roof Replacement",
-    "category": "Construction",
-    "due": "2027-01-07",
-    "url": "https://www.myvendorlink.com/external/bids?a=70"
-   },
-   {
-    "county": "Manatee",
-    "agency": "Lakewood Ranch Inter-District Authority",
-    "title": "Legacy Boulevard Gatehouse Renovation Project",
-    "category": "Construction",
-    "due": "2026-12-16",
-    "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/LEGACY-BOULEVARD-GATEHOUSE-RENOVATION-PROJECT/0000442605?purchasingGroupId=8408751&origin=2"
-   },
-   {
     "county": "Martin",
     "agency": "Martin County BOCC",
     "title": "Tree Pruning, Removal & Stump Grinding",
@@ -41,12 +25,28 @@
     "url": "https://www.demandstar.com/app/limited/bids/558894/details"
    },
    {
-    "county": "Palm Beach",
-    "agency": "Village of Wellington",
-    "title": "WRF East Storage Pond Sediment Removal",
-    "category": "Other",
-    "due": "2026-12-22",
-    "url": "https://www.demandstar.com/app/limited/bids/559075/details"
+    "county": "Okaloosa",
+    "agency": "Okaloosa County BOCC",
+    "title": "Waterside Fishing Pier & Kayak Launch",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/myokaloosa/projects/318641"
+   },
+   {
+    "county": "Brevard",
+    "agency": "Brevard County BOCC",
+    "title": "Titusville Building B Roof Replacement",
+    "category": "Construction",
+    "due": "2027-01-07",
+    "url": "https://www.myvendorlink.com/external/bids?a=70"
+   },
+   {
+    "county": "Polk",
+    "agency": "City of Winter Haven",
+    "title": "Fireworks Show (Annual Contract)",
+    "category": "Concessions & Programs",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/winterhavenfl/projects/316743"
    }
   ],
   "caption_default": "🦎 20 new government bids posted in Florida today, across 13 counties.\n\n📍 Brevard: County Service Complex - Titusville - Building B Roof Replacement\n📍 Manatee: Legacy Boulevard Gatehouse Renovation Project\n📍 Martin: Tree Pruning, Removal & Stump Grinding\n\nAll 746 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -63,10 +63,26 @@
    {
     "county": "Lee",
     "agency": "City of Cape Coral",
-    "title": "Construction Manager at Risk (CMAR) for Projects less than $4 Million",
+    "title": "Irrigation Filter Installation",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/318681"
+   },
+   {
+    "county": "Lee",
+    "agency": "Lee County Port Authority",
+    "title": "On-Call Ecological Land Management",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/flylcpa/projects/325957"
+   },
+   {
+    "county": "Lee",
+    "agency": "City of Cape Coral",
+    "title": "Repair to Sands Boulevard Bridge over Eternity Canal",
     "category": "Construction",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/300122"
+    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/322219"
    },
    {
     "county": "Lee",
@@ -75,30 +91,6 @@
     "category": "Construction",
     "due": "",
     "url": "https://procurement.opengov.com/portal/capecoralfl/projects/318389"
-   },
-   {
-    "county": "Lee",
-    "agency": "City of Cape Coral",
-    "title": "Four Quads North Section Maintenance Dredging",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/319766"
-   },
-   {
-    "county": "Lee",
-    "agency": "City of Cape Coral",
-    "title": "Inflow and Infiltration Sanitary Sewer Lining, Remediation, and Repair",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/314865"
-   },
-   {
-    "county": "Lee",
-    "agency": "Lee County Port Authority",
-    "title": "On-Call Ecological Land Management for the Lee County Port Authority",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/flylcpa/projects/325957"
    }
   ],
   "caption_default": "📍 County spotlight: Lee. 13 open bids right now, 4 posted this week.\n\n• Construction Manager at Risk (CMAR) for Projects less than $4 Million\n• FY2027 Local Roads Resurfacing\n• Four Quads North Section Maintenance Dredging\n• Inflow and Infiltration Sanitary Sewer Lining, Remediation, and Repair\n\nEvery Lee bid 👉 https://floridabids.org",
