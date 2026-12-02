@@ -168,3 +168,4 @@ INFO run: sources done in 248s
 INFO run: open bids: 750 across 38 counties (removed 379 closed)
 social: 11 new today; am=new_today pm=category_spotlight
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
+INFO digest: digest: 19 sent, 0 failed (daily)
