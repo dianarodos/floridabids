@@ -1,382 +1,254 @@
 {
- "date": "2026-12-01",
- "weekday": "Tuesday",
- "nice_date": "Tuesday, December 1",
+ "date": "2026-12-02",
+ "weekday": "Wednesday",
+ "nice_date": "Wednesday, December 2",
  "post_days": "Mon-Sat",
  "posts_today": true,
  "stats": {
-  "open": 746,
-  "new_today": 20,
-  "new_this_week": 55,
-  "closing_7_days": 63
+  "open": 750,
+  "new_today": 11,
+  "new_this_week": 45,
+  "closing_7_days": 75
  },
  "am": {
   "theme": "new_today",
-  "headline": "20 new Florida bids today",
-  "count": 20,
-  "counties": 13,
+  "headline": "11 new Florida bids today",
+  "count": 11,
+  "counties": 9,
   "items": [
    {
-    "county": "Martin",
-    "agency": "Martin County BOCC",
-    "title": "Tree Pruning, Removal & Stump Grinding",
-    "category": "Other",
-    "due": "2027-01-06",
-    "url": "https://www.demandstar.com/app/limited/bids/558894/details"
+    "county": "Putnam",
+    "agency": "Putnam County BOCC",
+    "title": "Commercial Real Estate Broker Services",
+    "category": "Consulting & Professional Services",
+    "due": "2027-01-13",
+    "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
    },
    {
-    "county": "Okaloosa",
-    "agency": "Okaloosa County BOCC",
-    "title": "Waterside Fishing Pier & Kayak Launch",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/myokaloosa/projects/318641"
+    "county": "Charlotte",
+    "agency": "Charlotte County BOCC",
+    "title": "Design - Burnt Store Water Treatment Plant Hurricane Safe Room and Generator",
+    "category": "Engineering & Architecture",
+    "due": "2026-12-22",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271313?tp=D"
    },
    {
-    "county": "Brevard",
-    "agency": "Brevard County BOCC",
-    "title": "Titusville Building B Roof Replacement",
-    "category": "Construction",
-    "due": "2027-01-07",
-    "url": "https://www.myvendorlink.com/external/bids?a=70"
+    "county": "St. Johns",
+    "agency": "St. Johns County BOCC",
+    "title": "Purchase of Same Day Materials",
+    "category": "Goods & Supplies",
+    "due": "2026-12-18",
+    "url": "https://www.demandstar.com/app/limited/bids/559245/details"
    },
    {
-    "county": "Polk",
-    "agency": "City of Winter Haven",
-    "title": "Fireworks Show (Annual Contract)",
-    "category": "Concessions & Programs",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/winterhavenfl/projects/316743"
+    "county": "Miami-Dade",
+    "agency": "City of Miami Beach",
+    "title": "Purchase and Delivery of Steel Road Plates",
+    "category": "Goods & Supplies",
+    "due": "2026-12-11",
+    "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/PURCHASE-AND-DELIVERY-OF-STEEL-ROAD-PLATES/0000444913?purchasingGroupId=8408751&origin=2"
    }
   ],
-  "caption_default": "🦎 20 new government bids posted in Florida today, across 13 counties.\n\n📍 Brevard: County Service Complex - Titusville - Building B Roof Replacement\n📍 Manatee: Legacy Boulevard Gatehouse Renovation Project\n📍 Martin: Tree Pruning, Removal & Stump Grinding\n\nAll 746 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
-  "image": "social/2026-12-01-am.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-01-am.jpg"
+  "caption_default": "🦎 11 new government bids posted in Florida today, across 9 counties.\n\n📍 Putnam: Commercial Real Estate Broker Services\n📍 Charlotte: Design - Burnt Store Water Treatment Plant Hurricane Safe Room and Generator\n📍 St. Johns: Purchase of Same Day Materials\n\nAll 750 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
+  "image": "social/2026-12-02-am.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-02-am.jpg"
  },
  "pm": {
-  "theme": "county_spotlight",
-  "headline": "Lee County",
-  "subject": "Lee",
-  "count": 13,
+  "theme": "category_spotlight",
+  "headline": "Consulting & Professional Services",
+  "subject": "Consulting & Professional Services",
+  "count": 54,
   "new_this_week": 4,
   "items": [
    {
-    "county": "Lee",
-    "agency": "City of Cape Coral",
-    "title": "Irrigation Filter Installation",
-    "category": "Other",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/318681"
+    "county": "Pinellas",
+    "agency": "Pinellas County BOCC",
+    "title": "Pinellas County SBE Consultants per the Consultant Competitive Negotiations Act (CCNA)",
+    "category": "Consulting & Professional Services",
+    "due": "2031-09-11",
+    "url": "https://procurement.opengov.com/portal/pinellasfl"
    },
    {
-    "county": "Lee",
-    "agency": "Lee County Port Authority",
-    "title": "On-Call Ecological Land Management",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/flylcpa/projects/325957"
+    "county": "Miami-Dade",
+    "agency": "City of Miami Beach",
+    "title": "Real Estate Appraisal Services",
+    "category": "Consulting & Professional Services",
+    "due": "2028-10-17",
+    "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/REAL-ESTATE-APPRAISAL-SERVICES/0000382936?purchasingGroupId=8408751&origin=2"
    },
    {
-    "county": "Lee",
-    "agency": "City of Cape Coral",
-    "title": "Repair to Sands Boulevard Bridge over Eternity Canal",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/322219"
+    "county": "Escambia",
+    "agency": "Escambia County BOCC",
+    "title": "Task Order Solicitation for Code Enforcement- Re-solicit - 2nd Advertisement",
+    "category": "Consulting & Professional Services",
+    "due": "2028-08-06",
+    "url": "https://procurement.opengov.com/portal/escambiacountyfl"
    },
    {
-    "county": "Lee",
-    "agency": "City of Cape Coral",
-    "title": "FY2027 Local Roads Resurfacing",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/318389"
+    "county": "Putnam",
+    "agency": "Putnam County BOCC",
+    "title": "Commercial Real Estate Broker Services",
+    "category": "Consulting & Professional Services",
+    "due": "2027-01-13",
+    "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
+   },
+   {
+    "county": "Charlotte",
+    "agency": "Charlotte County BOCC",
+    "title": "Charlotte County Sheriff Firing Range Study",
+    "category": "Consulting & Professional Services",
+    "due": "2026-12-21",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/270983?tp=D"
    }
   ],
-  "caption_default": "📍 County spotlight: Lee. 13 open bids right now, 4 posted this week.\n\n• Construction Manager at Risk (CMAR) for Projects less than $4 Million\n• FY2027 Local Roads Resurfacing\n• Four Quads North Section Maintenance Dredging\n• Inflow and Infiltration Sanitary Sewer Lining, Remediation, and Repair\n\nEvery Lee bid 👉 https://floridabids.org",
-  "image": "social/2026-12-01-pm.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-01-pm.jpg"
+  "caption_default": "🔎 Consulting & Professional Services: 54 open Florida bids, 4 new this week.\n\n• Pinellas: Pinellas County SBE Consultants per the Consultant Competitive Negotiations Act (CCNA)\n• Miami-Dade: Real Estate Appraisal Services\n• Escambia: Task Order Solicitation for Code Enforcement- Re-solicit - 2nd Advertisement\n• Putnam: Commercial Real Estate Broker Services\n\nFilter by your business 👉 https://floridabids.org",
+  "image": "social/2026-12-02-pm.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-02-pm.jpg"
  },
  "video": {
   "note": "Pick 2-3 of these for the script: interesting to a small business, still time to respond.",
   "highlights": [
    {
-    "county": "Brevard",
-    "agency": "Brevard County BOCC",
-    "title": "County Service Complex - Titusville - Building B Roof Replacement",
-    "category": "Construction",
-    "due": "2027-01-07",
-    "url": "https://www.myvendorlink.com/external/bids?a=70"
+    "county": "Putnam",
+    "agency": "Putnam County BOCC",
+    "title": "Commercial Real Estate Broker Services",
+    "category": "Consulting & Professional Services",
+    "due": "2027-01-13",
+    "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
    },
    {
-    "county": "Manatee",
-    "agency": "Lakewood Ranch Inter-District Authority",
-    "title": "Legacy Boulevard Gatehouse Renovation Project",
-    "category": "Construction",
-    "due": "2026-12-16",
-    "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/LEGACY-BOULEVARD-GATEHOUSE-RENOVATION-PROJECT/0000442605?purchasingGroupId=8408751&origin=2"
-   },
-   {
-    "county": "Martin",
-    "agency": "Martin County BOCC",
-    "title": "Tree Pruning, Removal & Stump Grinding",
-    "category": "Other",
-    "due": "2027-01-06",
-    "url": "https://www.demandstar.com/app/limited/bids/558894/details"
-   },
-   {
-    "county": "Palm Beach",
-    "agency": "Village of Wellington",
-    "title": "WRF East Storage Pond Sediment Removal",
-    "category": "Other",
+    "county": "Charlotte",
+    "agency": "Charlotte County BOCC",
+    "title": "Design - Burnt Store Water Treatment Plant Hurricane Safe Room and Generator",
+    "category": "Engineering & Architecture",
     "due": "2026-12-22",
-    "url": "https://www.demandstar.com/app/limited/bids/559075/details"
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271313?tp=D"
    },
    {
-    "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "2480 Pattie Lane, Fort Meade",
-    "category": "Other",
-    "due": "2026-12-16",
-    "url": "https://www.polkfl.gov/bid-form/dq-27-047/"
-   },
-   {
-    "county": "Hillsborough",
-    "agency": "City of Tampa",
-    "title": "Traffic Signs (Bid-Discount) (Re-Bid)",
+    "county": "St. Johns",
+    "agency": "St. Johns County BOCC",
+    "title": "Purchase of Same Day Materials",
     "category": "Goods & Supplies",
+    "due": "2026-12-18",
+    "url": "https://www.demandstar.com/app/limited/bids/559245/details"
+   },
+   {
+    "county": "Miami-Dade",
+    "agency": "City of Miami Beach",
+    "title": "Purchase and Delivery of Steel Road Plates",
+    "category": "Goods & Supplies",
+    "due": "2026-12-11",
+    "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/PURCHASE-AND-DELIVERY-OF-STEEL-ROAD-PLATES/0000444913?purchasingGroupId=8408751&origin=2"
+   },
+   {
+    "county": "Broward",
+    "agency": "City of Wilton Manors",
+    "title": "2027-06 Vehicle Repair and Maintenance Services",
+    "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/328500"
+    "url": "https://www.wiltonmanors.gov/bids.aspx?bidID=170"
+   },
+   {
+    "county": "Escambia",
+    "agency": "Escambia County BOCC",
+    "title": "CDBG-DR HS004 New Escambia County Area Transit (ECAT) Facility - Re-Solicit",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/329671"
    }
   ]
  },
  "new_today": [
   {
-   "county": "Brevard",
-   "agency": "Brevard County BOCC",
-   "title": "County Service Complex - Titusville - Building B Roof Replacement",
-   "category": "Construction",
-   "due": "2027-01-07",
-   "url": "https://www.myvendorlink.com/external/bids?a=70"
+   "county": "Broward",
+   "agency": "City of Wilton Manors",
+   "title": "2027-06 Vehicle Repair and Maintenance Services",
+   "category": "Facilities & Maintenance",
+   "due": "",
+   "url": "https://www.wiltonmanors.gov/bids.aspx?bidID=170"
+  },
+  {
+   "county": "Broward",
+   "agency": "City of Pembroke Pines",
+   "title": "E-Rate Cisco Switches for Central Campus",
+   "category": "IT & Technology",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/pembrokepines/projects/316375"
+  },
+  {
+   "county": "Charlotte",
+   "agency": "Charlotte County BOCC",
+   "title": "Design - Burnt Store Water Treatment Plant Hurricane Safe Room and Generator",
+   "category": "Engineering & Architecture",
+   "due": "2026-12-22",
+   "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271313?tp=D"
+  },
+  {
+   "county": "Collier",
+   "agency": "Collier County BOCC",
+   "title": "Medical Grade Oxygen",
+   "category": "Other",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/328517"
   },
   {
    "county": "Escambia",
    "agency": "Escambia County BOCC",
-   "title": "Segmented Flow Analyzer",
-   "category": "Other",
+   "title": "CDBG-DR HS004 New Escambia County Area Transit (ECAT) Facility - Re-Solicit",
+   "category": "Construction",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/309477"
+   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/329671"
   },
   {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Enterprise Payment Processing",
-   "category": "Other",
+   "county": "Escambia",
+   "agency": "Escambia County BOCC",
+   "title": "Dialysis Services for Escambia County Corrections - Re-Solicit",
+   "category": "Consulting & Professional Services",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/315335"
+   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/326166"
   },
   {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Traffic Signs (Bid-Discount) (Re-Bid)",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/328500"
-  },
-  {
-   "county": "Lake",
-   "agency": "City of Clermont",
-   "title": "Tree Planting and Landscape Installation Services",
+   "county": "Lee",
+   "agency": "City of Cape Coral",
+   "title": "Santa Barbara Buildings Landscape Maintenance",
    "category": "Facilities & Maintenance",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/clermontfl/projects/318957"
-  },
-  {
-   "county": "Manatee",
-   "agency": "Lakewood Ranch Inter-District Authority",
-   "title": "Legacy Boulevard Gatehouse Renovation Project",
-   "category": "Construction",
-   "due": "2026-12-16",
-   "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/LEGACY-BOULEVARD-GATEHOUSE-RENOVATION-PROJECT/0000442605?purchasingGroupId=8408751&origin=2"
-  },
-  {
-   "county": "Martin",
-   "agency": "Martin County BOCC",
-   "title": "Tree Pruning, Removal & Stump Grinding",
-   "category": "Other",
-   "due": "2027-01-06",
-   "url": "https://www.demandstar.com/app/limited/bids/558894/details"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County – Parks & Recreation",
-   "title": "BG27-021- Finance self-inking Stamp for MDC PROS",
-   "category": "Other",
-   "due": "2026-12-03",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County – Parks & Recreation",
-   "title": "BG27-022-Office Supplies for MDC PROS",
-   "category": "Goods & Supplies",
-   "due": "2026-12-03",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
-   "county": "Okaloosa",
-   "agency": "Okaloosa County BOCC",
-   "title": "Christobal Landing Park - Waterside Fishing Pier and Kayak Launch",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/myokaloosa/projects/318641"
-  },
-  {
-   "county": "Orange",
-   "agency": "Orange County BOCC",
-   "title": "Continuing Professional Consulting Services for Construction, Engineering, and Inspection (CEI) Services - Federally Funded Construction Projects",
-   "category": "Engineering & Architecture",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/327206"
-  },
-  {
-   "county": "Orange",
-   "agency": "Orange County BOCC",
-   "title": "EMERGENCY PROJECT - Brookebridge Dr. Culvert Utility Relocations",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/327070"
-  },
-  {
-   "county": "Orange",
-   "agency": "City of Orlando",
-   "title": "LS 2 Force Main and OUC Improvements – Phase 1, Part B",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/orlando/projects/326278"
-  },
-  {
-   "county": "Palm Beach",
-   "agency": "Village of Wellington",
-   "title": "WRF East Storage Pond Sediment Removal",
-   "category": "Other",
-   "due": "2026-12-22",
-   "url": "https://www.demandstar.com/app/limited/bids/559075/details"
-  },
-  {
-   "county": "Pinellas",
-   "agency": "City of St. Petersburg",
-   "title": "Building Construction and Rehabilitation",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/stpete/projects/320495"
-  },
-  {
-   "county": "Polk",
-   "agency": "Polk County BOCC",
-   "title": "Administration Building, Jury & Property Appraiser Parking Lots (Striping and Sealcoat)",
-   "category": "Construction",
-   "due": "",
-   "url": "https://www.polkfl.gov/bid-form/cq-26-442/"
-  },
-  {
-   "county": "Polk",
-   "agency": "City of Winter Haven",
-   "title": "IFQ-27-04 Fireworks Show - Annual Contract",
-   "category": "Concessions & Programs",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/winterhavenfl/projects/316743"
-  },
-  {
-   "county": "Polk",
-   "agency": "Polk County BOCC",
-   "title": "2480 Pattie Lane, Fort Meade",
-   "category": "Other",
-   "due": "2026-12-16",
-   "url": "https://www.polkfl.gov/bid-form/dq-27-047/"
-  },
-  {
-   "county": "Polk",
-   "agency": "Polk County BOCC",
-   "title": "6606 Hwy 17 92 N, Davenport",
-   "category": "Other",
-   "due": "2026-12-16",
-   "url": "https://www.polkfl.gov/bid-form/dq-27-045/"
-  },
-  {
-   "county": "Sarasota",
-   "agency": "Sarasota County BOCC",
-   "title": "Home Depot Master Pump Station & Force Main",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/scgov/projects/315894"
-  }
- ],
- "closing_soon": [
-  {
-   "county": "Highlands",
-   "agency": "City of Sebring",
-   "title": "Highlands Homes Waterline Replacement Project - CDBG MIT MT057",
-   "category": "Other",
-   "due": "2026-12-01",
-   "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/Highlands-Homes-Waterline-Replacement-Project-CDBG-MIT-MT057/0000436525?purchasingGroupId=8408751&origin=2"
-  },
-  {
-   "county": "Martin",
-   "agency": "Martin County BOCC",
-   "title": "Coastal Program Geographic Information Services (GIS)",
-   "category": "IT & Technology",
-   "due": "2026-12-01",
-   "url": "https://www.demandstar.com/app/limited/bids/556869/details"
+   "url": "https://procurement.opengov.com/portal/capecoralfl/projects/327561"
   },
   {
    "county": "Miami-Dade",
    "agency": "City of Miami Beach",
-   "title": "Management of North Beach Compost Hub",
-   "category": "Other",
-   "due": "2026-12-01",
-   "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/Management-of-North-Beach-Compost-Hub/0000442214?purchasingGroupId=8408751&origin=2"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "Pump Station 0812 Relocation and Upgrade",
-   "category": "Construction",
-   "due": "2026-12-01",
-   "url": "https://www.miamidade.gov/apps/isd/StratProc/Home/SolicitationDetails?solNumber=MCC%207360%20RPQ%20No%20P16319"
-  },
-  {
-   "county": "Pinellas",
-   "agency": "City of St. Petersburg",
-   "title": "Fireworks Displays",
-   "category": "Concessions & Programs",
-   "due": "2026-12-01",
-   "url": "https://procurement.opengov.com/portal/stpete"
-  },
-  {
-   "county": "Brevard",
-   "agency": "Brevard County BOCC",
-   "title": "Public Water System Operations and Testing for Parks and Recreation",
-   "category": "Facilities & Maintenance",
-   "due": "2026-12-01",
-   "url": "https://www.myvendorlink.com/external/bids?a=70"
-  },
-  {
-   "county": "Brevard",
-   "agency": "Brevard County BOCC",
-   "title": "Distributed WasteWater Treatment Systems",
-   "category": "Construction",
-   "due": "2026-12-01",
-   "url": "https://www.myvendorlink.com/external/bids?a=70"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "RTQ-02124 Telecom Svcs, Equipment, and Materials",
+   "title": "Purchase and Delivery of Steel Road Plates",
    "category": "Goods & Supplies",
-   "due": "2026-12-01",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+   "due": "2026-12-11",
+   "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/PURCHASE-AND-DELIVERY-OF-STEEL-ROAD-PLATES/0000444913?purchasingGroupId=8408751&origin=2"
   },
+  {
+   "county": "Putnam",
+   "agency": "Putnam County BOCC",
+   "title": "Commercial Real Estate Broker Services",
+   "category": "Consulting & Professional Services",
+   "due": "2027-01-13",
+   "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
+  },
+  {
+   "county": "Santa Rosa",
+   "agency": "Santa Rosa County BOCC",
+   "title": "Housing Rehabilitation- 6500 Skyline Drive",
+   "category": "Construction",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/santarosafl/projects/329835"
+  },
+  {
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Purchase of Same Day Materials",
+   "category": "Goods & Supplies",
+   "due": "2026-12-18",
+   "url": "https://www.demandstar.com/app/limited/bids/559245/details"
+  }
+ ],
+ "closing_soon": [
   {
    "county": "Alachua",
    "agency": "Alachua County BOCC",
@@ -432,14 +304,6 @@
    "category": "Facilities & Maintenance",
    "due": "2026-12-02",
    "url": "https://www.polkfl.gov/bid-form/bid-26-389/"
-  },
-  {
-   "county": "Polk",
-   "agency": "Polk County BOCC",
-   "title": "North Ridge Trail Phase 1",
-   "category": "Construction",
-   "due": "2026-12-02",
-   "url": "https://www.polkfl.gov/bid-form/bid-26-227/"
   },
   {
    "county": "St. Lucie",
@@ -512,6 +376,78 @@
    "category": "Consulting & Professional Services",
    "due": "2026-12-02",
    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271203?tp=D"
+  },
+  {
+   "county": "Broward",
+   "agency": "City of Pompano Beach",
+   "title": "Emergency Rental, Delivery, Installation, Maintenance, and Removal of Tents, Canopies, and Related Temporary Shelter Equipment",
+   "category": "Goods & Supplies",
+   "due": "2026-12-03",
+   "url": "https://procurement.opengov.com/portal/copbfl"
+  },
+  {
+   "county": "Hernando",
+   "agency": "Hernando County School District",
+   "title": "Goundskeeping & Athletic Turf Materials (Herbicides, Pesticides, Fertilizers,",
+   "category": "Facilities & Maintenance",
+   "due": "2026-12-03",
+   "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/Goundskeeping-Athletic-Turf-Materials-Herbicides-Pesticides-Fertilizers/0000441153?purchasingGroupId=8408751&origin=2"
+  },
+  {
+   "county": "Hernando",
+   "agency": "Hernando County School District",
+   "title": "Utility Bill Audit Services",
+   "category": "Consulting & Professional Services",
+   "due": "2026-12-03",
+   "url": "https://www.bidnetdirect.com/florida/solicitations/open-bids/Utility-Bill-Audit-Services/0000441554?purchasingGroupId=8408751&origin=2"
+  },
+  {
+   "county": "Hillsborough",
+   "agency": "City of Plant City",
+   "title": "Plant City Utilities Communication Tower Generator Replacement (FEMA)",
+   "category": "Facilities & Maintenance",
+   "due": "2026-12-03",
+   "url": "https://procurement.opengov.com/portal/plantcitygov"
+  },
+  {
+   "county": "Lake",
+   "agency": "City of Clermont",
+   "title": "Public Safety Vehicle Equipment and Upfitting Services",
+   "category": "Goods & Supplies",
+   "due": "2026-12-03",
+   "url": "https://procurement.opengov.com/portal/clermontfl"
+  },
+  {
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "3153 Janitorial Services for Sjc Fire Rescue Administration",
+   "category": "Facilities & Maintenance",
+   "due": "2026-12-03",
+   "url": "https://www.demandstar.com/app/limited/bids/556502/details"
+  },
+  {
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Purchase of Fipronil for SJC Golf Club",
+   "category": "Goods & Supplies",
+   "due": "2026-12-03",
+   "url": "https://www.demandstar.com/app/limited/bids/557950/details"
+  },
+  {
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Purchase of Modular Aluminum Panel System (MAPS) Sheet Guides for a Speed Shore Trench Box",
+   "category": "Construction",
+   "due": "2026-12-03",
+   "url": "https://www.demandstar.com/app/limited/bids/558329/details"
+  },
+  {
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Purchase of Outdoor Cafe Furniture",
+   "category": "Goods & Supplies",
+   "due": "2026-12-03",
+   "url": "https://www.demandstar.com/app/limited/bids/557874/details"
   }
  ]
 }
