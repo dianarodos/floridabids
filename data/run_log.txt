@@ -239,3 +239,4 @@ WARNING scraper.emails: alert for unknown bonfire portal 'flvs' (add it to sourc
 INFO run: open bids: 718 across 35 counties (removed 385 closed)
 social: 19 new today; am=new_today pm=week_recap
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
+INFO digest: digest: 20 sent, 0 failed (daily)
