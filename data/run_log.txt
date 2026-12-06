@@ -789,3 +789,6 @@ INFO run: sources done in 241s
 INFO run: open bids: 729 across 35 counties (removed 386 closed)
 social: 3 new today; am=new_today pm=week_recap
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
+INFO digest: no new bids in k***@beausoleilandsonsinc.com's counties; daily email skipped
+INFO digest: no new bids in s***@outlook.com's counties; daily email skipped
+INFO digest: digest: 19 sent, 0 failed (daily)
