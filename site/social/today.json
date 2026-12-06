@@ -1,307 +1,138 @@
 {
- "date": "2026-12-05",
- "weekday": "Saturday",
- "nice_date": "Saturday, December 5",
+ "date": "2026-12-06",
+ "weekday": "Sunday",
+ "nice_date": "Sunday, December 6",
  "post_days": "Mon-Sat",
- "posts_today": true,
+ "posts_today": false,
  "stats": {
-  "open": 726,
-  "new_today": 19,
-  "new_this_week": 95,
+  "open": 729,
+  "new_today": 3,
+  "new_this_week": 97,
   "closing_7_days": 32
  },
  "am": {
   "theme": "new_today",
-  "headline": "19 new Florida bids today",
-  "count": 19,
-  "counties": 11,
+  "headline": "3 new Florida bids today",
+  "count": 3,
+  "counties": 2,
   "items": [
    {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "CRA Roof Rehab 2210 W. Mallory Street",
+    "county": "Citrus",
+    "agency": "Citrus County BOCC",
+    "title": "ITB 26-090 Construction of Old Homosassa Downtown West Septic to Sewer Project",
     "category": "Construction",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/330938"
-   },
-   {
-    "county": "Santa Rosa",
-    "agency": "Santa Rosa County BOCC",
-    "title": "Navarre Library Parking Lot Resurfacing",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/santarosafl/projects/326999"
+    "url": "https://procurement.opengov.com/portal/citrusfl/projects/237843"
    },
    {
     "county": "Hillsborough",
     "agency": "City of Tampa",
-    "title": "Inventory Paint Supplies",
-    "category": "Goods & Supplies",
+    "title": "Condenser water Pump repair",
+    "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/325435"
+    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/328980"
+   },
+   {
+    "county": "Citrus",
+    "agency": "Citrus County BOCC",
+    "title": "ITB 27-042 Construction of Old Homosassa Downtown East Septic to Sewer Project",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/citrusfl/projects/326089"
+   }
+  ],
+  "caption_default": "🦎 3 new government bids posted in Florida today, across 2 counties.\n\n📍 Citrus: ITB 26-090 Construction of Old Homosassa Downtown West Septic to Sewer Project\n📍 Hillsborough: Condenser water Pump repair\n📍 Citrus: ITB 27-042 Construction of Old Homosassa Downtown East Septic to Sewer Project\n\nAll 729 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
+  "image": "social/2026-12-06-am.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-06-am.jpg"
+ },
+ "pm": {
+  "theme": "week_recap",
+  "headline": "This week in Florida bids",
+  "count": 97,
+  "counties": [
+   {
+    "county": "Hillsborough",
+    "new": 13
+   },
+   {
+    "county": "Orange",
+    "new": 11
+   },
+   {
+    "county": "Broward",
+    "new": 6
    },
    {
     "county": "Collier",
-    "agency": "Collier County BOCC",
-    "title": "HVAC Parts, Supplies, and Equipment",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/329795"
-   }
-  ],
-  "caption_default": "🦎 19 new government bids posted in Florida today, across 11 counties.\n\n📍 St. Johns: Purchase of UV Bulbs and Ballasts for SJC Anastasia Island WWTP\n📍 Miami-Dade: RFI - ARC AirportIS Data and Reporting\n📍 Collier: Chlorinator and Ammoniator Equipment Maintenance\n\nAll 726 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
-  "image": "social/2026-12-05-am.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-05-am.jpg"
- },
- "pm": {
-  "theme": "category_spotlight",
-  "headline": "Construction",
-  "subject": "Construction",
-  "count": 183,
-  "new_this_week": 24,
-  "items": [
-   {
-    "county": "Brevard",
-    "agency": "Brevard County BOCC",
-    "title": "Titusville Building B Roof Replacement",
-    "category": "Construction",
-    "due": "2027-01-07",
-    "url": "https://www.myvendorlink.com/external/bids?a=70"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Gasparilla Road Sidewalk Construction",
-    "category": "Construction",
-    "due": "2026-12-16",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271103?tp=D"
-   },
-   {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County",
-    "title": "Sidewalk Improvements, Multiple Sites (1)",
-    "category": "Construction",
-    "due": "2026-12-30",
-    "url": "https://www.miamidade.gov/apps/isd/StratProc/Home/SolicitationDetails?solNumber=20260219%20%28MCC%207360%29"
+    "new": 6
    },
    {
     "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Home Exterior Painting, 15 Adkinson Dr.",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/326857"
+    "new": 6
+   },
+   {
+    "county": "St. Johns",
+    "new": 5
    }
   ],
-  "caption_default": "🔎 Construction: 183 open Florida bids, 24 new this week.\n\n• St. Lucie: Operational Management of the Fort Pierce Animal Adoption Center (animal Shelter)\n• Clay: Notice of Upcoming CCUA Solicitation - Miller Street Water Reclamation Facility (WRF) Upgrades Project\n• Miami-Dade: 7360: Intersection Improvements - Multiple Sites 1\n• Volusia: Construction of the Washington Street Roadway Improvements FPID NO. 447711-1-54-01\n\nFilter by your business 👉 https://floridabids.org",
-  "image": "social/2026-12-05-pm.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-05-pm.jpg"
+  "open": 729,
+  "caption_default": "📊 This week: 97 new Florida government bids.\n\n• Hillsborough: 13 new\n• Orange: 11 new\n• Broward: 6 new\n• Collier: 6 new\n• Escambia: 6 new\n\nGet them in your inbox every morning, free 👉 https://floridabids.org",
+  "image": "social/2026-12-06-pm.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-06-pm.jpg"
  },
  "video": {
   "note": "Pick 2-3 of these for the script: interesting to a small business, still time to respond.",
   "highlights": [
    {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "Purchase of UV Bulbs and Ballasts for SJC Anastasia Island WWTP",
-    "category": "Goods & Supplies",
-    "due": "2026-12-16",
-    "url": "https://www.demandstar.com/app/limited/bids/559679/details"
-   },
-   {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County",
-    "title": "RFI - ARC AirportIS Data and Reporting",
-    "category": "IT & Technology",
-    "due": "2026-12-15",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-   },
-   {
-    "county": "Collier",
-    "agency": "Collier County BOCC",
-    "title": "Chlorinator and Ammoniator Equipment Maintenance",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/331294"
-   },
-   {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "CRA Roof Rehab 2210 W. Mallory Street",
+    "county": "Citrus",
+    "agency": "Citrus County BOCC",
+    "title": "ITB 26-090 Construction of Old Homosassa Downtown West Septic to Sewer Project",
     "category": "Construction",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/330938"
+    "url": "https://procurement.opengov.com/portal/citrusfl/projects/237843"
    },
    {
     "county": "Hillsborough",
     "agency": "City of Tampa",
-    "title": "Flashers and Load Switches",
-    "category": "Goods & Supplies",
+    "title": "Condenser water Pump repair",
+    "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/331135"
+    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/328980"
    },
    {
-    "county": "Lake",
-    "agency": "City of Clermont",
-    "title": "Justification for Sole Source Acquisition From ERAD Group, Inc.",
-    "category": "Goods & Supplies",
+    "county": "Citrus",
+    "agency": "Citrus County BOCC",
+    "title": "ITB 27-042 Construction of Old Homosassa Downtown East Septic to Sewer Project",
+    "category": "Construction",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/clermontfl/projects/331140"
+    "url": "https://procurement.opengov.com/portal/citrusfl/projects/326089"
    }
   ]
  },
  "new_today": [
   {
-   "county": "Collier",
-   "agency": "Collier County BOCC",
-   "title": "Chlorinator and Ammoniator Equipment Maintenance",
-   "category": "Facilities & Maintenance",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/331294"
-  },
-  {
-   "county": "Collier",
-   "agency": "Collier County BOCC",
-   "title": "HVAC Parts, Supplies, and Equipment",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/329795"
-  },
-  {
-   "county": "Escambia",
-   "agency": "Escambia County BOCC",
-   "title": "CRA Roof Rehab 2210 W. Mallory Street",
+   "county": "Citrus",
+   "agency": "Citrus County BOCC",
+   "title": "ITB 26-090 Construction of Old Homosassa Downtown West Septic to Sewer Project",
    "category": "Construction",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/330938"
+   "url": "https://procurement.opengov.com/portal/citrusfl/projects/237843"
   },
   {
-   "county": "Escambia",
-   "agency": "Escambia County BOCC",
-   "title": "Owner's Representative and CEI Services - Brownsville Business Incubator - RESTORE",
-   "category": "Engineering & Architecture",
+   "county": "Citrus",
+   "agency": "Citrus County BOCC",
+   "title": "ITB 27-042 Construction of Old Homosassa Downtown East Septic to Sewer Project",
+   "category": "Construction",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/328997"
+   "url": "https://procurement.opengov.com/portal/citrusfl/projects/326089"
   },
   {
    "county": "Hillsborough",
    "agency": "City of Tampa",
-   "title": "Flashers and Load Switches",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/331135"
-  },
-  {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Inventory Paint Supplies",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/325435"
-  },
-  {
-   "county": "Lake",
-   "agency": "City of Clermont",
-   "title": "Justification for Sole Source Acquisition From ERAD Group, Inc.",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/clermontfl/projects/331140"
-  },
-  {
-   "county": "Lake",
-   "agency": "City of Clermont",
-   "title": "Justification of Sole Source Acquisition from Pat's Pump and Blower - Aquatech",
+   "title": "Condenser water Pump repair",
    "category": "Facilities & Maintenance",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/clermontfl/projects/331146"
-  },
-  {
-   "county": "Lake",
-   "agency": "City of Clermont",
-   "title": "Justification of Sole Source Acquisition from Pat's Pump and Blower - Roots Blowers",
-   "category": "Facilities & Maintenance",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/clermontfl/projects/331245"
-  },
-  {
-   "county": "Lee",
-   "agency": "City of Fort Myers",
-   "title": "Water and Wastewater Laboratory Testing Services",
-   "category": "Facilities & Maintenance",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityftmyers/projects/330228"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "RFI - ARC AirportIS Data and Reporting",
-   "category": "IT & Technology",
-   "due": "2026-12-15",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
-   "county": "Palm Beach",
-   "agency": "City of Pahokee",
-   "title": "Forensic Audit Services",
-   "category": "Consulting & Professional Services",
-   "due": "2026-12-07",
-   "url": "https://www.demandstar.com/app/limited/bids/557507/details"
-  },
-  {
-   "county": "Pinellas",
-   "agency": "City of Clearwater",
-   "title": "Polyethylene Pipe Fittings and Steel Pipe Fittings",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/myclearwater/projects/327745"
-  },
-  {
-   "county": "Pinellas",
-   "agency": "City of St. Petersburg",
-   "title": "TWIC Card and Driver’s License Reader Solutions",
-   "category": "IT & Technology",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/stpete/projects/329768"
-  },
-  {
-   "county": "Santa Rosa",
-   "agency": "Santa Rosa County BOCC",
-   "title": "Navarre Beach Bridge Structural Rehabilitation",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/santarosafl/projects/326897"
-  },
-  {
-   "county": "Santa Rosa",
-   "agency": "Santa Rosa County BOCC",
-   "title": "Navarre Public Library - Parking Area Resurfacing Project",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/santarosafl/projects/326999"
-  },
-  {
-   "county": "Sarasota",
-   "agency": "Sarasota County BOCC",
-   "title": "Engineering Services for Whitaker Bayou Dredging",
-   "category": "Engineering & Architecture",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/scgov/projects/321732"
-  },
-  {
-   "county": "Sarasota",
-   "agency": "Sarasota County BOCC",
-   "title": "Summit pump model 2196 ANSI – MTO cross section",
-   "category": "Facilities & Maintenance",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/scgov/projects/330435"
-  },
-  {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Purchase of UV Bulbs and Ballasts for SJC Anastasia Island WWTP",
-   "category": "Goods & Supplies",
-   "due": "2026-12-16",
-   "url": "https://www.demandstar.com/app/limited/bids/559679/details"
+   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/328980"
   }
  ],
  "closing_soon": [

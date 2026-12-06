@@ -1,18 +1,13 @@
-INFO run: polk-county                      ok         0.3s 52
-INFO run: wilton-manors-civicplus          ok         0.6s 12
-INFO run: columbia-county                  ok         0.6s 1
-INFO run: martin-demandstar                ok         0.7s 6
-INFO run: charlotte-county                 ok         1.2s 10
-INFO run: sebastian-civicplus              empty      0.6s 0
-INFO run: fellsmere-govaccess              blocked    0.3s HTTP 403 from https://www.cityoffellsmere.org/rfps
+INFO run: polk-county                      ok         0.4s 52
+INFO run: martin-demandstar                ok         0.4s 6
+INFO run: columbia-county                  ok         0.4s 1
+INFO run: charlotte-county                 ok         0.7s 10
 INFO run: jaxport                          empty      1.9s 0
-INFO run: westlake-govaccess               empty      0.6s 0
 INFO run: duval-schools-demandstar         ok         2.3s 2
-INFO run: putnam-county                    ok         2.4s 4
-INFO run: fort-pierce-civicplus            ok         0.7s 1
-INFO run: haverhill-watch                  empty      0.6s 0
-INFO run: tamarac-bidsandtenders           ok         2.6s 3
-INFO run: hillsboro-beach-watch            empty      0.5s 0
+INFO run: putnam-county                    ok         2.3s 4
+INFO run: fellsmere-govaccess              blocked    0.3s HTTP 403 from https://www.cityoffellsmere.org/rfps
+INFO run: westlake-govaccess               empty      0.3s 0
+INFO run: tamarac-bidsandtenders           ok         2.4s 3
 ERROR run: fort-lauderdale-infor failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -22,46 +17,18 @@ Traceback (most recent call last):
     raise RuntimeError(f"expected JSON, got {r.headers.get('content-type')}: {r.text[:200]!r}") from None
 RuntimeError: expected JSON, got None: ''
 
-INFO run: fort-lauderdale-infor            error      2.4s RuntimeError: expected JSON, got None: ''
-INFO run: hallandale-beach-page            ok         1.5s 1
-INFO run: indiantown-govaccess             blocked    0.4s HTTP 403 from https://www.indiantownfl.gov/rfps
-INFO run: hypoluxo-govaccess               empty      0.6s 0
-INFO run: lake-park-watch                  blocked    0.2s HTTP 403 from https://www.lakeparkflorida.gov/government/departments/town-clerk/bids-rfps/-folder-651
-INFO run: lake-clarke-shores-govaccess     blocked    0.4s HTTP 403 from https://www.townoflcs.gov/rfps
-INFO run: jupiter-inlet-colony-watch       empty      0.7s 0
-INFO run: wellington-demandstar            ok         4.1s 1
-INFO run: oakland-park-civicplus           empty      0.6s 0
-INFO run: pembroke-park-page               ok         0.6s 1
-INFO run: margate-civicplus                ok         1.3s 1
-INFO run: south-palm-beach-civicplus       empty      0.8s 0
-INFO run: highlands-bidnet                 empty      0.2s 0
+INFO run: fort-lauderdale-infor            error      2.2s RuntimeError: expected JSON, got None: ''
+INFO run: wellington-demandstar            ok         3.9s 1
+INFO run: brevard-vendorlink               ok         5.8s 34
 INFO run: sunrise-demandstar               ok         5.8s 3
-INFO run: lake-worth-beach-bidsandtenders  ok         2.7s 3
-INFO run: brevard-vendorlink               ok         7.2s 34
-INFO run: riviera-beach-bidnet             empty      2.0s 0
-INFO run: greenacres-demandstar            ok         6.1s 2
-INFO run: okeechobee-bidnet                empty      3.7s 0
-INFO run: highland-beach-demandstar        empty      7.8s 0
-INFO run: ace-theater-bidnet               empty      5.5s 0
-INFO run: pahokee-demandstar               ok         8.0s 1
-INFO run: alachua-housing-bidnet           empty      6.0s 0
-INFO run: st-johns-demandstar              ok         9.3s 10
-INFO run: bal-harbour-bidnet               empty      7.7s 0
-INFO run: st-lucie-demandstar              ok        11.0s 6
-INFO run: bay-county-bidnet                empty      7.9s 0
-INFO run: careersource-tampa-bay-bidnet    empty      9.7s 0
-INFO run: cfx-bidnet                       empty      9.9s 0
-INFO run: avon-park-bidnet                 empty     11.7s 0
-INFO run: brooksville-bidnet               empty     12.0s 0
-INFO run: callaway-bidnet                  empty     13.7s 0
-INFO run: delray-beach-bidnet              empty     13.9s 0
-INFO run: fort-walton-beach-bidnet         empty     15.7s 0
-INFO run: hialeah-bidnet                   empty     16.0s 0
-INFO run: mary-esther-bidnet               empty     15.9s 0
-INFO run: miami-bidnet                     empty     16.0s 0
-INFO run: miami-beach-bidnet               empty     15.9s 0
-INFO run: milton-bidnet                    empty     16.0s 0
-INFO run: north-miami-beach-bidnet         empty     15.9s 0
+INFO run: greenacres-demandstar            ok         5.7s 2
+INFO run: hypoluxo-govaccess               empty      0.3s 0
+INFO run: indiantown-govaccess             blocked    0.2s HTTP 403 from https://www.indiantownfl.gov/rfps
+INFO run: jupiter-inlet-colony-watch       empty      0.9s 0
+INFO run: lake-clarke-shores-govaccess     blocked    0.3s HTTP 403 from https://www.townoflcs.gov/rfps
+INFO run: lake-park-watch                  blocked    0.1s HTTP 403 from https://www.lakeparkflorida.gov/government/departments/town-clerk/bids-rfps/-folder-651
+INFO run: highland-beach-demandstar        empty      5.9s 0
+INFO run: lake-worth-beach-bidsandtenders  ok         2.4s 3
 ERROR run: osceola-vendorlink failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -82,44 +49,592 @@ playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded.
 waiting for navigation until 'load'
 ============================================================
 
-INFO run: osceola-vendorlink               error     37.1s TimeoutError: Timeout 30000ms exceeded.
+INFO run: osceola-vendorlink               error     35.5s TimeoutError: Timeout 30000ms exceeded.
 =========================== logs ===========================
 waiting for navigation until 'load'
 ============================================================
-INFO run: pensacola-bidnet                 empty     16.0s 0
-INFO run: port-richey-bidnet               empty     15.9s 0
-INFO run: sarasota-city-bidnet             empty     16.0s 0
-INFO run: sebring-bidnet                   empty     16.0s 0
-INFO run: zephyrhills-bidnet               empty     16.0s 0
-INFO run: daytona-state-bidnet             empty     16.0s 0
-INFO run: elc-orange-bidnet                empty     16.0s 0
-INFO run: ecua-bidnet                      empty     16.0s 0
-INFO run: ecs4kids-bidnet                  empty     16.0s 0
-INFO run: escambia-schools-bidnet          empty     16.0s 0
-INFO run: escambia-schools-facilities-bidnet empty     16.0s 0
-INFO run: fairchild-bidnet                 empty     16.0s 0
-INFO run: fsw-bidnet                       empty     16.0s 0
-INFO run: fort-myers-beach-bidnet          empty     16.0s 0
-INFO run: gainesville-housing-bidnet       empty     16.0s 0
-INFO run: gmx-bidnet                       empty     16.0s 0
-INFO run: gulf-coast-state-bidnet          empty     16.0s 0
-INFO run: hernando-county-bidnet           empty     16.0s 0
-INFO run: hernando-schools-bidnet          empty     16.0s 0
-INFO run: holley-navarre-water-bidnet      empty     16.0s 0
-INFO run: ir-mosquito-bidnet               empty     16.0s 0
-INFO run: irsc-bidnet                      empty     16.0s 0
-INFO run: baker-county                     blocked    0.1s HTTP 403 from https://www.bakercountyfl.org/purchasing.php
-INFO run: nassau-planetbids                blocked    0.3s HTTP 403 from https://api-external.prod.planetbids.com/papi/bids?bid_type_id=0&cid=49083&dept_id=0&due_date_from=&due_date_to=&keyword=&page=1&per_page=30&sort_by=&sort_order=-1&stage_id=3
-INFO run: jackson-county-bidnet            empty     16.0s 0
-INFO run: miami-dade-construction          blocked    0.2s HTTP 403 from https://www.miamidade.gov/apps/isd/StratProc/Home/CurrentSolicitationsList
-INFO run: parkland-planetbids              blocked    2.0s HTTP 403 from https://api-external.prod.planetbids.com/papi/bids?bid_type_id=0&cid=80328&dept_id=0&due_date_from=&due_date_to=&keyword=&page=1&per_page=30&sort_by=&sort_order=-1&stage_id=3
-INFO run: lwr-ida-bidnet                   empty     16.0s 0
-INFO run: miami-dade-future                blocked    2.0s HTTP 403 from https://www.miamidade.gov/apps/isd/StratProc/Home/FutureSolicitationsList
-INFO run: lutheran-services-bidnet         empty     16.0s 0
-INFO run: mbvca-bidnet                     empty     16.0s 0
-INFO run: mdc-bidnet                       empty     16.0s 0
-INFO run: miami-hcd-bidnet                 empty     16.0s 0
-INFO run: langd-bidnet                     empty     16.0s 0
+ERROR run: wilton-manors-civicplus failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.wiltonmanors.gov', port=443) at 0x786054ab3170>, 'Connection to www.wiltonmanors.gov timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.wiltonmanors.gov', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.wiltonmanors.gov', port=443) at 0x786054ab3170>, 'Connection to www.wiltonmanors.gov timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/civicplus.py", line 93, in read
+    return parse(net.get(src["url"]).text, src)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.wiltonmanors.gov', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.wiltonmanors.gov', port=443) at 0x786054ab3170>, 'Connection to www.wiltonmanors.gov timed out. (connect timeout=45)'))
+
+INFO run: wilton-manors-civicplus          error     65.3s ConnectTimeout: HTTPSConnectionPool(host='www.wiltonmanors.gov', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.wiltonmanors.gov', port=443) at 0x786054ab3170>, 'Connection to www.wiltonmanors.gov timed out. (connect timeout=45)'))
+INFO run: pahokee-demandstar               ok         0.2s 1
+ERROR run: sebastian-civicplus failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.cityofsebastian.org', port=443) at 0x786054ab3c50>, 'Connection to www.cityofsebastian.org timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.cityofsebastian.org', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cityofsebastian.org', port=443) at 0x786054ab3c50>, 'Connection to www.cityofsebastian.org timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/civicplus.py", line 93, in read
+    return parse(net.get(src["url"]).text, src)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.cityofsebastian.org', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cityofsebastian.org', port=443) at 0x786054ab3c50>, 'Connection to www.cityofsebastian.org timed out. (connect timeout=45)'))
+
+INFO run: sebastian-civicplus              error     65.3s ConnectTimeout: HTTPSConnectionPool(host='www.cityofsebastian.org', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cityofsebastian.org', port=443) at 0x786054ab3c50>, 'Connection to www.cityofsebastian.org timed out. (connect timeout=45)'))
+INFO run: south-palm-beach-civicplus       empty      0.6s 0
+INFO run: st-johns-demandstar              ok         1.0s 10
+ERROR run: fort-pierce-civicplus failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.cityoffortpierce.com', port=443) at 0x786054ab3ef0>, 'Connection to www.cityoffortpierce.com timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.cityoffortpierce.com', port=443): Max retries exceeded with url: /Bids.aspx?CatID=17 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cityoffortpierce.com', port=443) at 0x786054ab3ef0>, 'Connection to www.cityoffortpierce.com timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/civicplus.py", line 93, in read
+    return parse(net.get(src["url"]).text, src)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.cityoffortpierce.com', port=443): Max retries exceeded with url: /Bids.aspx?CatID=17 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cityoffortpierce.com', port=443) at 0x786054ab3ef0>, 'Connection to www.cityoffortpierce.com timed out. (connect timeout=45)'))
+
+INFO run: fort-pierce-civicplus            error     65.1s ConnectTimeout: HTTPSConnectionPool(host='www.cityoffortpierce.com', port=443): Max retries exceeded with url: /Bids.aspx?CatID=17 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cityoffortpierce.com', port=443) at 0x786054ab3ef0>, 'Connection to www.cityoffortpierce.com timed out. (connect timeout=45)'))
+INFO run: highlands-bidnet                 empty      0.2s 0
+ERROR run: hallandale-beach-page failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.hallandalebeachfl.gov', port=443) at 0x786054a84530>, 'Connection to www.hallandalebeachfl.gov timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.hallandalebeachfl.gov', port=443): Max retries exceeded with url: /417/Solicitation-Notifications (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hallandalebeachfl.gov', port=443) at 0x786054a84530>, 'Connection to www.hallandalebeachfl.gov timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/due_table.py", line 69, in read
+    return parse(net.get(src["url"]).text, src, src["url"])
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.hallandalebeachfl.gov', port=443): Max retries exceeded with url: /417/Solicitation-Notifications (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hallandalebeachfl.gov', port=443) at 0x786054a84530>, 'Connection to www.hallandalebeachfl.gov timed out. (connect timeout=45)'))
+
+INFO run: hallandale-beach-page            error     65.2s ConnectTimeout: HTTPSConnectionPool(host='www.hallandalebeachfl.gov', port=443): Max retries exceeded with url: /417/Solicitation-Notifications (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hallandalebeachfl.gov', port=443) at 0x786054a84530>, 'Connection to www.hallandalebeachfl.gov timed out. (connect timeout=45)'))
+ERROR run: haverhill-watch failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.townofhaverhill-fl.gov', port=443) at 0x786054a84a40>, 'Connection to www.townofhaverhill-fl.gov timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.townofhaverhill-fl.gov', port=443): Max retries exceeded with url: /1271/Bids-RFPs (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.townofhaverhill-fl.gov', port=443) at 0x786054a84a40>, 'Connection to www.townofhaverhill-fl.gov timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/watch.py", line 31, in read
+    soup = BeautifulSoup(net.get(src["url"]).text, "lxml")
+                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.townofhaverhill-fl.gov', port=443): Max retries exceeded with url: /1271/Bids-RFPs (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.townofhaverhill-fl.gov', port=443) at 0x786054a84a40>, 'Connection to www.townofhaverhill-fl.gov timed out. (connect timeout=45)'))
+
+INFO run: haverhill-watch                  error     65.2s ConnectTimeout: HTTPSConnectionPool(host='www.townofhaverhill-fl.gov', port=443): Max retries exceeded with url: /1271/Bids-RFPs (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.townofhaverhill-fl.gov', port=443) at 0x786054a84a40>, 'Connection to www.townofhaverhill-fl.gov timed out. (connect timeout=45)'))
+INFO run: st-lucie-demandstar              ok         1.9s 6
+INFO run: riviera-beach-bidnet             empty      2.0s 0
+ERROR run: hillsboro-beach-watch failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.townofhillsborobeach.com', port=443) at 0x7860644b9700>, 'Connection to www.townofhillsborobeach.com timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.townofhillsborobeach.com', port=443): Max retries exceeded with url: /363/Bid-Opportunities (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.townofhillsborobeach.com', port=443) at 0x7860644b9700>, 'Connection to www.townofhillsborobeach.com timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/watch.py", line 31, in read
+    soup = BeautifulSoup(net.get(src["url"]).text, "lxml")
+                         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.townofhillsborobeach.com', port=443): Max retries exceeded with url: /363/Bid-Opportunities (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.townofhillsborobeach.com', port=443) at 0x7860644b9700>, 'Connection to www.townofhillsborobeach.com timed out. (connect timeout=45)'))
+
+INFO run: hillsboro-beach-watch            error     65.1s ConnectTimeout: HTTPSConnectionPool(host='www.townofhillsborobeach.com', port=443): Max retries exceeded with url: /363/Bid-Opportunities (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.townofhillsborobeach.com', port=443) at 0x7860644b9700>, 'Connection to www.townofhillsborobeach.com timed out. (connect timeout=45)'))
+INFO run: okeechobee-bidnet                empty      3.8s 0
+INFO run: ace-theater-bidnet               empty      4.5s 0
+ERROR run: margate-civicplus failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.margatefl.com', port=443) at 0x786064479820>, 'Connection to www.margatefl.com timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.margatefl.com', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.margatefl.com', port=443) at 0x786064479820>, 'Connection to www.margatefl.com timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/civicplus.py", line 93, in read
+    return parse(net.get(src["url"]).text, src)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.margatefl.com', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.margatefl.com', port=443) at 0x786064479820>, 'Connection to www.margatefl.com timed out. (connect timeout=45)'))
+
+INFO run: margate-civicplus                error     65.3s ConnectTimeout: HTTPSConnectionPool(host='www.margatefl.com', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.margatefl.com', port=443) at 0x786064479820>, 'Connection to www.margatefl.com timed out. (connect timeout=45)'))
+INFO run: alachua-housing-bidnet           empty      6.3s 0
+ERROR run: oakland-park-civicplus failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='oaklandparkfl.gov', port=443) at 0x786067aa7110>, 'Connection to oaklandparkfl.gov timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='oaklandparkfl.gov', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='oaklandparkfl.gov', port=443) at 0x786067aa7110>, 'Connection to oaklandparkfl.gov timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/civicplus.py", line 93, in read
+    return parse(net.get(src["url"]).text, src)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='oaklandparkfl.gov', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='oaklandparkfl.gov', port=443) at 0x786067aa7110>, 'Connection to oaklandparkfl.gov timed out. (connect timeout=45)'))
+
+INFO run: oakland-park-civicplus           error     65.1s ConnectTimeout: HTTPSConnectionPool(host='oaklandparkfl.gov', port=443): Max retries exceeded with url: /bids.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='oaklandparkfl.gov', port=443) at 0x786067aa7110>, 'Connection to oaklandparkfl.gov timed out. (connect timeout=45)'))
+INFO run: bal-harbour-bidnet               empty      8.0s 0
+INFO run: bay-county-bidnet                empty      8.5s 0
+INFO run: careersource-tampa-bay-bidnet    empty     10.0s 0
+INFO run: cfx-bidnet                       empty      9.9s 0
+INFO run: avon-park-bidnet                 empty     10.3s 0
+INFO run: brooksville-bidnet               empty     12.0s 0
+INFO run: callaway-bidnet                  empty     12.2s 0
+INFO run: delray-beach-bidnet              empty     14.0s 0
+INFO run: fort-walton-beach-bidnet         empty     13.9s 0
+INFO run: hialeah-bidnet                   empty     14.0s 0
+INFO run: mary-esther-bidnet               empty     14.0s 0
+INFO run: miami-bidnet                     empty     14.0s 0
+INFO run: miami-beach-bidnet               empty     14.0s 0
 ERROR run: lake-county failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -145,7 +660,113 @@ Traceback (most recent call last):
     raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
 playwright._impl._errors.TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
 
-INFO run: lake-county                      error     61.4s TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
+INFO run: lake-county                      error     61.0s TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
+INFO run: milton-bidnet                    empty     14.0s 0
+INFO run: north-miami-beach-bidnet         empty     14.0s 0
+INFO run: pensacola-bidnet                 empty     14.0s 0
+INFO run: port-richey-bidnet               empty     14.0s 0
+INFO run: sarasota-city-bidnet             empty     14.0s 0
+INFO run: sebring-bidnet                   empty     14.0s 0
+INFO run: zephyrhills-bidnet               empty     14.0s 0
+INFO run: daytona-state-bidnet             empty     14.0s 0
+INFO run: elc-orange-bidnet                empty     14.0s 0
+INFO run: ecua-bidnet                      empty     14.0s 0
+INFO run: ecs4kids-bidnet                  empty     14.0s 0
+INFO run: escambia-schools-bidnet          empty     14.0s 0
+INFO run: escambia-schools-facilities-bidnet empty     14.0s 0
+INFO run: fairchild-bidnet                 empty     14.0s 0
+ERROR run: pembroke-park-page failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.tppfl.gov', port=443) at 0x786054abcf20>, 'Connection to www.tppfl.gov timed out. (connect timeout=45)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.tppfl.gov', port=443): Max retries exceeded with url: /319/Solicitations (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tppfl.gov', port=443) at 0x786054abcf20>, 'Connection to www.tppfl.gov timed out. (connect timeout=45)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/due_table.py", line 69, in read
+    return parse(net.get(src["url"]).text, src, src["url"])
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
+    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.tppfl.gov', port=443): Max retries exceeded with url: /319/Solicitations (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tppfl.gov', port=443) at 0x786054abcf20>, 'Connection to www.tppfl.gov timed out. (connect timeout=45)'))
+
+INFO run: pembroke-park-page               error     65.2s ConnectTimeout: HTTPSConnectionPool(host='www.tppfl.gov', port=443): Max retries exceeded with url: /319/Solicitations (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tppfl.gov', port=443) at 0x786054abcf20>, 'Connection to www.tppfl.gov timed out. (connect timeout=45)'))
+INFO run: fsw-bidnet                       empty     14.0s 0
+INFO run: fort-myers-beach-bidnet          empty     14.0s 0
+INFO run: gainesville-housing-bidnet       empty     14.0s 0
+INFO run: gmx-bidnet                       empty     14.0s 0
+INFO run: gulf-coast-state-bidnet          empty     14.0s 0
+INFO run: hernando-county-bidnet           empty     14.0s 0
+INFO run: hernando-schools-bidnet          empty     14.0s 0
+INFO run: holley-navarre-water-bidnet      empty     15.2s 0
+INFO run: ir-mosquito-bidnet               empty     16.0s 0
+INFO run: irsc-bidnet                      empty     16.0s 0
+INFO run: baker-county                     blocked    0.3s HTTP 403 from https://www.bakercountyfl.org/purchasing.php
+INFO run: nassau-planetbids                blocked    0.2s HTTP 403 from https://api-external.prod.planetbids.com/papi/bids?bid_type_id=0&cid=49083&dept_id=0&due_date_from=&due_date_to=&keyword=&page=1&per_page=30&sort_by=&sort_order=-1&stage_id=3
+INFO run: jackson-county-bidnet            empty     16.0s 0
+INFO run: miami-dade-construction          blocked    0.1s HTTP 403 from https://www.miamidade.gov/apps/isd/StratProc/Home/CurrentSolicitationsList
+INFO run: parkland-planetbids              blocked    2.0s HTTP 403 from https://api-external.prod.planetbids.com/papi/bids?bid_type_id=0&cid=80328&dept_id=0&due_date_from=&due_date_to=&keyword=&page=1&per_page=30&sort_by=&sort_order=-1&stage_id=3
+INFO run: lwr-ida-bidnet                   empty     16.0s 0
+INFO run: miami-dade-future                blocked    2.0s HTTP 403 from https://www.miamidade.gov/apps/isd/StratProc/Home/FutureSolicitationsList
+INFO run: lutheran-services-bidnet         empty     16.0s 0
+INFO run: mbvca-bidnet                     empty     16.0s 0
+INFO run: mdc-bidnet                       empty     16.0s 0
+INFO run: miami-hcd-bidnet                 empty     15.9s 0
+INFO run: langd-bidnet                     empty     16.0s 0
 ERROR run: jacksonville-oracle failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -159,14 +780,12 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^
   File "/home/runner/work/floridabids/floridabids/scraper/browser.py", line 37, in page
     raise RuntimeError(f"{type(e).__name__} on {pg.url} - page title {_safe(pg.title)!r}, "
-RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=756vfhkghajf99_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
+RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=dvgu696ayx0dwv_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
 
-INFO run: jacksonville-oracle              error     62.4s RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=756vfhkghajf99_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
-INFO run: palm-beach-vss                   empty     76.3s 0
-INFO run: miami-dade-informs               ok         3.9s 16
-INFO run: sources done in 248s
-INFO scraper.emails: unparsed alert from GoBonfire.com: 'Hillsborough County has invited you to the 3 projects' links to ['bonfirehub-us-org-logos.s3.amazonaws.com', 'ea.pstmrk.it', 'hillsboroughcounty.bonfirehub.com', 'www.w3.org']
-INFO run: open bids: 726 across 35 counties (removed 387 closed)
-social: 19 new today; am=new_today pm=category_spotlight
+INFO run: jacksonville-oracle              error     62.3s RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=dvgu696ayx0dwv_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
+INFO run: palm-beach-vss                   empty     73.5s 0
+INFO run: miami-dade-informs               ok         2.9s 16
+INFO run: sources done in 241s
+INFO run: open bids: 729 across 35 counties (removed 386 closed)
+social: 3 new today; am=new_today pm=week_recap
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
-INFO digest: digest: 21 sent, 0 failed (daily)
