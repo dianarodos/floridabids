@@ -494,11 +494,12 @@
  },
  {
   "date": "2026-12-07",
-  "slot": "am",
-  "platform": "instagram",
-  "theme": "category_spotlight",
+  "slot": "pm",
+  "platform": "facebook",
+  "theme": "closing_soon",
   "at": "2026-12-07T09:46-05:00",
-  "id": "18120794456597210",
-  "status": "posted"
+  "id": "122116119291546057",
+  "status": "scheduled",
+  "scheduled_for": "15:00"
  }
 ]
