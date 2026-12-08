@@ -17,36 +17,36 @@
   "counties": 13,
   "items": [
    {
-    "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Sale of Surplus Land - 1111-1119 W. Pipkin Road, Lakeland, FL",
-    "category": "Property & Real Estate",
-    "due": "2027-01-13",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-057/"
+    "county": "Brevard",
+    "agency": "Brevard Public Schools",
+    "title": "Painting Contractor Services",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/brevardschools/projects/330737"
    },
    {
     "county": "Broward",
-    "agency": "City of Tamarac",
-    "title": "ShareGate Desktop Subscription (1 user) Renewal",
-    "category": "IT & Technology",
-    "due": "2026-12-21",
-    "url": "https://tamarac.bidsandtenders.net/Module/Tenders/en/Tender/Detail/33822b5b-7a42-481f-9ce9-434f5e900d87"
+    "agency": "City of Dania Beach",
+    "title": "Stage, Lighting and Sound Services",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/275547"
    },
    {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "Dirty Sulfuric Acid Removal and Disposal and Clean Sulfuric Acid Relocation and Transfer",
-    "category": "Goods & Supplies",
-    "due": "2026-12-16",
-    "url": "https://www.demandstar.com/app/limited/bids/559862/details"
+    "county": "Miami-Dade",
+    "agency": "City of Homestead",
+    "title": "Swimming Lessons at Roby George Pool",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/cityofhomestead/projects/321936"
    },
    {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Sifter Screen Equipment Rental",
+    "county": "Orange",
+    "agency": "City of Orlando",
+    "title": "Bottled Drinking Water Delivery",
     "category": "Goods & Supplies",
-    "due": "2026-12-14",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271593?tp=D"
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/orlando/projects/316519"
    }
   ],
   "caption_default": "🦎 25 new government bids posted in Florida today, across 13 counties.\n\n📍 Polk: Sale of Surplus Land - 1111-1119 W. Pipkin Road, Lakeland, FL\n📍 Broward: ShareGate Desktop Subscription (1 user) Renewal\n📍 St. Johns: Dirty Sulfuric Acid Removal and Disposal and Clean Sulfuric Acid Relocation and Transfer\n\nAll 751 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -62,43 +62,35 @@
   "items": [
    {
     "county": "Hillsborough",
-    "agency": "Tampa International Airport",
-    "title": "Staffing Services",
-    "category": "Consulting & Professional Services",
-    "due": "2028-02-29",
-    "url": "https://procurement.opengov.com/portal/tampaairport"
-   },
-   {
-    "county": "Hillsborough",
-    "agency": "City of Tampa",
-    "title": "Athletic Field Supplies and Chemicals (Rebid)",
-    "category": "Goods & Supplies",
+    "agency": "Hillsborough County BOCC",
+    "title": "Lift Station Landscaping (Small Business Set-Aside)",
+    "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/323359"
+    "url": "https://hillsboroughcounty.bonfirehub.com/opportunities/257045"
    },
    {
     "county": "Hillsborough",
     "agency": "Hillsborough County BOCC",
-    "title": "Bayscan Drivers License Scanners",
-    "category": "IT & Technology",
+    "title": "Temporary North Area Mowing and Landscaping Services",
+    "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://hillsboroughcounty.bonfirehub.com/opportunities/264188"
-   },
-   {
-    "county": "Hillsborough",
-    "agency": "City of Tampa",
-    "title": "Bed Frames, Box Springs, and Protective Encasements for Fire Stations",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/324688"
+    "url": "https://hillsboroughcounty.bonfirehub.com/opportunities/261271"
    },
    {
     "county": "Hillsborough",
     "agency": "Hillsborough County BOCC",
-    "title": "Benefits Consulting and Actuarial Services",
-    "category": "Consulting & Professional Services",
+    "title": "Pavement Patchwork for Various Small Jobs",
+    "category": "Other",
     "due": "",
-    "url": "https://hillsboroughcounty.bonfirehub.com/opportunities/260943"
+    "url": "https://hillsboroughcounty.bonfirehub.com/opportunities/264037"
+   },
+   {
+    "county": "Hillsborough",
+    "agency": "City of Tampa",
+    "title": "Condenser Water Pump Repair",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/328980"
    }
   ],
   "caption_default": "📍 County spotlight: Hillsborough. 129 open bids right now, 12 posted this week.\n\n• Staffing Services\n• Athletic Field Supplies and Chemicals (Rebid)\n• Bayscan Drivers License Scanners\n• Bed Frames, Box Springs, and Protective Encasements for Fire Stations\n\nEvery Hillsborough bid 👉 https://floridabids.org",
