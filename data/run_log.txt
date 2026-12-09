@@ -179,3 +179,4 @@ INFO scraper.emails: unparsed alert from GoBonfire.com: "Pasco County has invite
 INFO run: open bids: 769 across 35 counties (removed 387 closed)
 social: 19 new today; am=new_today pm=category_spotlight
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
+INFO digest: digest: 24 sent, 0 failed (daily)
