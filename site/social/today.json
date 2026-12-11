@@ -17,36 +17,36 @@
   "counties": 12,
   "items": [
    {
+    "county": "Collier",
+    "agency": "Collier County BOCC",
+    "title": "Government Campus Pond Aeration Systems",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/331565"
+   },
+   {
+    "county": "Volusia",
+    "agency": "Volusia County",
+    "title": "Lighthouse Point Park Boardwalk Improvements",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/volusia/projects/330034"
+   },
+   {
     "county": "Broward",
     "agency": "City of Hallandale Beach",
-    "title": "Streetlight Pole Assessment, Repair, and Maintenance Services",
+    "title": "Streetlight Pole Repair and Maintenance",
     "category": "Facilities & Maintenance",
     "due": "2027-01-21",
     "url": "https://www.hallandalebeachfl.gov/DocumentCenter/View/40646"
    },
    {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County",
-    "title": "E23TP12 General A/E Services for Transit Facility",
-    "category": "Engineering & Architecture",
-    "due": "2027-01-19",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-   },
-   {
-    "county": "Martin",
-    "agency": "Martin County BOCC",
-    "title": "SW High Meadow Avenue Parallel Force Main",
-    "category": "Construction",
-    "due": "2027-01-13",
-    "url": "https://www.demandstar.com/app/limited/bids/560136/details"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "2027 Road and Bridge/South Gulf Cove Paving Program",
-    "category": "Construction",
-    "due": "2027-01-13",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271673?tp=D"
+    "county": "Polk",
+    "agency": "City of Lakeland",
+    "title": "Cyber Vulnerability Assessment, Lakeland Electric",
+    "category": "IT & Technology",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/lakelandgov/projects/331145"
    }
   ],
   "caption_default": "🦎 17 new government bids posted in Florida today, across 12 counties.\n\n📍 Broward: Streetlight Pole Assessment, Repair, and Maintenance Services\n📍 Miami-Dade: E23TP12 General A/E Services for Transit Facility\n📍 Martin: SW High Meadow Avenue Parallel Force Main\n\nAll 723 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
