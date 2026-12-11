@@ -182,3 +182,4 @@ INFO scraper.emails: unparsed alert from opengov.com: 'New Opportunity Issued by
 INFO run: open bids: 723 across 35 counties (removed 400 closed)
 social: 17 new today; am=new_today pm=week_recap
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
+INFO digest: digest: 24 sent, 0 failed (daily)
