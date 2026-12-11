@@ -522,12 +522,11 @@
  },
  {
   "date": "2026-12-11",
-  "slot": "pm",
-  "platform": "facebook",
-  "theme": "week_recap",
+  "slot": "am",
+  "platform": "instagram",
+  "theme": "new_today",
   "at": "2026-12-11T06:35-05:00",
-  "id": "122117444961546057",
-  "status": "scheduled",
-  "scheduled_for": "15:00"
+  "id": "18655934953003030",
+  "status": "posted"
  }
 ]
