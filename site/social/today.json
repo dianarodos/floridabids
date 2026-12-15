@@ -25,17 +25,17 @@
     "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271363?tp=D"
    },
    {
-    "county": "Clay",
-    "agency": "Clay County BOCC",
-    "title": "Veterinary Digital Radiography Imaging System",
-    "category": "IT & Technology",
+    "county": "Volusia",
+    "agency": "Volusia County",
+    "title": "Rolled Sod and Installation",
+    "category": "Goods & Supplies",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/claycounty/projects/322769"
+    "url": "https://procurement.opengov.com/portal/volusia/projects/324187"
    },
    {
     "county": "Escambia",
     "agency": "Escambia County BOCC",
-    "title": "Large Machine Mowing and Trimming Services Perdido Landfill and Beulah Landfill - Re-Solicit",
+    "title": "Mowing & Trimming at 2 County Landfills",
     "category": "Facilities & Maintenance",
     "due": "",
     "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/332709"
@@ -43,10 +43,10 @@
    {
     "county": "Hillsborough",
     "agency": "City of Tampa",
-    "title": "Intent to Single Source Pivoted Turnbuckle Steel Expandable Manhole Risers",
-    "category": "Goods & Supplies",
+    "title": "Cookstoves for Tampa Fire Rescue",
+    "category": "Other",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/331137"
+    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/331309"
    }
   ],
   "caption_default": "🦎 15 new government bids posted in Florida today, across 10 counties.\n\n📍 Charlotte: Canine Explosives Detection Teams\n📍 Clay: Veterinary Digital Radiography Imaging System\n📍 Escambia: Large Machine Mowing and Trimming Services Perdido Landfill and Beulah Landfill - Re-Solicit\n\nAll 674 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -63,42 +63,34 @@
    {
     "county": "Escambia",
     "agency": "Escambia County BOCC",
-    "title": "Professional Architectural Services - 2nd Posting",
-    "category": "Engineering & Architecture",
-    "due": "2028-12-10",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl"
-   },
-   {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Task Order Solicitation for Code Enforcement- Re-solicit - 2nd Advertisement",
-    "category": "Consulting & Professional Services",
-    "due": "2028-08-06",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl"
-   },
-   {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Engineering Professional Services Continuing Contract - (2nd Advertisement)",
-    "category": "Engineering & Architecture",
-    "due": "2027-02-22",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl"
-   },
-   {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "6,000W / 6KVA Uninterruptible Power Supply (UPS) System",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/330056"
-   },
-   {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "60 kw Natural Gas-Powered Generator",
+    "title": "Hazardous Tree Removal (8 sites open)",
     "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/329820"
+    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/327408"
+   },
+   {
+    "county": "Escambia",
+    "agency": "Escambia County BOCC",
+    "title": "Roof Rehab, 1201 Hawthorn Drive",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/331189"
+   },
+   {
+    "county": "Escambia",
+    "agency": "Escambia County BOCC",
+    "title": "Residential Exterior Painting (3 homes open)",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/326857"
+   },
+   {
+    "county": "Escambia",
+    "agency": "Escambia County BOCC",
+    "title": "Café Services, West Florida Public Library",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/296144"
    }
   ],
   "caption_default": "📍 County spotlight: Escambia. 47 open bids right now, 6 posted this week.\n\n• Professional Architectural Services - 2nd Posting\n• Task Order Solicitation for Code Enforcement- Re-solicit - 2nd Advertisement\n• Engineering Professional Services Continuing Contract - (2nd Advertisement)\n• 6,000W / 6KVA Uninterruptible Power Supply (UPS) System\n\nEvery Escambia bid 👉 https://floridabids.org",
