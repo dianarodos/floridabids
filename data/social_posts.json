@@ -540,11 +540,12 @@
  },
  {
   "date": "2026-12-15",
-  "slot": "am",
-  "platform": "instagram",
-  "theme": "new_today",
-  "at": "2026-12-15T06:35-05:00",
-  "id": "18420942229086255",
-  "status": "posted"
+  "slot": "pm",
+  "platform": "facebook",
+  "theme": "county_spotlight",
+  "at": "2026-12-15T06:36-05:00",
+  "id": "122118576171546057",
+  "status": "scheduled",
+  "scheduled_for": "15:00"
  }
 ]
