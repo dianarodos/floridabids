@@ -17,12 +17,28 @@
   "counties": 12,
   "items": [
    {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "Planning, Design and Construction Administration Services for Florida Museum of Black History",
-    "category": "Engineering & Architecture",
-    "due": "2027-01-21",
-    "url": "https://www.demandstar.com/app/limited/bids/560823/details"
+    "county": "Pinellas",
+    "agency": "Pinellas County BOCC",
+    "title": "Beach Tilling: Sand Key, Treasure Island & Long Key",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/pinellasfl/projects/333702"
+   },
+   {
+    "county": "Polk",
+    "agency": "City of Lakeland",
+    "title": "Peterson Park Fishing Pier & Boardwalk Rehab",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/lakelandgov/projects/332830"
+   },
+   {
+    "county": "Polk",
+    "agency": "Polk County BOCC",
+    "title": "Central Jail Cell Door Replacement",
+    "category": "Other",
+    "due": "2027-01-20",
+    "url": "https://www.polkfl.gov/bid-form/bid-27-028/"
    },
    {
     "county": "Charlotte",
@@ -31,22 +47,6 @@
     "category": "Goods & Supplies",
     "due": "2027-01-06",
     "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
-   },
-   {
-    "county": "St. Lucie",
-    "agency": "City of Fort Pierce",
-    "title": "Notice of Intent to Make a Sole Source Purchase",
-    "category": "Notices & Events",
-    "due": "2026-12-22",
-    "url": "https://www.cityoffortpierce.com/bids.aspx?bidID=370"
-   },
-   {
-    "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Polk County Central Jail Cell Door Replacement",
-    "category": "Other",
-    "due": "2027-01-20",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-028/"
    }
   ],
   "caption_default": "🦎 16 new government bids posted in Florida today, across 12 counties.\n\n📍 St. Johns: Planning, Design and Construction Administration Services for Florida Museum of Black History\n📍 Charlotte: Fire/EMS Forestry Compliant Boots - Annual Contract\n📍 St. Lucie: Notice of Intent to Make a Sole Source Purchase\n\nAll 672 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -61,44 +61,36 @@
   "new_this_week": 13,
   "items": [
    {
+    "county": "Orange",
+    "agency": "City of Orlando",
+    "title": "5 Gallon Drinking Water Delivery and Coolers",
+    "category": "Goods & Supplies",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/orlando/projects/316541"
+   },
+   {
+    "county": "Hillsborough",
+    "agency": "City of Tampa",
+    "title": "Bed Frames & Box Springs for Fire Stations",
+    "category": "Goods & Supplies",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/324688"
+   },
+   {
     "county": "Polk",
-    "agency": "City of Bartow",
-    "title": "Hardware, Tools, and General Maintenance Supplies and Equipment",
-    "category": "Goods & Supplies",
-    "due": "2031-10-20",
-    "url": "https://procurement.opengov.com/portal/bartowfl"
+    "agency": "Polk County BOCC",
+    "title": "Janitorial Supplies",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://www.polkfl.gov/bid-form/cs-20-1111/"
    },
    {
-    "county": "Pinellas",
-    "agency": "Pinellas County BOCC",
-    "title": "General Solicitation for Emergency/Disaster Response Goods & Services",
-    "category": "Goods & Supplies",
-    "due": "2029-07-31",
-    "url": "https://procurement.opengov.com/portal/pinellasfl"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Fire/EMS Forestry Compliant Boots - Annual Contract",
-    "category": "Goods & Supplies",
-    "due": "2027-01-06",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
-   },
-   {
-    "county": "Brevard",
-    "agency": "Brevard Public Schools",
-    "title": "27-0597-SS-JD Switch Vehicles",
+    "county": "Hillsborough",
+    "agency": "City of Tampa",
+    "title": "Inventory Paint Supplies",
     "category": "Goods & Supplies",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/brevardschools/projects/326021"
-   },
-   {
-    "county": "Broward",
-    "agency": "Broward County BOCC",
-    "title": "CAB - Inmarsat Satellite Phone Equipment | ORCAT",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://broward.bonfirehub.com/opportunities/261995"
+    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/325435"
    }
   ],
   "caption_default": "🔎 Goods & Supplies: 102 open Florida bids, 13 new this week.\n\n• Polk: Hardware, Tools, and General Maintenance Supplies and Equipment\n• Pinellas: General Solicitation for Emergency/Disaster Response Goods & Services\n• Charlotte: Fire/EMS Forestry Compliant Boots - Annual Contract\n• Brevard: 27-0597-SS-JD Switch Vehicles\n\nFilter by your business 👉 https://floridabids.org",
