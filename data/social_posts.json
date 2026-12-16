@@ -550,11 +550,12 @@
  },
  {
   "date": "2026-12-16",
-  "slot": "am",
+  "slot": "pm",
   "platform": "facebook",
-  "theme": "new_today",
-  "at": "2026-12-16T09:27-05:00",
-  "id": "1471999489323697_122118910851546057",
-  "status": "posted"
+  "theme": "category_spotlight",
+  "at": "2026-12-16T09:28-05:00",
+  "id": "122118910899546057",
+  "status": "scheduled",
+  "scheduled_for": "15:00"
  }
 ]
