@@ -1,152 +1,160 @@
 {
- "date": "2026-12-15",
- "weekday": "Tuesday",
- "nice_date": "Tuesday, December 15",
+ "date": "2026-12-16",
+ "weekday": "Wednesday",
+ "nice_date": "Wednesday, December 16",
  "post_days": "Mon-Sat",
  "posts_today": true,
  "stats": {
-  "open": 674,
-  "new_today": 15,
-  "new_this_week": 74,
-  "closing_7_days": 43
+  "open": 672,
+  "new_today": 16,
+  "new_this_week": 73,
+  "closing_7_days": 46
  },
  "am": {
   "theme": "new_today",
-  "headline": "15 new Florida bids today",
-  "count": 15,
-  "counties": 10,
+  "headline": "16 new Florida bids today",
+  "count": 16,
+  "counties": 12,
   "items": [
+   {
+    "county": "St. Johns",
+    "agency": "St. Johns County BOCC",
+    "title": "Planning, Design and Construction Administration Services for Florida Museum of Black History",
+    "category": "Engineering & Architecture",
+    "due": "2027-01-21",
+    "url": "https://www.demandstar.com/app/limited/bids/560823/details"
+   },
    {
     "county": "Charlotte",
     "agency": "Charlotte County BOCC",
-    "title": "Canine Explosives Detection Teams",
-    "category": "Other",
-    "due": "2026-12-28",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271363?tp=D"
-   },
-   {
-    "county": "Volusia",
-    "agency": "Volusia County",
-    "title": "Rolled Sod and Installation",
+    "title": "Fire/EMS Forestry Compliant Boots - Annual Contract",
     "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/volusia/projects/324187"
+    "due": "2027-01-06",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
    },
    {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Mowing & Trimming at 2 County Landfills",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/332709"
+    "county": "St. Lucie",
+    "agency": "City of Fort Pierce",
+    "title": "Notice of Intent to Make a Sole Source Purchase",
+    "category": "Notices & Events",
+    "due": "2026-12-22",
+    "url": "https://www.cityoffortpierce.com/bids.aspx?bidID=370"
    },
    {
-    "county": "Hillsborough",
-    "agency": "City of Tampa",
-    "title": "Cookstoves for Tampa Fire Rescue",
+    "county": "Polk",
+    "agency": "Polk County BOCC",
+    "title": "Polk County Central Jail Cell Door Replacement",
     "category": "Other",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/331309"
+    "due": "2027-01-20",
+    "url": "https://www.polkfl.gov/bid-form/bid-27-028/"
    }
   ],
-  "caption_default": "🦎 15 new government bids posted in Florida today, across 10 counties.\n\n📍 Charlotte: Canine Explosives Detection Teams\n📍 Clay: Veterinary Digital Radiography Imaging System\n📍 Escambia: Large Machine Mowing and Trimming Services Perdido Landfill and Beulah Landfill - Re-Solicit\n\nAll 674 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
-  "image": "social/2026-12-15-am.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-15-am.jpg"
+  "caption_default": "🦎 16 new government bids posted in Florida today, across 12 counties.\n\n📍 St. Johns: Planning, Design and Construction Administration Services for Florida Museum of Black History\n📍 Charlotte: Fire/EMS Forestry Compliant Boots - Annual Contract\n📍 St. Lucie: Notice of Intent to Make a Sole Source Purchase\n\nAll 672 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
+  "image": "social/2026-12-16-am.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-16-am.jpg"
  },
  "pm": {
-  "theme": "county_spotlight",
-  "headline": "Escambia County",
-  "subject": "Escambia",
-  "count": 47,
-  "new_this_week": 6,
+  "theme": "category_spotlight",
+  "headline": "Goods & Supplies",
+  "subject": "Goods & Supplies",
+  "count": 102,
+  "new_this_week": 13,
   "items": [
    {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Hazardous Tree Removal (8 sites open)",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/327408"
+    "county": "Polk",
+    "agency": "City of Bartow",
+    "title": "Hardware, Tools, and General Maintenance Supplies and Equipment",
+    "category": "Goods & Supplies",
+    "due": "2031-10-20",
+    "url": "https://procurement.opengov.com/portal/bartowfl"
    },
    {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Roof Rehab, 1201 Hawthorn Drive",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/331189"
+    "county": "Pinellas",
+    "agency": "Pinellas County BOCC",
+    "title": "General Solicitation for Emergency/Disaster Response Goods & Services",
+    "category": "Goods & Supplies",
+    "due": "2029-07-31",
+    "url": "https://procurement.opengov.com/portal/pinellasfl"
    },
    {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Residential Exterior Painting (3 homes open)",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/326857"
+    "county": "Charlotte",
+    "agency": "Charlotte County BOCC",
+    "title": "Fire/EMS Forestry Compliant Boots - Annual Contract",
+    "category": "Goods & Supplies",
+    "due": "2027-01-06",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
    },
    {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Café Services, West Florida Public Library",
-    "category": "Other",
+    "county": "Brevard",
+    "agency": "Brevard Public Schools",
+    "title": "27-0597-SS-JD Switch Vehicles",
+    "category": "Goods & Supplies",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/296144"
+    "url": "https://procurement.opengov.com/portal/brevardschools/projects/326021"
+   },
+   {
+    "county": "Broward",
+    "agency": "Broward County BOCC",
+    "title": "CAB - Inmarsat Satellite Phone Equipment | ORCAT",
+    "category": "Goods & Supplies",
+    "due": "",
+    "url": "https://broward.bonfirehub.com/opportunities/261995"
    }
   ],
-  "caption_default": "📍 County spotlight: Escambia. 47 open bids right now, 6 posted this week.\n\n• Professional Architectural Services - 2nd Posting\n• Task Order Solicitation for Code Enforcement- Re-solicit - 2nd Advertisement\n• Engineering Professional Services Continuing Contract - (2nd Advertisement)\n• 6,000W / 6KVA Uninterruptible Power Supply (UPS) System\n\nEvery Escambia bid 👉 https://floridabids.org",
-  "image": "social/2026-12-15-pm.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-15-pm.jpg"
+  "caption_default": "🔎 Goods & Supplies: 102 open Florida bids, 13 new this week.\n\n• Polk: Hardware, Tools, and General Maintenance Supplies and Equipment\n• Pinellas: General Solicitation for Emergency/Disaster Response Goods & Services\n• Charlotte: Fire/EMS Forestry Compliant Boots - Annual Contract\n• Brevard: 27-0597-SS-JD Switch Vehicles\n\nFilter by your business 👉 https://floridabids.org",
+  "image": "social/2026-12-16-pm.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-16-pm.jpg"
  },
  "video": {
   "note": "Pick 2-3 of these for the script: interesting to a small business, still time to respond.",
   "highlights": [
    {
+    "county": "St. Johns",
+    "agency": "St. Johns County BOCC",
+    "title": "Planning, Design and Construction Administration Services for Florida Museum of Black History",
+    "category": "Engineering & Architecture",
+    "due": "2027-01-21",
+    "url": "https://www.demandstar.com/app/limited/bids/560823/details"
+   },
+   {
     "county": "Charlotte",
     "agency": "Charlotte County BOCC",
-    "title": "Canine Explosives Detection Teams",
-    "category": "Other",
-    "due": "2026-12-28",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271363?tp=D"
-   },
-   {
-    "county": "Clay",
-    "agency": "Clay County BOCC",
-    "title": "Veterinary Digital Radiography Imaging System",
-    "category": "IT & Technology",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/claycounty/projects/322769"
-   },
-   {
-    "county": "Escambia",
-    "agency": "Escambia County BOCC",
-    "title": "Large Machine Mowing and Trimming Services Perdido Landfill and Beulah Landfill - Re-Solicit",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/332709"
-   },
-   {
-    "county": "Hillsborough",
-    "agency": "City of Tampa",
-    "title": "Intent to Single Source Pivoted Turnbuckle Steel Expandable Manhole Risers",
+    "title": "Fire/EMS Forestry Compliant Boots - Annual Contract",
     "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/331137"
+    "due": "2027-01-06",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
+   },
+   {
+    "county": "St. Lucie",
+    "agency": "City of Fort Pierce",
+    "title": "Notice of Intent to Make a Sole Source Purchase",
+    "category": "Notices & Events",
+    "due": "2026-12-22",
+    "url": "https://www.cityoffortpierce.com/bids.aspx?bidID=370"
+   },
+   {
+    "county": "Polk",
+    "agency": "Polk County BOCC",
+    "title": "Polk County Central Jail Cell Door Replacement",
+    "category": "Other",
+    "due": "2027-01-20",
+    "url": "https://www.polkfl.gov/bid-form/bid-27-028/"
    },
    {
     "county": "Miami-Dade",
-    "agency": "City of Homestead",
-    "title": "ITQ#168405 Purchase New OP Raw Water Pump",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/cityofhomestead/projects/330753"
+    "agency": "Miami-Dade County – Comm, Information & Technology",
+    "title": "Psr 202601401866",
+    "category": "Other",
+    "due": "2026-12-21",
+    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
    },
    {
-    "county": "Orange",
-    "agency": "Orange County BOCC",
-    "title": "Harbor Point Utility Improvements Project",
-    "category": "Construction",
+    "county": "Collier",
+    "agency": "Collier County BOCC",
+    "title": "Shadowlawn Elementary School Sidewalk - LAP Grant Funded",
+    "category": "Consulting & Professional Services",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/327029"
+    "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/332356"
    }
   ]
  },
@@ -154,141 +162,133 @@
   {
    "county": "Charlotte",
    "agency": "Charlotte County BOCC",
-   "title": "Canine Explosives Detection Teams",
-   "category": "Other",
-   "due": "2026-12-28",
-   "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271363?tp=D"
-  },
-  {
-   "county": "Clay",
-   "agency": "Clay County BOCC",
-   "title": "Veterinary Digital Radiography Imaging System",
-   "category": "IT & Technology",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/claycounty/projects/322769"
-  },
-  {
-   "county": "Escambia",
-   "agency": "Escambia County BOCC",
-   "title": "Large Machine Mowing and Trimming Services Perdido Landfill and Beulah Landfill - Re-Solicit",
-   "category": "Facilities & Maintenance",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/332709"
-  },
-  {
-   "county": "Escambia",
-   "agency": "Escambia County BOCC",
-   "title": "NED Home Rehab - 200 Louis Street",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/332172"
-  },
-  {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Cookstoves for Tampa Fire Rescue (Bid Discount)",
-   "category": "Other",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/331309"
-  },
-  {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "East Tampa CRA, Osborne Ave and 12th Street Project",
-   "category": "Other",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/259861"
-  },
-  {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Intent to Single Source Pivoted Turnbuckle Steel Expandable Manhole Risers",
+   "title": "Fire/EMS Forestry Compliant Boots - Annual Contract",
    "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/331137"
+   "due": "2027-01-06",
+   "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
   },
   {
-   "county": "Miami-Dade",
-   "agency": "City of Homestead",
-   "title": "ITQ#168405 Purchase New OP Raw Water Pump",
-   "category": "Facilities & Maintenance",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityofhomestead/projects/330753"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "City of North Miami Beach",
-   "title": "State Lobbying Services for Water and Wastewater Infrastructure and Utility Policy",
+   "county": "Collier",
+   "agency": "Collier County BOCC",
+   "title": "Shadowlawn Elementary School Sidewalk - LAP Grant Funded",
    "category": "Consulting & Professional Services",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/citynmb/projects/334049"
+   "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/332356"
+  },
+  {
+   "county": "Escambia",
+   "agency": "Escambia County BOCC",
+   "title": "Sole Source for Bioclean Treatment System",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/334146"
+  },
+  {
+   "county": "Hillsborough",
+   "agency": "City of Tampa",
+   "title": "Intent to Single Source for Auburn FilterSense Industrial Particulate Measurement Equipment",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/334421"
+  },
+  {
+   "county": "Hillsborough",
+   "agency": "City of Tampa",
+   "title": "WTE Grating 121526 PJR",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/334516"
+  },
+  {
+   "county": "Lake",
+   "agency": "City of Clermont",
+   "title": "Firefighter PPE Cleaning and Decontamination Equipment",
+   "category": "Facilities & Maintenance",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/clermontfl/projects/332320"
+  },
+  {
+   "county": "Lee",
+   "agency": "Lee County Port Authority",
+   "title": "Purchase and Delivery of Federal and Speer Law Enforcement Ammunition",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/flylcpa/projects/334332"
+  },
+  {
+   "county": "Miami-Dade",
+   "agency": "Miami-Dade County – Comm, Information & Technology",
+   "title": "Psr 202601401866",
+   "category": "Other",
+   "due": "2026-12-21",
+   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
   },
   {
    "county": "Orange",
    "agency": "Orange County BOCC",
-   "title": "Harbor Point Utility Improvements Project",
-   "category": "Construction",
+   "title": "Staff Augmentation – Pharmacy Support Services",
+   "category": "Other",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/327029"
-  },
-  {
-   "county": "Pinellas",
-   "agency": "City of St. Petersburg",
-   "title": "CMAR, Continuing Services for Water & Wastewater Services",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/stpete/projects/324360"
+   "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/311793"
   },
   {
    "county": "Pinellas",
    "agency": "Pinellas County BOCC",
-   "title": "McMullen Booth Rd Bridges Over Tampa Rd - Professional Design Consulting Services",
-   "category": "Engineering & Architecture",
+   "title": "2027 Tilling of Pinellas County Beaches-Sand Key, Treasure Island, and Long Key (PID 004487A, 002574A, 001516A)",
+   "category": "Other",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/pinellasfl/projects/332718"
+   "url": "https://procurement.opengov.com/portal/pinellasfl/projects/333702"
   },
   {
-   "county": "Putnam",
-   "agency": "Putnam County School District",
-   "title": "Notice of Intended Single Source Procurement – Sphero Educational Robotics and Accessories for NEFEC’s Computer Science and Robotics Lending Library",
+   "county": "Pinellas",
+   "agency": "City of St. Petersburg",
+   "title": "North Shore Elementary - SRTS (City Project No. 22051-112, FDOT FPN 443581 1 58 01)",
+   "category": "Other",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/stpete/projects/216299"
+  },
+  {
+   "county": "Polk",
+   "agency": "City of Lakeland",
+   "title": "Request for Qualification - Peterson Park Fishing Pier and Boardwalk Rehabilitation",
+   "category": "Construction",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/lakelandgov/projects/332830"
+  },
+  {
+   "county": "Polk",
+   "agency": "Polk County BOCC",
+   "title": "Polk County Central Jail Cell Door Replacement",
+   "category": "Other",
+   "due": "2027-01-20",
+   "url": "https://www.polkfl.gov/bid-form/bid-27-028/"
+  },
+  {
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Creditron Software",
    "category": "IT & Technology",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/myputnamschools/projects/334246"
+   "due": "2027-01-12",
+   "url": "https://www.demandstar.com/app/limited/bids/560817/details"
   },
   {
-   "county": "Seminole",
-   "agency": "Orlando Sanford International Airport",
-   "title": "Purchase and Delivery of Two (2) 7,000-Gallon Aircraft Refuelers",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/flysfb/projects/332751"
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Planning, Design and Construction Administration Services for Florida Museum of Black History",
+   "category": "Engineering & Architecture",
+   "due": "2027-01-21",
+   "url": "https://www.demandstar.com/app/limited/bids/560823/details"
   },
   {
-   "county": "Volusia",
-   "agency": "Volusia County",
-   "title": "Volusia County Rolled Sod and Installation",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/volusia/projects/324187"
+   "county": "St. Lucie",
+   "agency": "City of Fort Pierce",
+   "title": "Notice of Intent to Make a Sole Source Purchase",
+   "category": "Notices & Events",
+   "due": "2026-12-22",
+   "url": "https://www.cityoffortpierce.com/bids.aspx?bidID=370"
   }
  ],
  "closing_soon": [
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "RFI - ARC AirportIS Data and Reporting",
-   "category": "IT & Technology",
-   "due": "2026-12-15",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
-   "county": "Palm Beach",
-   "agency": "City of Lake Worth Beach",
-   "title": "IFB#27-101 - Vegetation Management Services for City of Lake Worth Beach Substations",
-   "category": "Facilities & Maintenance",
-   "due": "2026-12-15",
-   "url": "https://lakeworthbeachfl.bidsandtenders.net/Module/Tenders/en/Tender/Detail/f621e590-587a-4b5b-8598-a53fac5a4d43"
-  },
   {
    "county": "Martin",
    "agency": "Martin County BOCC",
@@ -368,14 +368,6 @@
    "category": "Facilities & Maintenance",
    "due": "2026-12-16",
    "url": "https://www.demandstar.com/app/limited/bids/556271/details"
-  },
-  {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Dirty Sulfuric Acid Removal and Disposal and Clean Sulfuric Acid Relocation and Transfer",
-   "category": "Goods & Supplies",
-   "due": "2026-12-16",
-   "url": "https://www.demandstar.com/app/limited/bids/559862/details"
   },
   {
    "county": "St. Johns",
@@ -472,6 +464,30 @@
    "category": "Consulting & Professional Services",
    "due": "2026-12-16",
    "url": "https://swa.bonfirehub.com/portal/?tab=openOpportunities"
+  },
+  {
+   "county": "Palm Beach",
+   "agency": "City of Lake Worth Beach",
+   "title": "RFP#27-200 - Fourth of July Drone Aerial Light Show",
+   "category": "Engineering & Architecture",
+   "due": "2026-12-16",
+   "url": "https://lakeworthbeachfl.bidsandtenders.net/Module/Tenders/en/Tender/Detail/b189f447-9ec2-4e65-9194-68376ea488e8"
+  },
+  {
+   "county": "Columbia",
+   "agency": "Columbia County BOCC",
+   "title": "Asphalt Repair and Maintenance",
+   "category": "Facilities & Maintenance",
+   "due": "2026-12-17",
+   "url": "https://www.columbiacountyfla.com/PurchasingBid.aspx?Id=1768"
+  },
+  {
+   "county": "Palm Beach",
+   "agency": "City of Greenacres",
+   "title": "City Hall Grounds Annual Landscape Maintenance",
+   "category": "Facilities & Maintenance",
+   "due": "2026-12-17",
+   "url": "https://www.demandstar.com/app/limited/bids/557873/details"
   }
  ]
 }
