@@ -17,36 +17,36 @@
   "counties": 14,
   "items": [
    {
-    "county": "Putnam",
-    "agency": "Putnam County BOCC",
-    "title": "Transportation, Treatment, and Disposal of Leachate",
+    "county": "Broward",
+    "agency": "City of Sunrise",
+    "title": "Plumbing, Backflow & Grease Trap Services",
     "category": "Facilities & Maintenance",
-    "due": "2027-01-27",
-    "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
+    "due": "2027-01-07",
+    "url": "https://www.demandstar.com/app/limited/bids/560985/details"
    },
    {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "Ship and Emergency Housing Rehabilitation Services",
-    "category": "Construction",
-    "due": "2027-01-21",
-    "url": "https://www.demandstar.com/app/limited/bids/560974/details"
+    "county": "Seminole",
+    "agency": "Seminole County BOCC",
+    "title": "Waste Tire Recycling Services",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/seminolefl/projects/329624"
    },
    {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Feasibility Study - Charlotte County Sheriff's Office Hangar",
-    "category": "Consulting & Professional Services",
-    "due": "2027-01-14",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271653?tp=D"
+    "county": "Alachua",
+    "agency": "Alachua County BOCC",
+    "title": "Annual Door Services",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/alachuacounty/projects/326037"
    },
    {
     "county": "Broward",
     "agency": "City of Sunrise",
-    "title": "Licensed Plumbing, Backflow Testing and Grease Trap Services",
-    "category": "Facilities & Maintenance",
-    "due": "2027-01-07",
-    "url": "https://www.demandstar.com/app/limited/bids/560985/details"
+    "title": "WiFi at Welleby Park",
+    "category": "Other",
+    "due": "2027-02-01",
+    "url": "https://www.demandstar.com/app/limited/bids/560953/details"
    }
   ],
   "caption_default": "🦎 22 new government bids posted in Florida today, across 14 counties.\n\n📍 Putnam: Transportation, Treatment, and Disposal of Leachate\n📍 St. Johns: Ship and Emergency Housing Rehabilitation Services\n📍 Charlotte: Feasibility Study - Charlotte County Sheriff's Office Hangar\n\nAll 667 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -59,36 +59,28 @@
   "count": 21,
   "items": [
    {
+    "county": "Polk",
+    "agency": "Polk County BOCC",
+    "title": "Mowing & Maintenance, Natural Resources Sites",
+    "category": "Facilities & Maintenance",
+    "due": "2026-12-23",
+    "url": "https://www.polkfl.gov/bid-form/bid-27-025/"
+   },
+   {
     "county": "St. Johns",
     "agency": "St. Johns County BOCC",
-    "title": "Misc. No. 3201 Splash Pad Maintenance Services",
+    "title": "Splash Pad Maintenance Services",
     "category": "Facilities & Maintenance",
     "due": "2026-12-22",
     "url": "https://www.demandstar.com/app/limited/bids/560161/details"
    },
    {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Design - Burnt Store Water Treatment Plant Hurricane Safe Room and Generator",
-    "category": "Engineering & Architecture",
-    "due": "2026-12-22",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271313?tp=D"
-   },
-   {
     "county": "Polk",
     "agency": "Polk County BOCC",
-    "title": "Mosquito Control Helicopter Maintenance for Parks & Natural Resources",
+    "title": "Mosquito Control Helicopter Maintenance",
     "category": "Facilities & Maintenance",
     "due": "2026-12-23",
     "url": "https://www.polkfl.gov/bid-form/bid-26-441/"
-   },
-   {
-    "county": "Duval",
-    "agency": "Duval County Public Schools",
-    "title": "Network Electronics",
-    "category": "IT & Technology",
-    "due": "2026-12-23",
-    "url": "https://www.demandstar.com/app/limited/bids/557254/details"
    },
    {
     "county": "Miami-Dade",
