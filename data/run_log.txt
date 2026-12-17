@@ -179,3 +179,4 @@ INFO scraper.emails: unparsed alert from GoBonfire.com: 'You have been invited t
 INFO run: open bids: 667 across 35 counties (removed 397 closed)
 social: 22 new today; am=new_today pm=closing_soon
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
+INFO digest: digest: 27 sent, 0 failed (daily)
