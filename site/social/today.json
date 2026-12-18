@@ -1,150 +1,143 @@
 {
- "date": "2026-12-17",
- "weekday": "Thursday",
- "nice_date": "Thursday, December 17",
+ "date": "2026-12-18",
+ "weekday": "Friday",
+ "nice_date": "Friday, December 18",
  "post_days": "Mon-Sat",
  "posts_today": true,
  "stats": {
-  "open": 667,
-  "new_today": 22,
-  "new_this_week": 82,
-  "closing_7_days": 21
+  "open": 674,
+  "new_today": 27,
+  "new_this_week": 92,
+  "closing_7_days": 17
  },
  "am": {
   "theme": "new_today",
-  "headline": "22 new Florida bids today",
-  "count": 22,
-  "counties": 14,
+  "headline": "27 new Florida bids today",
+  "count": 27,
+  "counties": 13,
   "items": [
    {
-    "county": "Broward",
-    "agency": "City of Sunrise",
-    "title": "Plumbing, Backflow & Grease Trap Services",
+    "county": "St. Johns",
+    "agency": "St. Johns County BOCC",
+    "title": "Janitorial Services for Emergency Management",
     "category": "Facilities & Maintenance",
-    "due": "2027-01-07",
-    "url": "https://www.demandstar.com/app/limited/bids/560985/details"
+    "due": "2027-01-13",
+    "url": "https://www.demandstar.com/app/limited/bids/560983/details"
    },
    {
-    "county": "Seminole",
-    "agency": "Seminole County BOCC",
-    "title": "Waste Tire Recycling Services",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/seminolefl/projects/329624"
+    "county": "Palm Beach",
+    "agency": "Village of Wellington",
+    "title": "State Housing Initiatives Partnership Program: 745 Sage Avenue",
+    "category": "Other",
+    "due": "2027-01-08",
+    "url": "https://www.demandstar.com/app/limited/bids/561077/details"
    },
    {
     "county": "Alachua",
     "agency": "Alachua County BOCC",
-    "title": "Annual Door Services",
-    "category": "Other",
+    "title": "Annual E-Rate Category 2 Switches and Access Points Refresh Project for Alachua County Library District",
+    "category": "IT & Technology",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/alachuacounty/projects/326037"
+    "url": "https://procurement.opengov.com/portal/alachuacounty/projects/328247"
    },
    {
     "county": "Broward",
-    "agency": "City of Sunrise",
-    "title": "WiFi at Welleby Park",
-    "category": "Other",
-    "due": "2027-02-01",
-    "url": "https://www.demandstar.com/app/limited/bids/560953/details"
+    "agency": "Town of Davie",
+    "title": "ITB-CW-27-10 F.E. Myers Submersible Grinder Pumps",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/davie-fl/projects/333229"
    }
   ],
-  "caption_default": "🦎 22 new government bids posted in Florida today, across 14 counties.\n\n📍 Putnam: Transportation, Treatment, and Disposal of Leachate\n📍 St. Johns: Ship and Emergency Housing Rehabilitation Services\n📍 Charlotte: Feasibility Study - Charlotte County Sheriff's Office Hangar\n\nAll 667 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
-  "image": "social/2026-12-17-am.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-17-am.jpg"
+  "caption_default": "🦎 27 new government bids posted in Florida today, across 13 counties.\n\n📍 St. Johns: Janitorial Services for Emergency Management\n📍 Palm Beach: State Housing Initiatives Partnership Program: 745 Sage Avenue\n📍 Alachua: Annual E-Rate Category 2 Switches and Access Points Refresh Project for Alachua County Library District\n\nAll 674 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
+  "image": "social/2026-12-18-am.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-18-am.jpg"
  },
  "pm": {
-  "theme": "closing_soon",
-  "headline": "Closing this week",
-  "count": 21,
-  "items": [
+  "theme": "week_recap",
+  "headline": "This week in Florida bids",
+  "count": 92,
+  "counties": [
    {
-    "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Mowing & Maintenance, Natural Resources Sites",
-    "category": "Facilities & Maintenance",
-    "due": "2026-12-23",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-025/"
+    "county": "Hillsborough",
+    "new": 10
    },
    {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "Splash Pad Maintenance Services",
-    "category": "Facilities & Maintenance",
-    "due": "2026-12-22",
-    "url": "https://www.demandstar.com/app/limited/bids/560161/details"
+    "county": "Volusia",
+    "new": 9
    },
    {
     "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Mosquito Control Helicopter Maintenance",
-    "category": "Facilities & Maintenance",
-    "due": "2026-12-23",
-    "url": "https://www.polkfl.gov/bid-form/bid-26-441/"
+    "new": 7
+   },
+   {
+    "county": "Escambia",
+    "new": 7
+   },
+   {
+    "county": "Broward",
+    "new": 6
    },
    {
     "county": "Miami-Dade",
-    "agency": "Miami-Dade County – Medical Examiner",
-    "title": "Service Agreement for Peak Generator",
-    "category": "Facilities & Maintenance",
-    "due": "2026-12-23",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+    "new": 5
    }
   ],
-  "caption_default": "⏰ Last call: 21 Florida bids close in the next 7 days. Don't miss a deadline.\n\n• St. Johns: Misc. No. 3201 Splash Pad Maintenance Services (due Dec 22)\n• Charlotte: Design - Burnt Store Water Treatment Plant Hurricane Safe Room and Generator (due Dec 22)\n• Polk: Mosquito Control Helicopter Maintenance for Parks & Natural Resources (due Dec 23)\n• Duval: Network Electronics (due Dec 23)\n\nFull list 👉 https://floridabids.org",
-  "image": "social/2026-12-17-pm.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-17-pm.jpg"
+  "open": 674,
+  "caption_default": "📊 This week: 92 new Florida government bids.\n\n• Hillsborough: 10 new\n• Volusia: 9 new\n• Polk: 7 new\n• Escambia: 7 new\n• Broward: 6 new\n\nGet them in your inbox every morning, free 👉 https://floridabids.org",
+  "image": "social/2026-12-18-pm.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-18-pm.jpg"
  },
  "video": {
   "note": "Pick 2-3 of these for the script: interesting to a small business, still time to respond.",
   "highlights": [
    {
-    "county": "Putnam",
-    "agency": "Putnam County BOCC",
-    "title": "Transportation, Treatment, and Disposal of Leachate",
-    "category": "Facilities & Maintenance",
-    "due": "2027-01-27",
-    "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
-   },
-   {
     "county": "St. Johns",
     "agency": "St. Johns County BOCC",
-    "title": "Ship and Emergency Housing Rehabilitation Services",
-    "category": "Construction",
-    "due": "2027-01-21",
-    "url": "https://www.demandstar.com/app/limited/bids/560974/details"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Feasibility Study - Charlotte County Sheriff's Office Hangar",
-    "category": "Consulting & Professional Services",
-    "due": "2027-01-14",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271653?tp=D"
-   },
-   {
-    "county": "Broward",
-    "agency": "City of Sunrise",
-    "title": "Licensed Plumbing, Backflow Testing and Grease Trap Services",
+    "title": "Janitorial Services for Emergency Management",
     "category": "Facilities & Maintenance",
-    "due": "2027-01-07",
-    "url": "https://www.demandstar.com/app/limited/bids/560985/details"
+    "due": "2027-01-13",
+    "url": "https://www.demandstar.com/app/limited/bids/560983/details"
    },
    {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County – Medical Examiner",
-    "title": "Service Agreement for Peak Generator",
-    "category": "Facilities & Maintenance",
-    "due": "2026-12-23",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+    "county": "Palm Beach",
+    "agency": "Village of Wellington",
+    "title": "State Housing Initiatives Partnership Program: 745 Sage Avenue",
+    "category": "Other",
+    "due": "2027-01-08",
+    "url": "https://www.demandstar.com/app/limited/bids/561077/details"
    },
    {
     "county": "Alachua",
     "agency": "Alachua County BOCC",
-    "title": "Solid Waste Disposal Services",
+    "title": "Annual E-Rate Category 2 Switches and Access Points Refresh Project for Alachua County Library District",
+    "category": "IT & Technology",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/alachuacounty/projects/328247"
+   },
+   {
+    "county": "Broward",
+    "agency": "Town of Davie",
+    "title": "ITB-CW-27-10 F.E. Myers Submersible Grinder Pumps",
     "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/alachuacounty/projects/280755"
+    "url": "https://procurement.opengov.com/portal/davie-fl/projects/333229"
+   },
+   {
+    "county": "Escambia",
+    "agency": "Escambia County BOCC",
+    "title": "CRA Hazardous Tree Removal at 2210 W. Mallory St.",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/334290"
+   },
+   {
+    "county": "Hillsborough",
+    "agency": "City of Plant City",
+    "title": "Public Safety Training Facility Site Preparation",
+    "category": "Consulting & Professional Services",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/plantcitygov/projects/329417"
    }
   ]
  },
@@ -152,197 +145,221 @@
   {
    "county": "Alachua",
    "agency": "Alachua County BOCC",
-   "title": "Annual Door Services",
+   "title": "Annual E-Rate Category 2 Switches and Access Points Refresh Project for Alachua County Library District",
+   "category": "IT & Technology",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/alachuacounty/projects/328247"
+  },
+  {
+   "county": "Broward",
+   "agency": "City of Dania Beach",
+   "title": "City of Dania Beach Vendor Survey 2026",
    "category": "Other",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/alachuacounty/projects/326037"
+   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/335601"
   },
   {
-   "county": "Alachua",
-   "agency": "Alachua County BOCC",
-   "title": "Solid Waste Disposal Services",
+   "county": "Broward",
+   "agency": "Town of Davie",
+   "title": "ITB-CW-27-10 F.E. Myers Submersible Grinder Pumps",
    "category": "Facilities & Maintenance",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/alachuacounty/projects/280755"
-  },
-  {
-   "county": "Bay",
-   "agency": "Bay County BOCC",
-   "title": "27-09 Pipeline Rd. Water Main Extension and Looping",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/baycountyfl/projects/334541"
-  },
-  {
-   "county": "Brevard",
-   "agency": "Brevard County BOCC",
-   "title": "Sole Source - Tetracore",
-   "category": "Goods & Supplies",
-   "due": "2026-12-21",
-   "url": "https://www.myvendorlink.com/external/bids?a=70"
+   "url": "https://procurement.opengov.com/portal/davie-fl/projects/333229"
   },
   {
    "county": "Broward",
    "agency": "City of Hollywood",
-   "title": "Professional Engineering Design Services - City of Hollywood- Tyler Street Conversion",
+   "title": "Professional Engineering Design Services - Various Locations - Highland Gardens",
    "category": "Engineering & Architecture",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/hollywoodfl/projects/266202"
-  },
-  {
-   "county": "Broward",
-   "agency": "City of Sunrise",
-   "title": "Licensed Plumbing, Backflow Testing and Grease Trap Services",
-   "category": "Facilities & Maintenance",
-   "due": "2027-01-07",
-   "url": "https://www.demandstar.com/app/limited/bids/560985/details"
-  },
-  {
-   "county": "Broward",
-   "agency": "City of Sunrise",
-   "title": "WiFi at Welleby Park",
-   "category": "Other",
-   "due": "2027-02-01",
-   "url": "https://www.demandstar.com/app/limited/bids/560953/details"
-  },
-  {
-   "county": "Charlotte",
-   "agency": "Charlotte County BOCC",
-   "title": "Design - Utilities Lab and Operations Building Safe Rooms and Generator",
-   "category": "Engineering & Architecture",
-   "due": "2027-01-13",
-   "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271543?tp=D"
-  },
-  {
-   "county": "Charlotte",
-   "agency": "Charlotte County BOCC",
-   "title": "Feasibility Study - Charlotte County Sheriff's Office Hangar",
-   "category": "Consulting & Professional Services",
-   "due": "2027-01-14",
-   "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271653?tp=D"
-  },
-  {
-   "county": "Collier",
-   "agency": "Collier County BOCC",
-   "title": "Closed-Loop Chilled Water & Cooling Tower Water Treatment Services",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/331846"
-  },
-  {
-   "county": "Collier",
-   "agency": "Collier County BOCC",
-   "title": "County Barn Rd Pathway-LAP-Grant Funded",
-   "category": "Consulting & Professional Services",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/collier-county-fl/projects/334438"
+   "url": "https://procurement.opengov.com/portal/hollywoodfl/projects/266218"
   },
   {
    "county": "Escambia",
    "agency": "Escambia County BOCC",
-   "title": "Task Order Solicitation for Marine Resources Waterway Sign Maintenance - FEMA",
+   "title": "CRA Hazardous Tree Removal at 2210 W. Mallory St.",
    "category": "Facilities & Maintenance",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/333065"
+   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/334290"
   },
   {
-   "county": "Lee",
-   "agency": "City of Cape Coral",
-   "title": "Purchase Exterior and Interior Fans",
+   "county": "Escambia",
+   "agency": "Escambia County BOCC",
+   "title": "CRA Hazardous Tree Removal at 6224 Vicksburg Dr.",
+   "category": "Facilities & Maintenance",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/334285"
+  },
+  {
+   "county": "Escambia",
+   "agency": "Escambia County BOCC",
+   "title": "Ellyson Industrial Park Stormwater Design - Restore",
+   "category": "Engineering & Architecture",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/334474"
+  },
+  {
+   "county": "Hillsborough",
+   "agency": "City of Tampa",
+   "title": "Portable Autoclave for Permit Microbiological Analyses (Re-Quote)",
    "category": "Other",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/capecoralfl/projects/327639"
+   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/335384"
   },
   {
-   "county": "Leon",
-   "agency": "Leon County BOCC",
-   "title": "Home Inspection and Environmental Testing",
-   "category": "Facilities & Maintenance",
+   "county": "Hillsborough",
+   "agency": "City of Plant City",
+   "title": "Public Safety Training Facility Site Preparation",
+   "category": "Consulting & Professional Services",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/leoncounty/projects/330736"
+   "url": "https://procurement.opengov.com/portal/plantcitygov/projects/329417"
   },
   {
-   "county": "Miami-Dade",
-   "agency": "City of Hialeah",
-   "title": "SAFE STREETS AND ROADS FOR ALL (SS4A) - Phase II Quick-Build Demonstration Projects Implementation and Evaluation",
+   "county": "Hillsborough",
+   "agency": "City of Tampa",
+   "title": "Shipping Containers and Pressure-Treated Blocks",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/334917"
+  },
+  {
+   "county": "Lake",
+   "agency": "City of Clermont",
+   "title": "Purchase of Dual-Vessel Water Rescue Boat System and Transport Trailer",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/clermontfl/projects/331284"
+  },
+  {
+   "county": "Palm Beach",
+   "agency": "Village of Wellington",
+   "title": "State Housing Initiatives Partnership Program: 745 Sage Avenue",
+   "category": "Other",
+   "due": "2027-01-08",
+   "url": "https://www.demandstar.com/app/limited/bids/561077/details"
+  },
+  {
+   "county": "Polk",
+   "agency": "Polk County BOCC",
+   "title": "2480 Pattie Lane, Fort Meade",
+   "category": "Other",
+   "due": "",
+   "url": "https://www.polkfl.gov/bid-form/dq-27-047/"
+  },
+  {
+   "county": "Polk",
+   "agency": "Polk County BOCC",
+   "title": "6606 Hwy 17 92 N, Davenport",
+   "category": "Other",
+   "due": "",
+   "url": "https://www.polkfl.gov/bid-form/dq-27-045/"
+  },
+  {
+   "county": "Polk",
+   "agency": "Polk County BOCC",
+   "title": "Inwood – Avenue E Nw Drainage Improvements",
    "category": "Construction",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/cityofhialeahfl/projects/326612"
+   "url": "https://www.polkfl.gov/bid-form/inwood-avenue-e-nw-drainage-improvements/"
   },
   {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County – Medical Examiner",
-   "title": "Service Agreement for Peak Generator",
-   "category": "Facilities & Maintenance",
-   "due": "2026-12-23",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
-   "county": "Orange",
-   "agency": "Orange County BOCC",
-   "title": "Temporary Labor Services - Utilities Maintenance Technician",
-   "category": "Facilities & Maintenance",
+   "county": "Polk",
+   "agency": "Polk County BOCC",
+   "title": "North Ridge Trail Phase 1",
+   "category": "Construction",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/321974"
-  },
-  {
-   "county": "Orange",
-   "agency": "Orange County BOCC",
-   "title": "Y27-711 Generator Replacement at Utilities Landfill Administration Building",
-   "category": "Facilities & Maintenance",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/333003"
+   "url": "https://www.polkfl.gov/bid-form/bid-26-227/"
   },
   {
    "county": "Putnam",
-   "agency": "Putnam County BOCC",
-   "title": "Transportation, Treatment, and Disposal of Leachate",
-   "category": "Facilities & Maintenance",
-   "due": "2027-01-27",
-   "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
+   "agency": "Putnam County School District",
+   "title": "Single Source – Heart Happy Films – Professional Video Production Services",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/myputnamschools/projects/335418"
   },
   {
    "county": "Seminole",
    "agency": "Seminole County BOCC",
-   "title": "Waste Tire Recycling Services",
+   "title": "CC-7467-26/NBM - Home Reconstruction at 2490 Byrd Ave., Sanford, FL 32771",
+   "category": "Construction",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/seminolefl/projects/328111"
+  },
+  {
+   "county": "Seminole",
+   "agency": "Seminole County BOCC",
+   "title": "Home Reconstruction at 483 Seaborn Ct., Altamonte Springs, FL 32714",
+   "category": "Construction",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/seminolefl/projects/332048"
+  },
+  {
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Janitorial Services for Emergency Management",
+   "category": "Facilities & Maintenance",
+   "due": "2027-01-13",
+   "url": "https://www.demandstar.com/app/limited/bids/560983/details"
+  },
+  {
+   "county": "Sumter",
+   "agency": "Villages Community Development Districts",
+   "title": "Complete Hearing Solutions",
+   "category": "Other",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/districtgov/projects/334497"
+  },
+  {
+   "county": "Volusia",
+   "agency": "City of Daytona Beach",
+   "title": "2723ITB - Police, Fire & Facilities Landscape & Irrigation Maintenance Services",
    "category": "Facilities & Maintenance",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/seminolefl/projects/329624"
+   "url": "https://procurement.opengov.com/portal/codb/projects/332870"
   },
   {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "YSI IQ SensorNet process monitoring",
-   "category": "Other",
-   "due": "2027-01-13",
-   "url": "https://www.demandstar.com/app/limited/bids/560951/details"
+   "county": "Volusia",
+   "agency": "Volusia County",
+   "title": "Bearings and Power Transmission Products",
+   "category": "Facilities & Maintenance",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/volusia/projects/327389"
   },
   {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Ship and Emergency Housing Rehabilitation Services",
+   "county": "Volusia",
+   "agency": "Volusia County",
+   "title": "DAB Passenger Boarding Bridge Replacement",
    "category": "Construction",
-   "due": "2027-01-21",
-   "url": "https://www.demandstar.com/app/limited/bids/560974/details"
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/volusia/projects/329389"
+  },
+  {
+   "county": "Volusia",
+   "agency": "Volusia County",
+   "title": "Emulsified Polymer",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/volusia/projects/332076"
+  },
+  {
+   "county": "Volusia",
+   "agency": "Volusia County",
+   "title": "Hazardous Waste Management Materials",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/volusia/projects/330057"
+  },
+  {
+   "county": "Walton",
+   "agency": "Walton County BOCC",
+   "title": "Quote for Painting Concrete Barrier Walls on Four Mile Creek Bridge on Bay Loop Rd.",
+   "category": "Construction",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/waltoncountyfl/projects/334127"
   }
  ],
  "closing_soon": [
-  {
-   "county": "Columbia",
-   "agency": "Columbia County BOCC",
-   "title": "Asphalt Repair and Maintenance",
-   "category": "Facilities & Maintenance",
-   "due": "2026-12-17",
-   "url": "https://www.columbiacountyfla.com/PurchasingBid.aspx?Id=1768"
-  },
-  {
-   "county": "Palm Beach",
-   "agency": "City of Greenacres",
-   "title": "City Hall Grounds Annual Landscape Maintenance",
-   "category": "Facilities & Maintenance",
-   "due": "2026-12-17",
-   "url": "https://www.demandstar.com/app/limited/bids/557873/details"
-  },
   {
    "county": "St. Johns",
    "agency": "St. Johns County BOCC",
@@ -440,14 +457,6 @@
    "url": "https://www.demandstar.com/app/limited/bids/560161/details"
   },
   {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "Alcohol and Drug Screen Products & Svcs",
-   "category": "Other",
-   "due": "2026-12-22",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
    "county": "Charlotte",
    "agency": "Charlotte County BOCC",
    "title": "Design - Burnt Store Water Treatment Plant Hurricane Safe Room and Generator",
@@ -478,14 +487,6 @@
    "category": "Facilities & Maintenance",
    "due": "2026-12-23",
    "url": "https://www.polkfl.gov/bid-form/bid-27-025/"
-  },
-  {
-   "county": "Polk",
-   "agency": "Polk County BOCC",
-   "title": "Willow Oak Fire Rescue Station",
-   "category": "Other",
-   "due": "2026-12-23",
-   "url": "https://www.polkfl.gov/bid-form/bid-27-052/"
   },
   {
    "county": "Miami-Dade",
