@@ -574,5 +574,15 @@
   "at": "2026-12-18T07:02-05:00",
   "id": "18085396373448725",
   "status": "posted"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "pm",
+  "platform": "facebook",
+  "theme": "week_recap",
+  "at": "2026-12-18T07:03-05:00",
+  "id": "122119425705546057",
+  "status": "scheduled",
+  "scheduled_for": "15:00"
  }
 ]
