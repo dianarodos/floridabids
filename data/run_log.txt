@@ -250,3 +250,4 @@ INFO scraper.emails: unparsed alert from GoBonfire.com: 'Hillsborough County has
 INFO run: open bids: 674 across 34 counties (removed 410 closed)
 social: 27 new today; am=new_today pm=week_recap
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
+INFO digest: digest: 27 sent, 0 failed (daily)
