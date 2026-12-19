@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-18 05:20 AM",
-  "updated_iso": "2026-12-18T05:20-05:00",
+  "updated": "2026-12-19 05:20 AM",
+  "updated_iso": "2026-12-19T05:20-05:00",
   "sources": [
    {
     "id": "brevard-vendorlink",
@@ -11,7 +11,7 @@
     "status": "ok",
     "count": 35,
     "new": 28,
-    "seconds": 5.9
+    "seconds": 6.6
    },
    {
     "id": "osceola-vendorlink",
@@ -20,7 +20,7 @@
     "url": "https://vendorlink.osceola.org/external/bids",
     "status": "error",
     "error": "TimeoutError: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until 'load'\n============================================================",
-    "seconds": 37.1
+    "seconds": 36.6
    },
    {
     "id": "charlotte-county",
@@ -30,7 +30,7 @@
     "status": "ok",
     "count": 10,
     "new": 0,
-    "seconds": 1.3
+    "seconds": 1.0
    },
    {
     "id": "columbia-county",
@@ -48,7 +48,7 @@
     "url": "https://c.lakecountyfl.gov/offices/procurement_services/view_all_bids.aspx",
     "status": "error",
     "error": "TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.",
-    "seconds": 61.4
+    "seconds": 61.8
    },
    {
     "id": "polk-county",
@@ -56,8 +56,8 @@
     "agency": "Polk County BOCC",
     "url": "https://www.polkfl.gov/business/procurement/",
     "status": "ok",
-    "count": 56,
-    "new": 4,
+    "count": 57,
+    "new": 1,
     "seconds": 0.3
    },
    {
@@ -68,7 +68,7 @@
     "status": "ok",
     "count": 5,
     "new": 0,
-    "seconds": 2.5
+    "seconds": 2.4
    },
    {
     "id": "jacksonville-oracle",
@@ -76,8 +76,8 @@
     "agency": "City of Jacksonville",
     "url": "https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179",
     "status": "error",
-    "error": "RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=3r1nmb22nzdrgs_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'",
-    "seconds": 63.3
+    "error": "RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=bw04g4d5vnco3p_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'",
+    "seconds": 62.5
    },
    {
     "id": "jaxport",
@@ -85,8 +85,8 @@
     "agency": "JAXPORT",
     "url": "https://www.jaxport.com/procurement/active-solicitations/?sort[7]=asc",
     "status": "error",
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /procurement/active-solicitations/?sort%5B7%5D=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x755af5d670b0>, 'Connection to www.jaxport.com timed out. (connect timeout=45)'))",
-    "seconds": 65.3
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /procurement/active-solicitations/?sort%5B7%5D=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7f6bf9a73ec0>, 'Connection to www.jaxport.com timed out. (connect timeout=45)'))",
+    "seconds": 65.5
    },
    {
     "id": "duval-schools-demandstar",
@@ -96,7 +96,7 @@
     "status": "ok",
     "count": 2,
     "new": 0,
-    "seconds": 2.3
+    "seconds": 0.3
    },
    {
     "id": "martin-demandstar",
@@ -106,7 +106,7 @@
     "status": "ok",
     "count": 4,
     "new": 0,
-    "seconds": 0.3
+    "seconds": 2.2
    },
    {
     "id": "wilton-manors-civicplus",
@@ -125,8 +125,8 @@
     "url": "https://www.demandstar.com/app/agencies/florida/village-of-wellington/procurement-opportunities/4cfc11bd-9874-4bb1-9fd6-a0fec5e16311/",
     "status": "ok",
     "count": 2,
-    "new": 1,
-    "seconds": 4.0
+    "new": 0,
+    "seconds": 3.9
    },
    {
     "id": "sunrise-demandstar",
@@ -136,7 +136,7 @@
     "status": "ok",
     "count": 4,
     "new": 0,
-    "seconds": 6.0
+    "seconds": 5.9
    },
    {
     "id": "tamarac-bidsandtenders",
@@ -146,7 +146,7 @@
     "status": "ok",
     "count": 3,
     "new": 0,
-    "seconds": 2.4
+    "seconds": 2.6
    },
    {
     "id": "sebastian-civicplus",
@@ -156,7 +156,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 0.6
+    "seconds": 0.7
    },
    {
     "id": "fort-lauderdale-infor",
@@ -165,7 +165,7 @@
     "url": "https://sms-fortlauderdale-prd.inforcloudsuite.com/fsm/SupplyManagementSupplier/list/SourcingEvent.XiOpenForBid?navigation=SourcingEvent%5BByCompany%5D%28_niu_,_niu_%29.OpenEventsNav&csk.SupplierGroup=COFL",
     "status": "error",
     "error": "RuntimeError: expected JSON, got None: ''",
-    "seconds": 2.4
+    "seconds": 2.5
    },
    {
     "id": "fellsmere-govaccess",
@@ -174,7 +174,7 @@
     "url": "https://www.cityoffellsmere.org/rfps",
     "status": "blocked",
     "error": "HTTP 403 from https://www.cityoffellsmere.org/rfps",
-    "seconds": 0.5
+    "seconds": 0.4
    },
    {
     "id": "westlake-govaccess",
@@ -184,7 +184,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 1.0
+    "seconds": 0.8
    },
    {
     "id": "fort-pierce-civicplus",
@@ -194,7 +194,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 0.7
+    "seconds": 0.8
    },
    {
     "id": "greenacres-demandstar",
@@ -204,7 +204,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 5.7
+    "seconds": 5.8
    },
    {
     "id": "hallandale-beach-page",
@@ -224,7 +224,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 3.3
+    "seconds": 0.7
    },
    {
     "id": "highland-beach-demandstar",
@@ -234,7 +234,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 7.2
+    "seconds": 7.1
    },
    {
     "id": "hillsboro-beach-watch",
@@ -244,7 +244,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 0.8
+    "seconds": 1.1
    },
    {
     "id": "hypoluxo-govaccess",
@@ -263,7 +263,7 @@
     "url": "https://www.indiantownfl.gov/rfps",
     "status": "blocked",
     "error": "HTTP 403 from https://www.indiantownfl.gov/rfps",
-    "seconds": 0.4
+    "seconds": 0.3
    },
    {
     "id": "jupiter-inlet-colony-watch",
@@ -282,7 +282,7 @@
     "url": "https://www.townoflcs.gov/rfps",
     "status": "blocked",
     "error": "HTTP 403 from https://www.townoflcs.gov/rfps",
-    "seconds": 0.4
+    "seconds": 0.6
    },
    {
     "id": "lake-park-watch",
@@ -291,7 +291,7 @@
     "url": "https://www.lakeparkflorida.gov/government/departments/town-clerk/bids-rfps/-folder-651",
     "status": "blocked",
     "error": "HTTP 403 from https://www.lakeparkflorida.gov/government/departments/town-clerk/bids-rfps/-folder-651",
-    "seconds": 0.2
+    "seconds": 0.3
    },
    {
     "id": "lake-worth-beach-bidsandtenders",
@@ -301,7 +301,7 @@
     "status": "ok",
     "count": 1,
     "new": 0,
-    "seconds": 2.5
+    "seconds": 2.2
    },
    {
     "id": "margate-civicplus",
@@ -311,7 +311,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 0.8
+    "seconds": 1.2
    },
    {
     "id": "oakland-park-civicplus",
@@ -321,7 +321,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 0.6
+    "seconds": 0.8
    },
    {
     "id": "pahokee-demandstar",
@@ -331,7 +331,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 6.1
+    "seconds": 6.9
    },
    {
     "id": "pembroke-park-page",
@@ -341,7 +341,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 0.6
+    "seconds": 1.1
    },
    {
     "id": "south-palm-beach-civicplus",
@@ -351,7 +351,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 1.1
+    "seconds": 0.9
    },
    {
     "id": "st-johns-demandstar",
@@ -359,9 +359,9 @@
     "agency": "St. Johns County BOCC",
     "url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
     "status": "ok",
-    "count": 12,
-    "new": 1,
-    "seconds": 7.9
+    "count": 14,
+    "new": 4,
+    "seconds": 8.0
    },
    {
     "id": "st-lucie-demandstar",
@@ -371,7 +371,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 9.5
+    "seconds": 9.4
    },
    {
     "id": "highlands-bidnet",
@@ -391,7 +391,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 2.0
+    "seconds": 4.2
    },
    {
     "id": "okeechobee-bidnet",
@@ -401,7 +401,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 4.1
+    "seconds": 2.0
    },
    {
     "id": "ace-theater-bidnet",
@@ -411,7 +411,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 5.7
+    "seconds": 5.2
    },
    {
     "id": "alachua-housing-bidnet",
@@ -431,7 +431,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 7.7
+    "seconds": 7.2
    },
    {
     "id": "bay-county-bidnet",
@@ -441,7 +441,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 7.8
+    "seconds": 8.0
    },
    {
     "id": "careersource-tampa-bay-bidnet",
@@ -451,7 +451,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 9.7
+    "seconds": 9.2
    },
    {
     "id": "cfx-bidnet",
@@ -471,7 +471,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 11.7
+    "seconds": 11.2
    },
    {
     "id": "brooksville-bidnet",
@@ -491,7 +491,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 13.6
+    "seconds": 13.2
    },
    {
     "id": "delray-beach-bidnet",
@@ -521,7 +521,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 13.9
+    "seconds": 13.8
    },
    {
     "id": "mary-esther-bidnet",
@@ -561,7 +561,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 13.8
+    "seconds": 13.9
    },
    {
     "id": "north-miami-beach-bidnet",
@@ -741,7 +741,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 14.8
+    "seconds": 14.0
    },
    {
     "id": "hernando-county-bidnet",
@@ -821,7 +821,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 15.8
+    "seconds": 16.0
    },
    {
     "id": "mbvca-bidnet",
@@ -831,7 +831,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 16.0
+    "seconds": 15.7
    },
    {
     "id": "mdc-bidnet",
@@ -898,7 +898,7 @@
     "status": "empty",
     "count": 0,
     "new": 0,
-    "seconds": 74.9
+    "seconds": 75.1
    },
    {
     "id": "miami-dade-informs",
@@ -906,9 +906,9 @@
     "agency": "Miami-Dade County",
     "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL",
     "status": "ok",
-    "count": 15,
+    "count": 14,
     "new": 0,
-    "seconds": 2.4
+    "seconds": 3.1
    },
    {
     "id": "miami-dade-construction",
@@ -917,7 +917,7 @@
     "url": "https://www.miamidade.gov/apps/isd/StratProc/Home/CurrentSolicitations",
     "status": "blocked",
     "error": "HTTP 403 from https://www.miamidade.gov/apps/isd/StratProc/Home/CurrentSolicitationsList",
-    "seconds": 0.3
+    "seconds": 0.1
    },
    {
     "id": "miami-dade-future",
@@ -931,9 +931,9 @@
   ],
   "email": {
    "status": "ok",
-   "messages": 34,
-   "bids": 32,
-   "unparsed": 2
+   "messages": 15,
+   "bids": 14,
+   "unparsed": 1
   },
   "alert_portals": {
    "opengov": 64,
@@ -976,132 +976,6 @@
  },
  "bids": [
   {
-   "source_id": "st-johns-demandstar",
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Dirty Sulfuric Acid Removal and Disposal and Clean Sulfuric Acid Relocation and Transfer",
-   "number": "QR-Misc. 3144-0-2027/CV",
-   "type": "",
-   "status": "Active",
-   "category": "Goods & Supplies",
-   "agency_category": "",
-   "posted": "2026-12-07",
-   "due": "2026-12-18",
-   "bid_url": "https://www.demandstar.com/app/limited/bids/559862/details",
-   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
-   "notes": "",
-   "origin": "direct",
-   "first_seen": "2026-12-08T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
-   "extra": {},
-   "key": "st-johns-demandstar::qr-misc. 3144-0-2027/cv"
-  },
-  {
-   "source_id": "st-johns-demandstar",
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Purchase of Reverse Osmosis Cartridge Filters for SJC Utilities",
-   "number": "QR-Misc 3160-0-2026/LB",
-   "type": "",
-   "status": "Active",
-   "category": "Goods & Supplies",
-   "agency_category": "",
-   "posted": "2026-12-02",
-   "due": "2026-12-18",
-   "bid_url": "https://www.demandstar.com/app/limited/bids/559356/details",
-   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
-   "notes": "",
-   "origin": "direct",
-   "first_seen": "2026-12-03T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
-   "extra": {},
-   "key": "st-johns-demandstar::qr-misc 3160-0-2026/lb"
-  },
-  {
-   "source_id": "st-johns-demandstar",
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Purchase of Same Day Materials",
-   "number": "QR-Misc 3103-0-2026/LB",
-   "type": "",
-   "status": "Active",
-   "category": "Goods & Supplies",
-   "agency_category": "",
-   "posted": "2026-12-01",
-   "due": "2026-12-18",
-   "bid_url": "https://www.demandstar.com/app/limited/bids/559245/details",
-   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
-   "notes": "",
-   "origin": "direct",
-   "first_seen": "2026-12-02T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
-   "extra": {},
-   "key": "st-johns-demandstar::qr-misc 3103-0-2026/lb"
-  },
-  {
-   "source_id": "st-johns-demandstar",
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Purchase of Vega Radar Sensors for SJC Utilities",
-   "number": "QR-Misc 3172-0-2026/LB",
-   "type": "",
-   "status": "Active",
-   "category": "Goods & Supplies",
-   "agency_category": "",
-   "posted": "2026-12-09",
-   "due": "2026-12-18",
-   "bid_url": "https://www.demandstar.com/app/limited/bids/560200/details",
-   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
-   "notes": "",
-   "origin": "direct",
-   "first_seen": "2026-12-10T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
-   "extra": {},
-   "key": "st-johns-demandstar::qr-misc 3172-0-2026/lb"
-  },
-  {
-   "source_id": "miami-dade-informs",
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "Financial Feasibility Consultant",
-   "number": "EVN0044812",
-   "type": "",
-   "status": "Open",
-   "category": "Consulting & Professional Services",
-   "agency_category": "",
-   "posted": "2026-11-04",
-   "due": "2026-12-18T14:00-05:00",
-   "bid_url": "",
-   "source_url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL",
-   "notes": "Find event EVN0044812 on the INFORMS public bidding page.",
-   "origin": "direct",
-   "first_seen": "2026-11-05T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
-   "extra": {},
-   "key": "miami-dade-informs::evn0044812"
-  },
-  {
-   "source_id": "miami-dade-informs",
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "Honeywell Avionics Protection Plan",
-   "number": "ITB0000028",
-   "type": "",
-   "status": "Open",
-   "category": "Other",
-   "agency_category": "",
-   "posted": "2026-10-26",
-   "due": "2026-12-18T14:00-05:00",
-   "bid_url": "",
-   "source_url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL",
-   "notes": "Find event ITB0000028 on the INFORMS public bidding page.",
-   "origin": "direct",
-   "first_seen": "2026-10-27T09:06-04:00",
-   "last_seen": "2026-12-18T05:20-05:00",
-   "extra": {},
-   "key": "miami-dade-informs::itb0000028"
-  },
-  {
    "source_id": "sunrise-demandstar",
    "county": "Broward",
    "agency": "City of Sunrise",
@@ -1118,7 +992,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-07T05:15-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "sunrise-demandstar::bid-bid 27-07-10-hr-0-2026/hr"
   },
@@ -1139,7 +1013,7 @@
    "notes": "Find event EVN0065312 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-12-16T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::evn0065312"
   },
@@ -1160,7 +1034,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-08T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "tamarac-bidsandtenders::iq20261204"
   },
@@ -1181,7 +1055,7 @@
    "notes": "Contact: rhiannon.mills@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-11-24T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-098"
   },
@@ -1202,7 +1076,7 @@
    "notes": "Search for 5191214 on the VendorLink page.",
    "origin": "direct",
    "first_seen": "2026-12-17T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "brevard-vendorlink::5191214"
   },
@@ -1223,7 +1097,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-10T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "st-johns-demandstar::qr-3201-0-2026/sa"
   },
@@ -1244,7 +1118,7 @@
    "notes": "Contact: Kimberly.Chamberlain@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-12-02T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-131"
   },
@@ -1265,7 +1139,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-11T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "duval-schools-demandstar::rfp-09-0-2027/lm"
   },
@@ -1286,7 +1160,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-10T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-441"
   },
@@ -1307,7 +1181,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-24T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-025"
   },
@@ -1328,7 +1202,7 @@
    "notes": "Find event EVN0066415 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-12-17T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::evn0066415"
   },
@@ -1349,7 +1223,7 @@
    "notes": "Find event ITB0000050 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-11-17T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::itb0000050"
   },
@@ -1370,7 +1244,7 @@
    "notes": "Contact: marla.balla@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-12-15T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-136"
   },
@@ -1391,7 +1265,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-23T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "lake-worth-beach-bidsandtenders::c1995e4a2052"
   },
@@ -1475,9 +1349,30 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-04T05:15-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-010"
+  },
+  {
+   "source_id": "st-johns-demandstar",
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Purchase of Vega Radar Sensors for SJC Utilities",
+   "number": "QR-Misc 3172-0-2026/LB",
+   "type": "",
+   "status": "Active",
+   "category": "Goods & Supplies",
+   "agency_category": "",
+   "posted": "2026-12-09",
+   "due": "2026-12-30",
+   "bid_url": "https://www.demandstar.com/app/limited/bids/560200/details",
+   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
+   "notes": "",
+   "origin": "direct",
+   "first_seen": "2026-12-10T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
+   "extra": {},
+   "key": "st-johns-demandstar::qr-misc 3172-0-2026/lb"
   },
   {
    "source_id": "backfill-volusia-county",
@@ -1522,6 +1417,48 @@
    "key": "backfill-city-of-pompano-beach::395870741ef6"
   },
   {
+   "source_id": "st-johns-demandstar",
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Purchase of Cisco Router Replacements & Trade-Ins",
+   "number": "QR-Misc 3199-0-2026/LB",
+   "type": "",
+   "status": "Active",
+   "category": "Goods & Supplies",
+   "agency_category": "",
+   "posted": "2026-12-18",
+   "due": "2027-01-04",
+   "bid_url": "https://www.demandstar.com/app/limited/bids/561284/details",
+   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
+   "notes": "",
+   "origin": "direct",
+   "first_seen": "2026-12-19T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
+   "extra": {},
+   "key": "st-johns-demandstar::qr-misc 3199-0-2026/lb"
+  },
+  {
+   "source_id": "miami-dade-informs",
+   "county": "Miami-Dade",
+   "agency": "Miami-Dade County",
+   "title": "Honeywell Avionics Protection Plan",
+   "number": "ITB0000028",
+   "type": "",
+   "status": "Open",
+   "category": "Other",
+   "agency_category": "",
+   "posted": "2026-10-26",
+   "due": "2027-01-04T14:00-05:00",
+   "bid_url": "",
+   "source_url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL",
+   "notes": "Find event ITB0000028 on the INFORMS public bidding page.",
+   "origin": "direct",
+   "first_seen": "2026-10-27T09:06-04:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {},
+   "key": "miami-dade-informs::itb0000028"
+  },
+  {
    "source_id": "brevard-vendorlink",
    "county": "Brevard",
    "agency": "Brevard County BOCC",
@@ -1538,7 +1475,7 @@
    "notes": "Search for B-6-27-05 on the VendorLink page.",
    "origin": "direct",
    "first_seen": "2026-12-09T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "brevard-vendorlink::b-6-27-05"
   },
@@ -1559,7 +1496,7 @@
    "notes": "Search for RFP-7-27-06 on the VendorLink page.",
    "origin": "direct",
    "first_seen": "2026-12-10T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "brevard-vendorlink::rfp-7-27-06"
   },
@@ -1580,7 +1517,7 @@
    "notes": "Find event ITB0000055 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-12-04T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::itb0000055"
   },
@@ -1601,7 +1538,7 @@
    "notes": "Find event E26WS02 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-11-26T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::e26ws02"
   },
@@ -1622,7 +1559,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-24T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "martin-demandstar::rfp-3800-0-2027/klb"
   },
@@ -1643,7 +1580,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-01T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "martin-demandstar::rfb-3802-0-2027/klb"
   },
@@ -1769,7 +1706,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-21T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-433"
   },
@@ -1790,9 +1727,30 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-11T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "st-johns-demandstar::ss-ss 3194-0-2026/lb"
+  },
+  {
+   "source_id": "st-johns-demandstar",
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Purchase of Same Day Materials",
+   "number": "QR-Misc 3103-0-2026/LB",
+   "type": "",
+   "status": "Active",
+   "category": "Goods & Supplies",
+   "agency_category": "",
+   "posted": "2026-12-01",
+   "due": "2027-01-06",
+   "bid_url": "https://www.demandstar.com/app/limited/bids/559245/details",
+   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
+   "notes": "",
+   "origin": "direct",
+   "first_seen": "2026-12-02T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
+   "extra": {},
+   "key": "st-johns-demandstar::qr-misc 3103-0-2026/lb"
   },
   {
    "source_id": "st-johns-demandstar",
@@ -1811,7 +1769,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-11T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "st-johns-demandstar::ss-ss 3183-0-2026/lb"
   },
@@ -1832,7 +1790,7 @@
    "notes": "Search for B-2-26-42 on the VendorLink page.",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "brevard-vendorlink::b-2-26-42"
   },
@@ -1853,7 +1811,7 @@
    "notes": "Contact: Ariel.Johnson@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-11-25T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-130"
   },
@@ -1874,7 +1832,7 @@
    "notes": "Contact: Krista.Vigne@CharlotteCountyFl.gov",
    "origin": "direct",
    "first_seen": "2026-12-16T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-180"
   },
@@ -1895,7 +1853,7 @@
    "notes": "Contact: Kimberly.Chamberlain@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-12-12T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-162"
   },
@@ -1916,7 +1874,7 @@
    "notes": "Open the viewer and click the bid to see its documents.",
    "origin": "direct",
    "first_seen": "2026-11-24T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "putnam-county::27-03"
   },
@@ -1937,7 +1895,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-18T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "tamarac-bidsandtenders::86cb71f60eea"
   },
@@ -1958,7 +1916,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-17T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "sunrise-demandstar::bid-bid27-14-11-es-0-2027/es"
   },
@@ -1979,7 +1937,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-08T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "sunrise-demandstar::rfp-rfp 27-01-10-es-0-2027/es"
   },
@@ -2000,7 +1958,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-24T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "duval-schools-demandstar::rfp-10-0-2027/lm"
   },
@@ -2021,7 +1979,7 @@
    "notes": "Search for B-6-27-15 on the VendorLink page.",
    "origin": "direct",
    "first_seen": "2026-12-01T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "brevard-vendorlink::b-6-27-15"
   },
@@ -2042,7 +2000,7 @@
    "notes": "Open the viewer and click the bid to see its documents.",
    "origin": "direct",
    "first_seen": "2026-11-24T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "putnam-county::27-02"
   },
@@ -2063,7 +2021,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-18T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wellington-demandstar::rqt-745-0-2026/as"
   },
@@ -2084,7 +2042,7 @@
    "notes": "Find event CL00000013 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-10-24T21:31-04:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::cl00000013"
   },
@@ -2105,7 +2063,7 @@
    "notes": "Find event EVN0001094 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-11-17T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::evn0001094"
   },
@@ -2126,7 +2084,7 @@
    "notes": "Contact: rhiannon.mills@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-12-11T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-128"
   },
@@ -2147,7 +2105,7 @@
    "notes": "Open the viewer and click the bid to see its documents.",
    "origin": "direct",
    "first_seen": "2026-11-26T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "putnam-county::27-04"
   },
@@ -2168,7 +2126,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-04T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "tamarac-bidsandtenders::27-03r"
   },
@@ -2189,7 +2147,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-16T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "st-johns-demandstar::ss-ss 2115r-0-2027/km"
   },
@@ -2210,7 +2168,7 @@
    "notes": "Find event E26WS03 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-11-26T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::e26ws03"
   },
@@ -2231,7 +2189,7 @@
    "notes": "Search for RFP-1-27-04 on the VendorLink page.",
    "origin": "direct",
    "first_seen": "2026-12-04T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "brevard-vendorlink::rfp-1-27-04"
   },
@@ -2252,7 +2210,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-14T05:17-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "martin-demandstar::rfp-3803-0-2027/klb"
   },
@@ -2273,7 +2231,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-11T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "martin-demandstar::rfb-3804-0-2027/klb"
   },
@@ -2365,6 +2323,27 @@
    "source_id": "polk-county",
    "county": "Polk",
    "agency": "Polk County BOCC",
+   "title": "Landfill Cover Soil",
+   "number": "Bid 27-071",
+   "type": "",
+   "status": "Open",
+   "category": "Other",
+   "agency_category": "",
+   "posted": "",
+   "due": "2027-01-13",
+   "bid_url": "https://www.polkfl.gov/bid-form/bid-27-071/",
+   "source_url": "https://www.polkfl.gov/business/procurement/",
+   "notes": "",
+   "origin": "direct",
+   "first_seen": "2026-12-19T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
+   "extra": {},
+   "key": "polk-county::bid 27-071"
+  },
+  {
+   "source_id": "polk-county",
+   "county": "Polk",
+   "agency": "Polk County BOCC",
    "title": "Sale of Surplus Land - 1111-1119 W. Pipkin Road, Lakeland, FL",
    "number": "Bid 27-057",
    "type": "Property sale / lease",
@@ -2378,7 +2357,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-08T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-057"
   },
@@ -2399,7 +2378,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-08T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-060"
   },
@@ -2420,7 +2399,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-08T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-059"
   },
@@ -2441,7 +2420,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-09T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-061"
   },
@@ -2462,7 +2441,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-21T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-052"
   },
@@ -2483,7 +2462,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-18T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "st-johns-demandstar::qr-misc 3104-0-2027/km"
   },
@@ -2504,7 +2483,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-17T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "st-johns-demandstar::ss-ss 2696r-0-2027/cv"
   },
@@ -2546,7 +2525,7 @@
    "notes": "Search for B-7-27-12 on the VendorLink page.",
    "origin": "direct",
    "first_seen": "2026-11-14T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "brevard-vendorlink::b-7-27-12"
   },
@@ -2567,7 +2546,7 @@
    "notes": "Contact: stacey.trowbridge@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-12-11T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-167"
   },
@@ -2588,7 +2567,7 @@
    "notes": "Open the viewer and click the bid to see its documents.",
    "origin": "direct",
    "first_seen": "2026-12-02T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "putnam-county::27-05"
   },
@@ -2609,7 +2588,7 @@
    "notes": "Contact: rhiannon.mills@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-12-17T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-154"
   },
@@ -2630,9 +2609,30 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-01T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wellington-demandstar::itb-itb 002-27/mm-0-2026/mm"
+  },
+  {
+   "source_id": "st-johns-demandstar",
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "International Code Council 2026 FL Building Code Books Purchase",
+   "number": "SS-SS 3211-0-2026/LB",
+   "type": "",
+   "status": "Active",
+   "category": "Other",
+   "agency_category": "",
+   "posted": "2026-12-18",
+   "due": "2027-01-14",
+   "bid_url": "https://www.demandstar.com/app/limited/bids/561216/details",
+   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
+   "notes": "",
+   "origin": "direct",
+   "first_seen": "2026-12-19T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
+   "extra": {},
+   "key": "st-johns-demandstar::ss-ss 3211-0-2026/lb"
   },
   {
    "source_id": "charlotte-county",
@@ -2651,7 +2651,7 @@
    "notes": "Contact: Kimberly.Chamberlain@charlottecountyfl.gov",
    "origin": "direct",
    "first_seen": "2026-12-17T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "charlotte-county::27-165"
   },
@@ -2672,7 +2672,7 @@
    "notes": "Find event EVN0049474 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-11-10T05:21-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::evn0049474"
   },
@@ -2693,7 +2693,7 @@
    "notes": "Find event EVN0042430 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-10-24T21:31-04:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::evn0042430"
   },
@@ -2714,7 +2714,7 @@
    "notes": "Find event E23TP12 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-12-11T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::e23tp12"
   },
@@ -2735,9 +2735,30 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-16T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-028"
+  },
+  {
+   "source_id": "st-johns-demandstar",
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Northwest Water Treatment Plant 12 MG Expansion",
+   "number": "SB-3177-0-2027/DF",
+   "type": "",
+   "status": "Active",
+   "category": "Construction",
+   "agency_category": "",
+   "posted": "2026-12-18",
+   "due": "2027-01-20",
+   "bid_url": "https://www.demandstar.com/app/limited/bids/561251/details",
+   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
+   "notes": "",
+   "origin": "direct",
+   "first_seen": "2026-12-19T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
+   "extra": {},
+   "key": "st-johns-demandstar::sb-3177-0-2027/df"
   },
   {
    "source_id": "miami-dade-informs",
@@ -2756,9 +2777,30 @@
    "notes": "Find event ITB0000035 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-11-17T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::itb0000035"
+  },
+  {
+   "source_id": "st-johns-demandstar",
+   "county": "St. Johns",
+   "agency": "St. Johns County BOCC",
+   "title": "Lease and Operation of the Bait Shop and Waterfront Concession at Vilano Beach Boat Ramp",
+   "number": "RFP-3221-0-2026/SA",
+   "type": "RFP",
+   "status": "Active",
+   "category": "Property & Real Estate",
+   "agency_category": "",
+   "posted": "2026-12-18",
+   "due": "2027-01-21",
+   "bid_url": "https://www.demandstar.com/app/limited/bids/561285/details",
+   "source_url": "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
+   "notes": "",
+   "origin": "direct",
+   "first_seen": "2026-12-19T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
+   "extra": {},
+   "key": "st-johns-demandstar::rfp-3221-0-2026/sa"
   },
   {
    "source_id": "st-johns-demandstar",
@@ -2777,7 +2819,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-16T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "st-johns-demandstar::rfq-2987-0-2027/gl"
   },
@@ -2798,7 +2840,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-17T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "st-johns-demandstar::rfq-2631-0-2027/gl"
   },
@@ -2819,7 +2861,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-11T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "hallandale-beach-page::rfq 26-27-02"
   },
@@ -2864,7 +2906,7 @@
    "notes": "Open the viewer and click the bid to see its documents.",
    "origin": "direct",
    "first_seen": "2026-12-17T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "putnam-county::27-06"
   },
@@ -2885,7 +2927,7 @@
    "notes": "Find event RFP0000014 on the INFORMS public bidding page.",
    "origin": "direct",
    "first_seen": "2026-11-16T05:20-05:00",
-   "last_seen": "2026-12-18T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
    "extra": {},
    "key": "miami-dade-informs::rfp0000014"
   },
@@ -2906,7 +2948,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-17T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "sunrise-demandstar::rfp-rfp 27-02-10-hr-0-2026/hr"
   },
@@ -3731,7 +3773,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2026-14 - re-bid"
   },
@@ -3752,7 +3794,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2026-15"
   },
@@ -3773,7 +3815,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2026-16"
   },
@@ -3794,7 +3836,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2027-01"
   },
@@ -3815,7 +3857,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2027-02"
   },
@@ -3836,7 +3878,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-10-29T06:15-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2027-03"
   },
@@ -3857,7 +3899,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-10-30T06:15-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2027-04"
   },
@@ -3878,7 +3920,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-11-20T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2027-05"
   },
@@ -3899,7 +3941,7 @@
    "notes": "Closes: Upon Contract",
    "origin": "direct",
    "first_seen": "2026-12-02T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "wilton-manors-civicplus::2027-06"
   },
@@ -4195,30 +4237,6 @@
    "source_id": "opengov-hollywoodfl",
    "county": "Broward",
    "agency": "City of Hollywood",
-   "title": "Lift Station E-08 Backup Electrical Power Generator (Project No. 25-8071A)",
-   "number": "#323033",
-   "type": "",
-   "status": "Open",
-   "category": "Construction",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/hollywoodfl/projects/323033",
-   "source_url": "https://procurement.opengov.com/portal/hollywoodfl",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "323033",
-    "subject": "New Opportunity Issued by City of Hollywood: Lift Station E-08 Backup Electrical Power Generator (Project No. 25-8071A)"
-   },
-   "key": "opengov-hollywoodfl::#323033"
-  },
-  {
-   "source_id": "opengov-hollywoodfl",
-   "county": "Broward",
-   "agency": "City of Hollywood",
    "title": "Microbial Water/Wastewater Testing Kits",
    "number": "#330821",
    "type": "",
@@ -4408,30 +4426,6 @@
    "key": "bonfire-broward::#254815"
   },
   {
-   "source_id": "bonfire-broward",
-   "county": "Broward",
-   "agency": "Broward County BOCC",
-   "title": "Pre-Solicitation Notice for Design Criteria Package for Broward County Convention Center New Parking Garage",
-   "number": "#260757",
-   "type": "Pre-solicitation",
-   "status": "Open",
-   "category": "Engineering & Architecture",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://broward.bonfirehub.com/opportunities/260757",
-   "source_url": "https://broward.bonfirehub.com/portal/?tab=openOpportunities",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-07T05:19-05:00",
-   "extra": {
-    "project_id": "260757",
-    "subject": "You have some new Euna bid matches!"
-   },
-   "key": "bonfire-broward::#260757"
-  },
-  {
    "source_id": "opengov-hollywoodfl",
    "county": "Broward",
    "agency": "City of Hollywood",
@@ -4528,30 +4522,6 @@
    "key": "opengov-davie-fl::rs-26-62"
   },
   {
-   "source_id": "opengov-davie-fl",
-   "county": "Broward",
-   "agency": "Town of Davie",
-   "title": "RFQ# RS-27-05 Construction Engineering and Inspection Services for Orange Drive (SW 92 Avenue to SW 67 Avenue)",
-   "number": "RS-27-05",
-   "type": "Quote",
-   "status": "Open",
-   "category": "Engineering & Architecture",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/davie-fl/projects/295581",
-   "source_url": "https://procurement.opengov.com/portal/davie-fl",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-12-03T05:21-05:00",
-   "extra": {
-    "project_id": "295581",
-    "subject": "New Opportunity Issued by Town of Davie: RFQ# RS-27-05 Construction Engineering and Inspection Services for Orange Drive (SW 92 Avenue to SW 67 Avenue)"
-   },
-   "key": "opengov-davie-fl::rs-27-05"
-  },
-  {
    "source_id": "opengov-pembrokepines",
    "county": "Broward",
    "agency": "City of Pembroke Pines",
@@ -4622,30 +4592,6 @@
     "subject": "You have some new Euna bid matches!"
    },
    "key": "bonfire-broward::#261033"
-  },
-  {
-   "source_id": "opengov-pembrokepines",
-   "county": "Broward",
-   "agency": "City of Pembroke Pines",
-   "title": "ShareFile Software Licensing Renewal",
-   "number": "#321690",
-   "type": "",
-   "status": "Open",
-   "category": "IT & Technology",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/pembrokepines/projects/321690",
-   "source_url": "https://procurement.opengov.com/portal/pembrokepines",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "321690",
-    "subject": "New Opportunity Issued by City of Pembroke Pines: ShareFile Software Licensing Renewal"
-   },
-   "key": "opengov-pembrokepines::#321690"
   },
   {
    "source_id": "opengov-daniabeachfl",
@@ -4742,30 +4688,6 @@
     "subject": "New Opportunity Issued by City of Pompano Beach, FL: Utilities Field Engineering & Professional Services"
    },
    "key": "opengov-copbfl::#325025"
-  },
-  {
-   "source_id": "opengov-pembrokepines",
-   "county": "Broward",
-   "agency": "City of Pembroke Pines",
-   "title": "Veeam Software Support and Maintenance Renewal",
-   "number": "#322434",
-   "type": "",
-   "status": "Open",
-   "category": "IT & Technology",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/pembrokepines/projects/322434",
-   "source_url": "https://procurement.opengov.com/portal/pembrokepines",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322434",
-    "subject": "New Opportunity Issued by City of Pembroke Pines: Veeam Software Support and Maintenance Renewal"
-   },
-   "key": "opengov-pembrokepines::#322434"
   },
   {
    "source_id": "opengov-citrusfl",
@@ -5150,6 +5072,30 @@
     "subject": "New Opportunity Issued by Clay County: Notice of Intended Single Source Purchase - Extrication Equipment"
    },
    "key": "opengov-claycounty::#327202"
+  },
+  {
+   "source_id": "opengov-claycounty",
+   "county": "Clay",
+   "agency": "Clay County BOCC",
+   "title": "Rental of Portable Toilets - Countywide",
+   "number": "#332100",
+   "type": "",
+   "status": "Open",
+   "category": "Goods & Supplies",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/claycounty/projects/332100",
+   "source_url": "https://procurement.opengov.com/portal/claycounty",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "332100",
+    "subject": "New Opportunity Issued by Clay County: Rental of Portable Toilets - Countywide"
+   },
+   "key": "opengov-claycounty::#332100"
   },
   {
    "source_id": "opengov-claycounty",
@@ -5606,6 +5552,30 @@
     "subject": "New Opportunity Issued by County of Collier, FL: Tamiami Wells 6, 23 & 25 MCC Replacement"
    },
    "key": "opengov-collier-county-fl::#316718"
+  },
+  {
+   "source_id": "opengov-jacksonvillebeachfl",
+   "county": "Duval",
+   "agency": "City of Jacksonville Beach",
+   "title": "954 AAC Goldenrod Aluminum Conductor",
+   "number": "#335799",
+   "type": "",
+   "status": "Open",
+   "category": "Other",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/jacksonvillebeachfl/projects/335799",
+   "source_url": "https://procurement.opengov.com/portal/jacksonvillebeachfl",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "335799",
+    "subject": "New Opportunity Issued by City of Jacksonville Beach, FL: 954 AAC Goldenrod Aluminum Conductor"
+   },
+   "key": "opengov-jacksonvillebeachfl::#335799"
   },
   {
    "source_id": "opengov-jacksonvillebeachfl",
@@ -6211,30 +6181,6 @@
    "source_id": "opengov-escambiacountyfl",
    "county": "Escambia",
    "agency": "Escambia County BOCC",
-   "title": "Cafe Services at the West Florida Public Library - Pensacola",
-   "number": "#296144",
-   "type": "",
-   "status": "Open",
-   "category": "Other",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/296144",
-   "source_url": "https://procurement.opengov.com/portal/escambiacountyfl",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "296144",
-    "subject": "New Opportunity Issued by Escambia County: Cafe Services at the West Florida Public Library - Pensacola"
-   },
-   "key": "opengov-escambiacountyfl::#296144"
-  },
-  {
-   "source_id": "opengov-escambiacountyfl",
-   "county": "Escambia",
-   "agency": "Escambia County BOCC",
    "title": "Community Corrections Case Management Software System",
    "number": "#310117",
    "type": "",
@@ -6422,54 +6368,6 @@
     "subject": "New Opportunity Issued by Escambia County: Large Machine Mowing and Trimming Services Perdido Landfill and Beulah Landfill - Re-Solicit"
    },
    "key": "opengov-escambiacountyfl::#332709"
-  },
-  {
-   "source_id": "opengov-escambiacountyfl",
-   "county": "Escambia",
-   "agency": "Escambia County BOCC",
-   "title": "Maintenance Support for Priority Dispatch Software Sole Source 26-27",
-   "number": "#322696",
-   "type": "Sole source",
-   "status": "Open",
-   "category": "IT & Technology",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/322696",
-   "source_url": "https://procurement.opengov.com/portal/escambiacountyfl",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322696",
-    "subject": "New Opportunity Issued by Escambia County: Maintenance Support for Priority Dispatch Software Sole Source 26-27"
-   },
-   "key": "opengov-escambiacountyfl::#322696"
-  },
-  {
-   "source_id": "opengov-escambiacountyfl",
-   "county": "Escambia",
-   "agency": "Escambia County BOCC",
-   "title": "Myrtle Grove Fire Station 11 - Pre-Engineered Metal Building System",
-   "number": "#322452",
-   "type": "",
-   "status": "Open",
-   "category": "Other",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/escambiacountyfl/projects/322452",
-   "source_url": "https://procurement.opengov.com/portal/escambiacountyfl",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322452",
-    "subject": "New Opportunity Issued by Escambia County: Myrtle Grove Fire Station 11 - Pre-Engineered Metal Building System"
-   },
-   "key": "opengov-escambiacountyfl::#322452"
   },
   {
    "source_id": "opengov-escambiacountyfl",
@@ -7195,6 +7093,30 @@
    "source_id": "opengov-cityoftampa",
    "county": "Hillsborough",
    "agency": "City of Tampa",
+   "title": "Community Redevelopment Agency Grant Management Software",
+   "number": "#329194",
+   "type": "",
+   "status": "Open",
+   "category": "Property & Real Estate",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/cityoftampa/projects/329194",
+   "source_url": "https://procurement.opengov.com/portal/cityoftampa",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "329194",
+    "subject": "New Opportunity Issued by City of Tampa: Community Redevelopment Agency Grant Management Software"
+   },
+   "key": "opengov-cityoftampa::#329194"
+  },
+  {
+   "source_id": "opengov-cityoftampa",
+   "county": "Hillsborough",
+   "agency": "City of Tampa",
    "title": "Condenser water Pump repair",
    "number": "#328980",
    "type": "",
@@ -7699,6 +7621,30 @@
    "source_id": "opengov-cityoftampa",
    "county": "Hillsborough",
    "agency": "City of Tampa",
+   "title": "Intent to Single Source - LIMS Software Training, Support, and Maintenance",
+   "number": "#335900",
+   "type": "Sole source",
+   "status": "Open",
+   "category": "IT & Technology",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/cityoftampa/projects/335900",
+   "source_url": "https://procurement.opengov.com/portal/cityoftampa",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "335900",
+    "subject": "New Opportunity Issued by City of Tampa: Intent to Single Source - LIMS Software Training, Support, and Maintenance"
+   },
+   "key": "opengov-cityoftampa::#335900"
+  },
+  {
+   "source_id": "opengov-cityoftampa",
+   "county": "Hillsborough",
+   "agency": "City of Tampa",
    "title": "Intent to Single Source - SPIRAC Replacement Parts",
    "number": "#323946",
    "type": "Sole source",
@@ -8174,30 +8120,6 @@
     "subject": "New Opportunity Issued by City of Tampa: Intent to Single Source – Fire Equipment Testing and Repair Services"
    },
    "key": "opengov-cityoftampa::#325640"
-  },
-  {
-   "source_id": "opengov-cityoftampa",
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Intent to Single Source – Idexx Lab Equipment, Reagents, and Supplies",
-   "number": "#322837",
-   "type": "Sole source",
-   "status": "Open",
-   "category": "Goods & Supplies",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/cityoftampa/projects/322837",
-   "source_url": "https://procurement.opengov.com/portal/cityoftampa",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322837",
-    "subject": "New Opportunity Issued by City of Tampa: Intent to Single Source – Idexx Lab Equipment, Reagents, and Supplies"
-   },
-   "key": "opengov-cityoftampa::#322837"
   },
   {
    "source_id": "opengov-cityoftampa",
@@ -8968,30 +8890,6 @@
    "key": "opengov-cityoftampa::#321392"
   },
   {
-   "source_id": "bonfire-hillsboroughcounty",
-   "county": "Hillsborough",
-   "agency": "Hillsborough County BOCC",
-   "title": "Temporary North Area Mowing and Landscaping Services",
-   "number": "#261271",
-   "type": "",
-   "status": "Open",
-   "category": "Facilities & Maintenance",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://hillsboroughcounty.bonfirehub.com/opportunities/261271",
-   "source_url": "https://hillsboroughcounty.bonfirehub.com/portal/?tab=openOpportunities",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-19T05:20-05:00",
-   "extra": {
-    "project_id": "261271",
-    "subject": "You have some new Euna bid matches!"
-   },
-   "key": "bonfire-hillsboroughcounty::#261271"
-  },
-  {
    "source_id": "opengov-cityoftampa",
    "county": "Hillsborough",
    "agency": "City of Tampa",
@@ -9596,30 +9494,6 @@
    "county": "Hillsborough",
    "agency": "City of Tampa",
    "title": "WWC - Ground Penetrating Radar - GSSI- Compass",
-   "number": "#321309",
-   "type": "",
-   "status": "Open",
-   "category": "Other",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/cityoftampa/projects/321309",
-   "source_url": "https://procurement.opengov.com/portal/cityoftampa",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "321309",
-    "subject": "New Opportunity Issued by City of Tampa: WWC - Ground Penetrating Radar - GSSI- Compass"
-   },
-   "key": "opengov-cityoftampa::#321309"
-  },
-  {
-   "source_id": "opengov-cityoftampa",
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "WWC - Ground Penetrating Radar - GSSI- Compass",
    "number": "#325445",
    "type": "",
    "status": "Open",
@@ -9638,30 +9512,6 @@
     "subject": "New Opportunity Issued by City of Tampa: WWC - Ground Penetrating Radar - GSSI- Compass"
    },
    "key": "opengov-cityoftampa::#325445"
-  },
-  {
-   "source_id": "opengov-cityoftampa",
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "WWC - Trimble Robotic Survey",
-   "number": "#322115",
-   "type": "",
-   "status": "Open",
-   "category": "Other",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/cityoftampa/projects/322115",
-   "source_url": "https://procurement.opengov.com/portal/cityoftampa",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322115",
-    "subject": "New Opportunity Issued by City of Tampa: WWC - Trimble Robotic Survey"
-   },
-   "key": "opengov-cityoftampa::#322115"
   },
   {
    "source_id": "opengov-cityoftampa",
@@ -10123,6 +9973,30 @@
    "source_id": "opengov-clermontfl",
    "county": "Lake",
    "agency": "City of Clermont",
+   "title": "Purchase and Delivery of a Forcible Entry Door Simulator and Accessories",
+   "number": "#332481",
+   "type": "",
+   "status": "Open",
+   "category": "Goods & Supplies",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/clermontfl/projects/332481",
+   "source_url": "https://procurement.opengov.com/portal/clermontfl",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "332481",
+    "subject": "City of Clermont has invited you to: Purchase and Delivery of a Forcible Entry Door Simulator and Accessories"
+   },
+   "key": "opengov-clermontfl::#332481"
+  },
+  {
+   "source_id": "opengov-clermontfl",
+   "county": "Lake",
+   "agency": "City of Clermont",
    "title": "Purchase of Dual-Vessel Water Rescue Boat System and Transport Trailer",
    "number": "#331284",
    "type": "",
@@ -10142,6 +10016,30 @@
     "subject": "City of Clermont has invited you to: Purchase of Dual-Vessel Water Rescue Boat System and Transport Trailer"
    },
    "key": "opengov-clermontfl::#331284"
+  },
+  {
+   "source_id": "opengov-clermontfl",
+   "county": "Lake",
+   "agency": "City of Clermont",
+   "title": "Purchase of Fitness Equipment for Fire Station 2",
+   "number": "#330962",
+   "type": "",
+   "status": "Open",
+   "category": "Goods & Supplies",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/clermontfl/projects/330962",
+   "source_url": "https://procurement.opengov.com/portal/clermontfl",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "330962",
+    "subject": "New Opportunity Issued by City of Clermont: Purchase of Fitness Equipment for Fire Station 2"
+   },
+   "key": "opengov-clermontfl::#330962"
   },
   {
    "source_id": "opengov-clermontfl",
@@ -10627,6 +10525,30 @@
    "source_id": "opengov-leoncounty",
    "county": "Leon",
    "agency": "Leon County BOCC",
+   "title": "Invitation to Negotiate for Inmate Medical Services - Leon County Sheriff's Office",
+   "number": "#335897",
+   "type": "ITN",
+   "status": "Open",
+   "category": "Consulting & Professional Services",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/leoncounty/projects/335897",
+   "source_url": "https://procurement.opengov.com/portal/leoncounty",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "335897",
+    "subject": "New Opportunity Issued by Leon County: Invitation to Negotiate for Inmate Medical Services - Leon County Sheriff's Office"
+   },
+   "key": "opengov-leoncounty::#335897"
+  },
+  {
+   "source_id": "opengov-leoncounty",
+   "county": "Leon",
+   "agency": "Leon County BOCC",
    "title": "Magnolia Drive Phase III",
    "number": "#330791",
    "type": "",
@@ -10670,6 +10592,30 @@
     "subject": "New Opportunity Issued by Leon County: Scale Maintenance and Repair, Continuing Services"
    },
    "key": "opengov-leoncounty::#322664"
+  },
+  {
+   "source_id": "opengov-cityofdoral",
+   "county": "Miami-Dade",
+   "agency": "City of Doral",
+   "title": "Adult Sports Leagues",
+   "number": "#316842",
+   "type": "",
+   "status": "Open",
+   "category": "Other",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/cityofdoral/projects/316842",
+   "source_url": "https://procurement.opengov.com/portal/cityofdoral",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "316842",
+    "subject": "New Opportunity Issued by The City of Doral: Adult Sports Leagues"
+   },
+   "key": "opengov-cityofdoral::#316842"
   },
   {
    "source_id": "miami-dade-future",
@@ -11230,6 +11176,30 @@
    "key": "miami-dade-future::096b9038e1ca"
   },
   {
+   "source_id": "opengov-cityofhomestead",
+   "county": "Miami-Dade",
+   "agency": "City of Homestead",
+   "title": "Rotary Lobe Bare Blower",
+   "number": "#335778",
+   "type": "",
+   "status": "Open",
+   "category": "Other",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/cityofhomestead/projects/335778",
+   "source_url": "https://procurement.opengov.com/portal/cityofhomestead",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "335778",
+    "subject": "New Opportunity Issued by City of Homestead: Rotary Lobe Bare Blower"
+   },
+   "key": "opengov-cityofhomestead::#335778"
+  },
+  {
    "source_id": "opengov-cityofhialeahfl",
    "county": "Miami-Dade",
    "agency": "City of Hialeah",
@@ -11425,30 +11395,6 @@
    "source_id": "opengov-citynmb",
    "county": "Miami-Dade",
    "agency": "City of North Miami Beach",
-   "title": "Sole Source Notice: Purchase of Response Management System from Daupler, Inc.",
-   "number": "#322701",
-   "type": "Sole source",
-   "status": "Open",
-   "category": "Goods & Supplies",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/citynmb/projects/322701",
-   "source_url": "https://procurement.opengov.com/portal/citynmb",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322701",
-    "subject": "New Opportunity Issued by City of North Miami Beach: Sole Source Notice: Purchase of Response Management System from Daupler, Inc."
-   },
-   "key": "opengov-citynmb::#322701"
-  },
-  {
-   "source_id": "opengov-citynmb",
-   "county": "Miami-Dade",
-   "agency": "City of North Miami Beach",
    "title": "Sole Source Notice: Purchase of Sensus Meters and Registers from Core & Main LP",
    "number": "#326142",
    "type": "Sole source",
@@ -11516,6 +11462,30 @@
     "subject": "New Opportunity Issued by City of Homestead: Stormwater Master Plan"
    },
    "key": "opengov-cityofhomestead::#318313"
+  },
+  {
+   "source_id": "opengov-cityofhomestead",
+   "county": "Miami-Dade",
+   "agency": "City of Homestead",
+   "title": "Towing Services (FLEET DIVISION)",
+   "number": "#326638",
+   "type": "",
+   "status": "Open",
+   "category": "Facilities & Maintenance",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/cityofhomestead/projects/326638",
+   "source_url": "https://procurement.opengov.com/portal/cityofhomestead",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "326638",
+    "subject": "New Opportunity Issued by City of Homestead: Towing Services (FLEET DIVISION)"
+   },
+   "key": "opengov-cityofhomestead::#326638"
   },
   {
    "source_id": "bonfire-monroecounty-fl",
@@ -12289,30 +12259,6 @@
    "source_id": "opengov-orlando",
    "county": "Orange",
    "agency": "City of Orlando",
-   "title": "Orikan's Metro LITE Virtual Meter",
-   "number": "#322529",
-   "type": "",
-   "status": "Open",
-   "category": "Other",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/orlando/projects/322529",
-   "source_url": "https://procurement.opengov.com/portal/orlando",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322529",
-    "subject": "New Opportunity Issued by City of Orlando: Orikan's Metro LITE Virtual Meter"
-   },
-   "key": "opengov-orlando::#322529"
-  },
-  {
-   "source_id": "opengov-orlando",
-   "county": "Orange",
-   "agency": "City of Orlando",
    "title": "Paratech Rescue Air Lifting Bag and Accessories",
    "number": "#327076",
    "type": "",
@@ -12812,30 +12758,6 @@
     "subject": "New Opportunity Issued by City of St. Cloud: Floodplain Management and Community Rate System (CRS) Consulting Services"
    },
    "key": "opengov-stcloud::#325642"
-  },
-  {
-   "source_id": "opengov-pbgfl",
-   "county": "Palm Beach",
-   "agency": "City of Palm Beach Gardens",
-   "title": "Emergency Debris and Disaster Recovery Services",
-   "number": "#322062",
-   "type": "",
-   "status": "Open",
-   "category": "Other",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/pbgfl/projects/322062",
-   "source_url": "https://procurement.opengov.com/portal/pbgfl",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322062",
-    "subject": "New Opportunity Issued by City of Palm Beach Gardens: Emergency Debris and Disaster Recovery Services"
-   },
-   "key": "opengov-pbgfl::#322062"
   },
   {
    "source_id": "opengov-pbgfl",
@@ -13862,7 +13784,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-18T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::dq 27-047"
   },
@@ -13883,7 +13805,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-18T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::dq 27-045"
   },
@@ -13952,7 +13874,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-01T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cq 26-442"
   },
@@ -13973,7 +13895,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::rfp 26-345"
   },
@@ -13994,7 +13916,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 25-396"
   },
@@ -14015,9 +13937,33 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 25-230"
+  },
+  {
+   "source_id": "opengov-lakelandgov",
+   "county": "Polk",
+   "agency": "City of Lakeland",
+   "title": "Beacon Hill Water Main Replacements",
+   "number": "#334301",
+   "type": "",
+   "status": "Open",
+   "category": "Construction",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/lakelandgov/projects/334301",
+   "source_url": "https://procurement.opengov.com/portal/lakelandgov",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "334301",
+    "subject": "New Opportunity Issued by City of Lakeland: Beacon Hill Water Main Replacements"
+   },
+   "key": "opengov-lakelandgov::#334301"
   },
   {
    "source_id": "polk-county",
@@ -14036,7 +13982,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 24-330"
   },
@@ -14044,10 +13990,10 @@
    "source_id": "polk-county",
    "county": "Polk",
    "agency": "Polk County BOCC",
-   "title": "COUNTYWIDE DUMPSTER AND TRASH PICKUP SERVICES",
+   "title": "COUNTYWIDE DUMPSTER AND TRASH PICKUP SERVICES-NOTICE OF REJECTION OF BIDS & NOTICE TO CANCEL RECOMMENDATION OF AWARD",
    "number": "Bid 26-389",
-   "type": "",
-   "status": "Open",
+   "type": "Notice",
+   "status": "Bids rejected",
    "category": "Facilities & Maintenance",
    "agency_category": "",
    "posted": "",
@@ -14057,7 +14003,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-04T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-389"
   },
@@ -14078,7 +14024,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 25-456"
   },
@@ -14099,7 +14045,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-20T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cq 26-353"
   },
@@ -14144,7 +14090,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 22-365"
   },
@@ -14165,7 +14111,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-395"
   },
@@ -14186,7 +14132,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 24-507"
   },
@@ -14207,7 +14153,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-07T05:15-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-035"
   },
@@ -14252,7 +14198,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::iss 26-065"
   },
@@ -14273,7 +14219,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::rfp 26-320"
   },
@@ -14294,7 +14240,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 13-294"
   },
@@ -14339,7 +14285,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::rfp 26-370"
   },
@@ -14360,7 +14306,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 20-667"
   },
@@ -14429,7 +14375,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-18T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cq 26-374"
   },
@@ -14450,9 +14396,33 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 20-1111"
+  },
+  {
+   "source_id": "opengov-lakelandgov",
+   "county": "Polk",
+   "agency": "City of Lakeland",
+   "title": "Lakeland Electric Additional Gas Turbine Generation",
+   "number": "#335513",
+   "type": "",
+   "status": "Open",
+   "category": "Goods & Supplies",
+   "agency_category": "",
+   "posted": "",
+   "due": "",
+   "bid_url": "https://procurement.opengov.com/portal/lakelandgov/projects/335513",
+   "source_url": "https://procurement.opengov.com/portal/lakelandgov",
+   "notes": "From the agency's email alert.",
+   "origin": "email",
+   "first_seen": "2026-12-19T05:20-05:00",
+   "last_seen": "2026-12-19T05:20-05:00",
+   "extra": {
+    "project_id": "335513",
+    "subject": "New Opportunity Issued by City of Lakeland: Lakeland Electric Additional Gas Turbine Generation"
+   },
+   "key": "opengov-lakelandgov::#335513"
   },
   {
    "source_id": "polk-county",
@@ -14471,7 +14441,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-11-20T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 27-018"
   },
@@ -14492,7 +14462,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 20-633"
   },
@@ -14513,7 +14483,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 26-296"
   },
@@ -14534,7 +14504,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::rfp 26-352"
   },
@@ -14579,7 +14549,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-367"
   },
@@ -14600,7 +14570,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-12-18T05:16-05:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-227"
   },
@@ -14621,7 +14591,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-295"
   },
@@ -14642,7 +14612,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 24-194"
   },
@@ -14663,7 +14633,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 24-195"
   },
@@ -14684,7 +14654,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cq 26-343"
   },
@@ -14705,7 +14675,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 09-007"
   },
@@ -14726,7 +14696,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 18-824"
   },
@@ -14747,7 +14717,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 25-303"
   },
@@ -14768,7 +14738,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-349"
   },
@@ -14789,7 +14759,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::rfp 26-387"
   },
@@ -14810,7 +14780,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 26-059"
   },
@@ -14855,7 +14825,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 17-633"
   },
@@ -14924,7 +14894,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::bid 26-372"
   },
@@ -14945,7 +14915,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 25-463"
   },
@@ -14966,7 +14936,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 19-642"
   },
@@ -14987,7 +14957,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 25-475"
   },
@@ -15008,7 +14978,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 26-238"
   },
@@ -15029,7 +14999,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::rfp 26-384"
   },
@@ -15050,7 +15020,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-25T14:39-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 24-022"
   },
@@ -15071,7 +15041,7 @@
    "notes": "",
    "origin": "direct",
    "first_seen": "2026-10-24T21:27-04:00",
-   "last_seen": "2026-12-18T05:16-05:00",
+   "last_seen": "2026-12-19T05:16-05:00",
    "extra": {},
    "key": "polk-county::cs 21-380"
   },
@@ -15122,30 +15092,6 @@
     "subject": "New Opportunity Issued by Putnam County School District: Districtwide Plumbing Services"
    },
    "key": "opengov-myputnamschools::#323355"
-  },
-  {
-   "source_id": "opengov-myputnamschools",
-   "county": "Putnam",
-   "agency": "Putnam County School District",
-   "title": "ITB for Routine Pest Control Services at PCSD School Sites",
-   "number": "#322897",
-   "type": "ITB",
-   "status": "Open",
-   "category": "Facilities & Maintenance",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/myputnamschools/projects/322897",
-   "source_url": "https://procurement.opengov.com/portal/myputnamschools",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "322897",
-    "subject": "New Opportunity Issued by Putnam County School District: ITB for Routine Pest Control Services at PCSD School Sites"
-   },
-   "key": "opengov-myputnamschools::#322897"
   },
   {
    "source_id": "opengov-myputnamschools",
@@ -15410,30 +15356,6 @@
     "subject": "New Opportunity Issued by Santa Rosa County: Purchase of one Rebuilt Caterpillar 836G landfill compactor utilizing a trade-in of one County-owned Caterpillar 826K landfill compactor."
    },
    "key": "opengov-santarosafl::#324631"
-  },
-  {
-   "source_id": "opengov-scgov",
-   "county": "Sarasota",
-   "agency": "Sarasota County BOCC",
-   "title": "Brick Paver Installation, Restoration and Repair",
-   "number": "#314506",
-   "type": "",
-   "status": "Open",
-   "category": "Facilities & Maintenance",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/scgov/projects/314506",
-   "source_url": "https://procurement.opengov.com/portal/scgov",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "314506",
-    "subject": "New Opportunity Issued by Sarasota County: Brick Paver Installation, Restoration and Repair"
-   },
-   "key": "opengov-scgov::#314506"
   },
   {
    "source_id": "opengov-scgov",
@@ -15868,30 +15790,6 @@
    "key": "opengov-flysfb::#323384"
   },
   {
-   "source_id": "opengov-seminolefl",
-   "county": "Seminole",
-   "agency": "Seminole County BOCC",
-   "title": "Mechanical Treatment, Mowing and Firebreak Creation Services",
-   "number": "#314861",
-   "type": "",
-   "status": "Open",
-   "category": "Facilities & Maintenance",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/seminolefl/projects/314861",
-   "source_url": "https://procurement.opengov.com/portal/seminolefl",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "314861",
-    "subject": "New Opportunity Issued by Seminole County: Mechanical Treatment, Mowing and Firebreak Creation Services"
-   },
-   "key": "opengov-seminolefl::#314861"
-  },
-  {
    "source_id": "opengov-flysfb",
    "county": "Seminole",
    "agency": "Orlando Sanford International Airport",
@@ -15938,30 +15836,6 @@
     "subject": "New Opportunity Issued by Seminole County: Waste Tire Recycling Services"
    },
    "key": "opengov-seminolefl::#329624"
-  },
-  {
-   "source_id": "opengov-staugustine",
-   "county": "St. Johns",
-   "agency": "City of St. Augustine",
-   "title": "SR5/US1 Landscaping Improvements",
-   "number": "#303852",
-   "type": "",
-   "status": "Open",
-   "category": "Facilities & Maintenance",
-   "agency_category": "",
-   "posted": "",
-   "due": "",
-   "bid_url": "https://procurement.opengov.com/portal/staugustine/projects/303852",
-   "source_url": "https://procurement.opengov.com/portal/staugustine",
-   "notes": "From the agency's email alert.",
-   "origin": "email",
-   "first_seen": "2026-11-04T05:19-05:00",
-   "last_seen": "2026-11-04T05:19-05:00",
-   "extra": {
-    "project_id": "303852",
-    "subject": "New Opportunity Issued by City of St. Augustine, FL: SR5/US1 Landscaping Improvements"
-   },
-   "key": "opengov-staugustine::#303852"
   },
   {
    "source_id": "opengov-cityofpsl",
