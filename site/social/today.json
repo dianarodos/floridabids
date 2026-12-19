@@ -19,18 +19,18 @@
    {
     "county": "St. Johns",
     "agency": "St. Johns County BOCC",
-    "title": "Lease and Operation of the Bait Shop and Waterfront Concession at Vilano Beach Boat Ramp",
+    "title": "Lease & Run the Bait Shop at Vilano Beach Boat Ramp",
     "category": "Property & Real Estate",
     "due": "2027-01-21",
     "url": "https://www.demandstar.com/app/limited/bids/561285/details"
    },
    {
-    "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Landfill Cover Soil",
-    "category": "Other",
-    "due": "2027-01-13",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-071/"
+    "county": "Miami-Dade",
+    "agency": "City of Homestead",
+    "title": "Towing Services (Fleet Division)",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/cityofhomestead/projects/326638"
    },
    {
     "county": "Clay",
@@ -41,12 +41,12 @@
     "url": "https://procurement.opengov.com/portal/claycounty/projects/332100"
    },
    {
-    "county": "Hillsborough",
-    "agency": "City of Tampa",
-    "title": "Community Redevelopment Agency Grant Management Software",
-    "category": "Property & Real Estate",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/329194"
+    "county": "Polk",
+    "agency": "Polk County BOCC",
+    "title": "Landfill Cover Soil",
+    "category": "Other",
+    "due": "2027-01-13",
+    "url": "https://www.polkfl.gov/bid-form/bid-27-071/"
    }
   ],
   "caption_default": "🦎 17 new government bids posted in Florida today, across 8 counties.\n\n📍 St. Johns: Lease and Operation of the Bait Shop and Waterfront Concession at Vilano Beach Boat Ramp\n📍 Polk: Landfill Cover Soil\n📍 Clay: Rental of Portable Toilets - Countywide\n\nAll 670 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -61,44 +61,36 @@
   "new_this_week": 16,
   "items": [
    {
-    "county": "Clay",
-    "agency": "Clay County Utility Authority",
-    "title": "Notice of Upcoming CCUA Solicitation - Miller Street Water Reclamation Facility (WRF) Upgrades Project",
+    "county": "Brevard",
+    "agency": "Brevard County BOCC",
+    "title": "Titusville Service Complex: Building B Roof Replacement",
     "category": "Construction",
-    "due": "2027-01-22",
-    "url": "https://procurement.opengov.com/portal/clayutility/projects/328673"
+    "due": "2027-01-07",
+    "url": "https://www.myvendorlink.com/external/bids?a=70"
+   },
+   {
+    "county": "Charlotte",
+    "agency": "Charlotte County BOCC",
+    "title": "Ackerman Vacuum Sewer Zone 4: Plumbing Contract 2",
+    "category": "Construction",
+    "due": "2027-01-06",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271303?tp=D"
    },
    {
     "county": "St. Johns",
     "agency": "St. Johns County BOCC",
-    "title": "Ship and Emergency Housing Rehabilitation Services",
+    "title": "SHIP & Emergency Housing Rehabilitation Services",
     "category": "Construction",
     "due": "2027-01-21",
     "url": "https://www.demandstar.com/app/limited/bids/560974/details"
    },
    {
-    "county": "Martin",
-    "agency": "Martin County BOCC",
-    "title": "SW High Meadow Avenue Parallel Force Main",
-    "category": "Construction",
-    "due": "2027-01-13",
-    "url": "https://www.demandstar.com/app/limited/bids/560136/details"
-   },
-   {
     "county": "Miami-Dade",
     "agency": "Miami-Dade County",
-    "title": "7360: Intersection Improvements - Multiple Sites 1",
+    "title": "Sidewalk Improvements - Multiple Sites 3",
     "category": "Construction",
     "due": "2027-01-13",
-    "url": "https://www.miamidade.gov/apps/isd/StratProc/Home/SolicitationDetails?solNumber=20260223%20%28MCC%207360%29"
-   },
-   {
-    "county": "Volusia",
-    "agency": "City of New Smyrna Beach",
-    "title": "Construction of the Washington Street Roadway Improvements FPID NO. 447711-1-54-01",
-    "category": "Construction",
-    "due": "2027-01-13",
-    "url": "https://procurement.opengov.com/portal/cityofnsb"
+    "url": "https://www.miamidade.gov/apps/isd/StratProc/Home/SolicitationDetails?solNumber=20260221%20%28MCC%207360%29"
    }
   ],
   "caption_default": "🔎 Construction: 153 open Florida bids, 16 new this week.\n\n• Clay: Notice of Upcoming CCUA Solicitation - Miller Street Water Reclamation Facility (WRF) Upgrades Project\n• St. Johns: Ship and Emergency Housing Rehabilitation Services\n• Martin: SW High Meadow Avenue Parallel Force Main\n• Miami-Dade: 7360: Intersection Improvements - Multiple Sites 1\n\nFilter by your business 👉 https://floridabids.org",
