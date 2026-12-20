@@ -1,291 +1,90 @@
 {
- "date": "2026-12-19",
- "weekday": "Saturday",
- "nice_date": "Saturday, December 19",
+ "date": "2026-12-20",
+ "weekday": "Sunday",
+ "nice_date": "Sunday, December 20",
  "post_days": "Mon-Sat",
- "posts_today": true,
+ "posts_today": false,
  "stats": {
-  "open": 670,
-  "new_today": 17,
+  "open": 653,
+  "new_today": 1,
   "new_this_week": 98,
   "closing_7_days": 11
  },
  "am": {
   "theme": "new_today",
-  "headline": "17 new Florida bids today",
-  "count": 17,
-  "counties": 8,
+  "headline": "1 new Florida bid today",
+  "count": 1,
+  "counties": 1,
   "items": [
    {
+    "county": "Pasco",
+    "agency": "City of Zephyrhills",
+    "title": "9th Ave Pond",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/zephyrhillsfl/projects/330855"
+   }
+  ],
+  "caption_default": "🦎 1 new government bids posted in Florida today, across 1 county.\n\n📍 Pasco: 9th Ave Pond\n\nAll 653 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
+  "image": "social/2026-12-20-am.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-20-am.jpg"
+ },
+ "pm": {
+  "theme": "week_recap",
+  "headline": "This week in Florida bids",
+  "count": 98,
+  "counties": [
+   {
+    "county": "Hillsborough",
+    "new": 10
+   },
+   {
     "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "Lease & Run the Bait Shop at Vilano Beach Boat Ramp",
-    "category": "Property & Real Estate",
-    "due": "2027-01-21",
-    "url": "https://www.demandstar.com/app/limited/bids/561285/details"
-   },
-   {
-    "county": "Miami-Dade",
-    "agency": "City of Homestead",
-    "title": "Towing Services (Fleet Division)",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/cityofhomestead/projects/326638"
-   },
-   {
-    "county": "Clay",
-    "agency": "Clay County BOCC",
-    "title": "Rental of Portable Toilets - Countywide",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/claycounty/projects/332100"
+    "new": 9
    },
    {
     "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Landfill Cover Soil",
-    "category": "Other",
-    "due": "2027-01-13",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-071/"
-   }
-  ],
-  "caption_default": "🦎 17 new government bids posted in Florida today, across 8 counties.\n\n📍 St. Johns: Lease and Operation of the Bait Shop and Waterfront Concession at Vilano Beach Boat Ramp\n📍 Polk: Landfill Cover Soil\n📍 Clay: Rental of Portable Toilets - Countywide\n\nAll 670 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
-  "image": "social/2026-12-19-am.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-19-am.jpg"
- },
- "pm": {
-  "theme": "category_spotlight",
-  "headline": "Construction",
-  "subject": "Construction",
-  "count": 153,
-  "new_this_week": 16,
-  "items": [
-   {
-    "county": "Brevard",
-    "agency": "Brevard County BOCC",
-    "title": "Titusville Service Complex: Building B Roof Replacement",
-    "category": "Construction",
-    "due": "2027-01-07",
-    "url": "https://www.myvendorlink.com/external/bids?a=70"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Ackerman Vacuum Sewer Zone 4: Plumbing Contract 2",
-    "category": "Construction",
-    "due": "2027-01-06",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271303?tp=D"
-   },
-   {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "SHIP & Emergency Housing Rehabilitation Services",
-    "category": "Construction",
-    "due": "2027-01-21",
-    "url": "https://www.demandstar.com/app/limited/bids/560974/details"
+    "new": 9
    },
    {
     "county": "Miami-Dade",
-    "agency": "Miami-Dade County",
-    "title": "Sidewalk Improvements - Multiple Sites 3",
-    "category": "Construction",
-    "due": "2027-01-13",
-    "url": "https://www.miamidade.gov/apps/isd/StratProc/Home/SolicitationDetails?solNumber=20260221%20%28MCC%207360%29"
+    "new": 8
+   },
+   {
+    "county": "Escambia",
+    "new": 7
+   },
+   {
+    "county": "Broward",
+    "new": 6
    }
   ],
-  "caption_default": "🔎 Construction: 153 open Florida bids, 16 new this week.\n\n• Clay: Notice of Upcoming CCUA Solicitation - Miller Street Water Reclamation Facility (WRF) Upgrades Project\n• St. Johns: Ship and Emergency Housing Rehabilitation Services\n• Martin: SW High Meadow Avenue Parallel Force Main\n• Miami-Dade: 7360: Intersection Improvements - Multiple Sites 1\n\nFilter by your business 👉 https://floridabids.org",
-  "image": "social/2026-12-19-pm.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-19-pm.jpg"
+  "open": 653,
+  "caption_default": "📊 This week: 98 new Florida government bids.\n\n• Hillsborough: 10 new\n• St. Johns: 9 new\n• Polk: 9 new\n• Miami-Dade: 8 new\n• Escambia: 7 new\n\nGet them in your inbox every morning, free 👉 https://floridabids.org",
+  "image": "social/2026-12-20-pm.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-20-pm.jpg"
  },
  "video": {
   "note": "Pick 2-3 of these for the script: interesting to a small business, still time to respond.",
   "highlights": [
    {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "Lease and Operation of the Bait Shop and Waterfront Concession at Vilano Beach Boat Ramp",
-    "category": "Property & Real Estate",
-    "due": "2027-01-21",
-    "url": "https://www.demandstar.com/app/limited/bids/561285/details"
-   },
-   {
-    "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Landfill Cover Soil",
+    "county": "Pasco",
+    "agency": "City of Zephyrhills",
+    "title": "9th Ave Pond",
     "category": "Other",
-    "due": "2027-01-13",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-071/"
-   },
-   {
-    "county": "Clay",
-    "agency": "Clay County BOCC",
-    "title": "Rental of Portable Toilets - Countywide",
-    "category": "Goods & Supplies",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/claycounty/projects/332100"
-   },
-   {
-    "county": "Hillsborough",
-    "agency": "City of Tampa",
-    "title": "Community Redevelopment Agency Grant Management Software",
-    "category": "Property & Real Estate",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/329194"
-   },
-   {
-    "county": "Lake",
-    "agency": "City of Clermont",
-    "title": "Purchase and Delivery of a Forcible Entry Door Simulator and Accessories",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/clermontfl/projects/332481"
-   },
-   {
-    "county": "Leon",
-    "agency": "Leon County BOCC",
-    "title": "Invitation to Negotiate for Inmate Medical Services - Leon County Sheriff's Office",
-    "category": "Consulting & Professional Services",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/leoncounty/projects/335897"
+    "url": "https://procurement.opengov.com/portal/zephyrhillsfl/projects/330855"
    }
   ]
  },
  "new_today": [
   {
-   "county": "Clay",
-   "agency": "Clay County BOCC",
-   "title": "Rental of Portable Toilets - Countywide",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/claycounty/projects/332100"
-  },
-  {
-   "county": "Duval",
-   "agency": "City of Jacksonville Beach",
-   "title": "954 AAC Goldenrod Aluminum Conductor",
+   "county": "Pasco",
+   "agency": "City of Zephyrhills",
+   "title": "9th Ave Pond",
    "category": "Other",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/jacksonvillebeachfl/projects/335799"
-  },
-  {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Community Redevelopment Agency Grant Management Software",
-   "category": "Property & Real Estate",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/329194"
-  },
-  {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Intent to Single Source - LIMS Software Training, Support, and Maintenance",
-   "category": "IT & Technology",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/335900"
-  },
-  {
-   "county": "Lake",
-   "agency": "City of Clermont",
-   "title": "Purchase and Delivery of a Forcible Entry Door Simulator and Accessories",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/clermontfl/projects/332481"
-  },
-  {
-   "county": "Lake",
-   "agency": "City of Clermont",
-   "title": "Purchase of Fitness Equipment for Fire Station 2",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/clermontfl/projects/330962"
-  },
-  {
-   "county": "Leon",
-   "agency": "Leon County BOCC",
-   "title": "Invitation to Negotiate for Inmate Medical Services - Leon County Sheriff's Office",
-   "category": "Consulting & Professional Services",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/leoncounty/projects/335897"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "City of Doral",
-   "title": "Adult Sports Leagues",
-   "category": "Other",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityofdoral/projects/316842"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "City of Homestead",
-   "title": "Rotary Lobe Bare Blower",
-   "category": "Other",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityofhomestead/projects/335778"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "City of Homestead",
-   "title": "Towing Services (FLEET DIVISION)",
-   "category": "Facilities & Maintenance",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityofhomestead/projects/326638"
-  },
-  {
-   "county": "Polk",
-   "agency": "City of Lakeland",
-   "title": "Beacon Hill Water Main Replacements",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/lakelandgov/projects/334301"
-  },
-  {
-   "county": "Polk",
-   "agency": "City of Lakeland",
-   "title": "Lakeland Electric Additional Gas Turbine Generation",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/lakelandgov/projects/335513"
-  },
-  {
-   "county": "Polk",
-   "agency": "Polk County BOCC",
-   "title": "Landfill Cover Soil",
-   "category": "Other",
-   "due": "2027-01-13",
-   "url": "https://www.polkfl.gov/bid-form/bid-27-071/"
-  },
-  {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Purchase of Cisco Router Replacements & Trade-Ins",
-   "category": "Goods & Supplies",
-   "due": "2027-01-04",
-   "url": "https://www.demandstar.com/app/limited/bids/561284/details"
-  },
-  {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "International Code Council 2026 FL Building Code Books Purchase",
-   "category": "Other",
-   "due": "2027-01-14",
-   "url": "https://www.demandstar.com/app/limited/bids/561216/details"
-  },
-  {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Northwest Water Treatment Plant 12 MG Expansion",
-   "category": "Construction",
-   "due": "2027-01-20",
-   "url": "https://www.demandstar.com/app/limited/bids/561251/details"
-  },
-  {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "Lease and Operation of the Bait Shop and Waterfront Concession at Vilano Beach Boat Ramp",
-   "category": "Property & Real Estate",
-   "due": "2027-01-21",
-   "url": "https://www.demandstar.com/app/limited/bids/561285/details"
+   "url": "https://procurement.opengov.com/portal/zephyrhillsfl/projects/330855"
   }
  ],
  "closing_soon": [

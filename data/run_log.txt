@@ -1,4 +1,3 @@
-INFO run: polk-county                      ok         0.3s 57
 INFO run: duval-schools-demandstar         ok         0.3s 2
 ERROR run: columbia-county failed:
 Traceback (most recent call last):
@@ -10,16 +9,18 @@ Traceback (most recent call last):
               ^^^^^^^^^^^^^^
 AttributeError: 'NoneType' object has no attribute 'find_all'
 
-INFO run: columbia-county                  error      0.6s AttributeError: 'NoneType' object has no attribute 'find_all'
+INFO run: columbia-county                  error      0.4s AttributeError: 'NoneType' object has no attribute 'find_all'
+INFO run: polk-county                      ok         0.5s 57
+INFO run: charlotte-county                 ok         0.6s 10
 INFO run: wilton-manors-civicplus          ok         0.8s 9
-INFO run: charlotte-county                 ok         1.0s 10
-INFO run: sebastian-civicplus              empty      0.7s 0
-INFO run: fellsmere-govaccess              blocked    0.4s HTTP 403 from https://www.cityoffellsmere.org/rfps
-INFO run: martin-demandstar                ok         2.2s 4
-INFO run: putnam-county                    ok         2.4s 5
-INFO run: westlake-govaccess               empty      0.8s 0
-INFO run: fort-pierce-civicplus            empty      0.8s 0
-INFO run: tamarac-bidsandtenders           ok         2.6s 3
+INFO run: sebastian-civicplus              empty      0.5s 0
+INFO run: fellsmere-govaccess              blocked    0.1s HTTP 403 from https://www.cityoffellsmere.org/rfps
+INFO run: jaxport                          empty      1.4s 0
+INFO run: westlake-govaccess               empty      0.3s 0
+INFO run: fort-pierce-civicplus            empty      0.6s 0
+INFO run: putnam-county                    ok         2.2s 5
+INFO run: martin-demandstar                ok         2.3s 4
+INFO run: tamarac-bidsandtenders           ok         2.4s 3
 ERROR run: fort-lauderdale-infor failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -29,46 +30,46 @@ Traceback (most recent call last):
     raise RuntimeError(f"expected JSON, got {r.headers.get('content-type')}: {r.text[:200]!r}") from None
 RuntimeError: expected JSON, got None: ''
 
-INFO run: fort-lauderdale-infor            error      2.5s RuntimeError: expected JSON, got None: ''
-INFO run: haverhill-watch                  empty      0.7s 0
-INFO run: wellington-demandstar            ok         3.9s 2
-INFO run: hallandale-beach-page            ok         1.9s 1
-INFO run: hypoluxo-govaccess               empty      0.8s 0
-INFO run: indiantown-govaccess             blocked    0.3s HTTP 403 from https://www.indiantownfl.gov/rfps
-INFO run: hillsboro-beach-watch            empty      1.1s 0
+INFO run: fort-lauderdale-infor            error      2.1s RuntimeError: expected JSON, got None: ''
+INFO run: hypoluxo-govaccess               empty      0.2s 0
+INFO run: indiantown-govaccess             blocked    0.2s HTTP 403 from https://www.indiantownfl.gov/rfps
+INFO run: hillsboro-beach-watch            empty      0.5s 0
+INFO run: hallandale-beach-page            ok         1.8s 1
 INFO run: lake-park-watch                  blocked    0.3s HTTP 403 from https://www.lakeparkflorida.gov/government/departments/town-clerk/bids-rfps/-folder-651
 INFO run: lake-clarke-shores-govaccess     blocked    0.6s HTTP 403 from https://www.townoflcs.gov/rfps
-INFO run: jupiter-inlet-colony-watch       empty      0.8s 0
-INFO run: oakland-park-civicplus           empty      0.8s 0
-INFO run: margate-civicplus                empty      1.2s 0
-INFO run: sunrise-demandstar               ok         5.9s 4
-INFO run: brevard-vendorlink               ok         6.6s 35
+INFO run: jupiter-inlet-colony-watch       empty      0.7s 0
+INFO run: wellington-demandstar            ok         4.0s 2
+INFO run: haverhill-watch                  empty      2.2s 0
+INFO run: margate-civicplus                empty      0.6s 0
+INFO run: oakland-park-civicplus           empty      0.5s 0
+INFO run: pembroke-park-page               empty      0.5s 0
+INFO run: brevard-vendorlink               ok         5.1s 35
+INFO run: south-palm-beach-civicplus       empty      0.6s 0
+INFO run: highlands-bidnet                 empty      0.2s 0
 INFO run: lake-worth-beach-bidsandtenders  ok         2.2s 1
-INFO run: south-palm-beach-civicplus       empty      0.9s 0
-INFO run: pembroke-park-page               empty      1.1s 0
-INFO run: highlands-bidnet                 empty      0.4s 0
-INFO run: greenacres-demandstar            empty      5.8s 0
-INFO run: okeechobee-bidnet                empty      2.0s 0
-INFO run: highland-beach-demandstar        empty      7.1s 0
-INFO run: riviera-beach-bidnet             empty      4.2s 0
-INFO run: pahokee-demandstar               empty      6.9s 0
+INFO run: sunrise-demandstar               ok         5.9s 4
+INFO run: riviera-beach-bidnet             empty      2.0s 0
+INFO run: greenacres-demandstar            empty      6.8s 0
+INFO run: okeechobee-bidnet                empty      3.2s 0
+INFO run: highland-beach-demandstar        empty      8.0s 0
 INFO run: ace-theater-bidnet               empty      5.2s 0
-INFO run: st-johns-demandstar              ok         8.0s 14
+INFO run: pahokee-demandstar               empty      8.1s 0
 INFO run: alachua-housing-bidnet           empty      6.0s 0
-INFO run: st-lucie-demandstar              empty      9.4s 0
+INFO run: st-johns-demandstar              ok         9.8s 14
 INFO run: bal-harbour-bidnet               empty      7.2s 0
+INFO run: st-lucie-demandstar              empty     11.4s 0
 INFO run: bay-county-bidnet                empty      8.0s 0
 INFO run: careersource-tampa-bay-bidnet    empty      9.2s 0
-INFO run: cfx-bidnet                       empty      9.8s 0
-INFO run: avon-park-bidnet                 empty     11.2s 0
+INFO run: cfx-bidnet                       empty      9.9s 0
+INFO run: avon-park-bidnet                 empty     11.1s 0
 INFO run: brooksville-bidnet               empty     12.0s 0
-INFO run: callaway-bidnet                  empty     13.2s 0
+INFO run: callaway-bidnet                  empty     13.1s 0
 INFO run: delray-beach-bidnet              empty     13.9s 0
-INFO run: fort-walton-beach-bidnet         empty     14.0s 0
-INFO run: hialeah-bidnet                   empty     13.8s 0
-INFO run: mary-esther-bidnet               empty     14.0s 0
-INFO run: miami-bidnet                     empty     13.8s 0
-INFO run: miami-beach-bidnet               empty     14.0s 0
+INFO run: fort-walton-beach-bidnet         empty     15.2s 0
+INFO run: hialeah-bidnet                   empty     16.0s 0
+INFO run: mary-esther-bidnet               empty     16.0s 0
+INFO run: miami-bidnet                     empty     16.0s 0
+INFO run: miami-beach-bidnet               empty     16.0s 0
 ERROR run: osceola-vendorlink failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -89,116 +90,45 @@ playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded.
 waiting for navigation until 'load'
 ============================================================
 
-INFO run: osceola-vendorlink               error     36.6s TimeoutError: Timeout 30000ms exceeded.
+INFO run: osceola-vendorlink               error     35.1s TimeoutError: Timeout 30000ms exceeded.
 =========================== logs ===========================
 waiting for navigation until 'load'
 ============================================================
-INFO run: milton-bidnet                    empty     13.9s 0
-INFO run: north-miami-beach-bidnet         empty     14.0s 0
-INFO run: pensacola-bidnet                 empty     14.0s 0
-INFO run: port-richey-bidnet               empty     14.0s 0
-INFO run: sarasota-city-bidnet             empty     14.0s 0
-INFO run: sebring-bidnet                   empty     14.0s 0
-INFO run: zephyrhills-bidnet               empty     14.0s 0
-INFO run: daytona-state-bidnet             empty     14.0s 0
-INFO run: elc-orange-bidnet                empty     14.0s 0
-INFO run: ecua-bidnet                      empty     14.0s 0
-INFO run: ecs4kids-bidnet                  empty     14.0s 0
-INFO run: escambia-schools-bidnet          empty     14.0s 0
-ERROR run: jaxport failed:
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
-    sock = connection.create_connection(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
-    raise err
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
-    sock.connect(sa)
-TimeoutError: timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
-    self.sock = sock = self._new_conn()
-                       ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 261, in _new_conn
-    raise ConnectTimeoutError(
-urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7f6bf9a73ec0>, 'Connection to www.jaxport.com timed out. (connect timeout=45)')
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
-    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /procurement/active-solicitations/?sort%5B7%5D=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7f6bf9a73ec0>, 'Connection to www.jaxport.com timed out. (connect timeout=45)'))
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
-    fresh = get_reader(src["reader"])(src)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/floridabids/floridabids/scraper/readers/jaxport.py", line 34, in read
-    soup = BeautifulSoup(net.get(url).text, "lxml")
-                         ^^^^^^^^^^^^
-  File "/home/runner/work/floridabids/floridabids/scraper/net.py", line 83, in get
-    r = session.get(url, timeout=kw.pop("timeout", 45), **kw)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 602, in get
-    return self.request("GET", url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
-    raise ConnectTimeout(e, request=request)
-requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /procurement/active-solicitations/?sort%5B7%5D=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7f6bf9a73ec0>, 'Connection to www.jaxport.com timed out. (connect timeout=45)'))
-
-INFO run: jaxport                          error     65.5s ConnectTimeout: HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /procurement/active-solicitations/?sort%5B7%5D=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7f6bf9a73ec0>, 'Connection to www.jaxport.com timed out. (connect timeout=45)'))
-INFO run: escambia-schools-facilities-bidnet empty     14.0s 0
-INFO run: fairchild-bidnet                 empty     14.0s 0
-INFO run: fsw-bidnet                       empty     14.0s 0
-INFO run: fort-myers-beach-bidnet          empty     14.0s 0
-INFO run: gainesville-housing-bidnet       empty     14.0s 0
-INFO run: gmx-bidnet                       empty     14.0s 0
-INFO run: gulf-coast-state-bidnet          empty     14.0s 0
+INFO run: milton-bidnet                    empty     16.0s 0
+INFO run: north-miami-beach-bidnet         empty     15.9s 0
+INFO run: pensacola-bidnet                 empty     16.0s 0
+INFO run: port-richey-bidnet               empty     16.0s 0
+INFO run: sarasota-city-bidnet             empty     16.0s 0
+INFO run: sebring-bidnet                   empty     16.0s 0
+INFO run: zephyrhills-bidnet               empty     16.0s 0
+INFO run: daytona-state-bidnet             empty     16.0s 0
+INFO run: elc-orange-bidnet                empty     16.0s 0
+INFO run: ecua-bidnet                      empty     16.0s 0
+INFO run: ecs4kids-bidnet                  empty     16.0s 0
+INFO run: escambia-schools-bidnet          empty     16.0s 0
+INFO run: escambia-schools-facilities-bidnet empty     16.0s 0
+INFO run: fairchild-bidnet                 empty     16.0s 0
+INFO run: fsw-bidnet                       empty     16.0s 0
+INFO run: fort-myers-beach-bidnet          empty     16.0s 0
+INFO run: gainesville-housing-bidnet       empty     16.0s 0
+INFO run: gmx-bidnet                       empty     16.0s 0
+INFO run: gulf-coast-state-bidnet          empty     16.0s 0
 INFO run: hernando-county-bidnet           empty     16.0s 0
 INFO run: hernando-schools-bidnet          empty     16.0s 0
 INFO run: holley-navarre-water-bidnet      empty     16.0s 0
 INFO run: ir-mosquito-bidnet               empty     16.0s 0
 INFO run: irsc-bidnet                      empty     16.0s 0
 INFO run: baker-county                     blocked    0.1s HTTP 403 from https://www.bakercountyfl.org/purchasing.php
-INFO run: nassau-planetbids                blocked    0.4s HTTP 403 from https://api-external.prod.planetbids.com/papi/bids?bid_type_id=0&cid=49083&dept_id=0&due_date_from=&due_date_to=&keyword=&page=1&per_page=30&sort_by=&sort_order=-1&stage_id=3
+INFO run: nassau-planetbids                blocked    0.3s HTTP 403 from https://api-external.prod.planetbids.com/papi/bids?bid_type_id=0&cid=49083&dept_id=0&due_date_from=&due_date_to=&keyword=&page=1&per_page=30&sort_by=&sort_order=-1&stage_id=3
 INFO run: jackson-county-bidnet            empty     16.0s 0
 INFO run: miami-dade-construction          blocked    0.1s HTTP 403 from https://www.miamidade.gov/apps/isd/StratProc/Home/CurrentSolicitationsList
 INFO run: parkland-planetbids              blocked    2.0s HTTP 403 from https://api-external.prod.planetbids.com/papi/bids?bid_type_id=0&cid=80328&dept_id=0&due_date_from=&due_date_to=&keyword=&page=1&per_page=30&sort_by=&sort_order=-1&stage_id=3
 INFO run: lwr-ida-bidnet                   empty     16.0s 0
 INFO run: miami-dade-future                blocked    2.0s HTTP 403 from https://www.miamidade.gov/apps/isd/StratProc/Home/FutureSolicitationsList
 INFO run: lutheran-services-bidnet         empty     16.0s 0
-INFO run: mbvca-bidnet                     empty     15.7s 0
+INFO run: mbvca-bidnet                     empty     16.0s 0
 INFO run: mdc-bidnet                       empty     16.0s 0
 INFO run: miami-hcd-bidnet                 empty     16.0s 0
-INFO run: langd-bidnet                     empty     16.0s 0
 ERROR run: lake-county failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -224,7 +154,8 @@ Traceback (most recent call last):
     raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
 playwright._impl._errors.TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
 
-INFO run: lake-county                      error     61.8s TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
+INFO run: lake-county                      error     61.0s TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
+INFO run: langd-bidnet                     empty     16.0s 0
 ERROR run: jacksonville-oracle failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -238,14 +169,12 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^
   File "/home/runner/work/floridabids/floridabids/scraper/browser.py", line 37, in page
     raise RuntimeError(f"{type(e).__name__} on {pg.url} - page title {_safe(pg.title)!r}, "
-RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=bw04g4d5vnco3p_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
+RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=quqlpr0ueisngh_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
 
-INFO run: jacksonville-oracle              error     62.5s RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=bw04g4d5vnco3p_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
-INFO run: palm-beach-vss                   empty     75.1s 0
-INFO run: miami-dade-informs               ok         3.1s 14
-INFO run: sources done in 246s
-INFO scraper.emails: unparsed alert from GoBonfire.com: 'You have been invited to 2 projects' links to ['ea.pstmrk.it', 'hillsboroughcounty.bonfirehub.com', 's3.amazonaws.com', 'wichita.bonfirehub.com', 'www.w3.org']
-INFO run: open bids: 670 across 34 counties (removed 410 closed)
-social: 17 new today; am=new_today pm=category_spotlight
+INFO run: jacksonville-oracle              error     64.4s RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=quqlpr0ueisngh_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
+INFO run: palm-beach-vss                   empty     71.5s 0
+INFO run: miami-dade-informs               ok         2.9s 14
+INFO run: sources done in 240s
+INFO run: open bids: 653 across 34 counties (removed 410 closed)
+social: 1 new today; am=new_today pm=week_recap
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
-INFO digest: digest: 28 sent, 0 failed (daily)
