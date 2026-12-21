@@ -17,12 +17,12 @@
   "counties": 3,
   "items": [
    {
-    "county": "St. Lucie",
-    "agency": "St. Lucie County BOCC",
-    "title": "Professional Engineering Services - Safe Streets and Roads for All (SS4A) Safety Action Plan",
-    "category": "Engineering & Architecture",
-    "due": "2027-02-03",
-    "url": "https://www.demandstar.com/app/limited/bids/561080/details"
+    "county": "Miami-Dade",
+    "agency": "City of Hialeah",
+    "title": "Water Park Pool Resurfacing & Deck Repairs",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/cityofhialeahfl/projects/327609"
    },
    {
     "county": "Palm Beach",
@@ -33,20 +33,12 @@
     "url": "https://lakeworthbeachfl.bidsandtenders.net/Module/Tenders/en/Tender/Detail/d190cfc2-4725-46c7-8821-926603ef8130"
    },
    {
-    "county": "Miami-Dade",
-    "agency": "City of Hialeah",
-    "title": "Bucky Dent Water Park - Main Pool Resurfacing and Deck Repairs",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/cityofhialeahfl/projects/327609"
-   },
-   {
     "county": "St. Lucie",
     "agency": "St. Lucie County BOCC",
-    "title": "CEI and Geotechnical & Material Testing Services for Lakewood Park Stormwater Improvements at FPFWCD Canal 4 Control Structure",
+    "title": "Engineering: Safe Streets Safety Action Plan",
     "category": "Engineering & Architecture",
     "due": "2027-02-03",
-    "url": "https://www.demandstar.com/app/limited/bids/561078/details"
+    "url": "https://www.demandstar.com/app/limited/bids/561080/details"
    }
   ],
   "caption_default": "🦎 4 new government bids posted in Florida today, across 3 counties.\n\n📍 St. Lucie: Professional Engineering Services - Safe Streets and Roads for All (SS4A) Safety Action Plan\n📍 Palm Beach: IFB#27-102 - Gravity Sewer Lining Project Phase II\n📍 Miami-Dade: Bucky Dent Water Park - Main Pool Resurfacing and Deck Repairs\n\nAll 647 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -61,18 +53,18 @@
    {
     "county": "Polk",
     "agency": "Polk County BOCC",
-    "title": "Mosquito Control Helicopter Maintenance for Parks & Natural Resources",
+    "title": "Mosquito Control Helicopter Maintenance",
     "category": "Facilities & Maintenance",
     "due": "2026-12-23",
     "url": "https://www.polkfl.gov/bid-form/bid-26-441/"
    },
    {
-    "county": "Duval",
-    "agency": "Duval County Public Schools",
-    "title": "Network Electronics",
-    "category": "IT & Technology",
-    "due": "2026-12-23",
-    "url": "https://www.demandstar.com/app/limited/bids/557254/details"
+    "county": "St. Johns",
+    "agency": "St. Johns County BOCC",
+    "title": "Splash Pad Maintenance Services",
+    "category": "Facilities & Maintenance",
+    "due": "2026-12-22",
+    "url": "https://www.demandstar.com/app/limited/bids/560161/details"
    },
    {
     "county": "Polk",
@@ -81,22 +73,6 @@
     "category": "Facilities & Maintenance",
     "due": "2026-12-23",
     "url": "https://www.polkfl.gov/bid-form/bid-27-025/"
-   },
-   {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County",
-    "title": "Summer Food Service Program",
-    "category": "Concessions & Programs",
-    "due": "2026-12-28",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Canine Explosives Detection Teams",
-    "category": "Other",
-    "due": "2026-12-28",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271363?tp=D"
    }
   ],
   "caption_default": "⏰ Last call: 13 Florida bids close in the next 7 days. Don't miss a deadline.\n\n• Polk: Mosquito Control Helicopter Maintenance for Parks & Natural Resources (due Dec 23)\n• Duval: Network Electronics (due Dec 23)\n• Polk: Mowing & Maintenance for Various Natural Resources Sites (due Dec 23)\n• Miami-Dade: Summer Food Service Program (due Dec 28)\n\nFull list 👉 https://floridabids.org",
