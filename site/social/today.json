@@ -18,35 +18,35 @@
   "items": [
    {
     "county": "Broward",
-    "agency": "City of Tamarac",
-    "title": "Fiber Network Expansion (Phase 3b) Project",
-    "category": "IT & Technology",
-    "due": "2027-02-05",
-    "url": "https://tamarac.bidsandtenders.net/Module/Tenders/en/Tender/Detail/6be73b5a-130b-4705-847e-c8ffcedd977f"
-   },
-   {
-    "county": "Palm Beach",
-    "agency": "Village of Wellington",
-    "title": "Construction Manager at Risk on a Continuing Contract Basis",
-    "category": "Construction",
-    "due": "2027-01-21",
-    "url": "https://www.demandstar.com/app/limited/bids/561450/details"
-   },
-   {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "ATMS Service Maintenance and Support Agreement",
-    "category": "Facilities & Maintenance",
-    "due": "2027-01-15",
-    "url": "https://www.demandstar.com/app/limited/bids/561421/details"
-   },
-   {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County – Parks & Recreation",
-    "title": "DM27-033 Biotouch Time Clock for TGR",
+    "agency": "City of Sunrise",
+    "title": "Welleby Park Tree Install & Relocation",
     "category": "Other",
-    "due": "2026-12-30",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+    "due": "2027-01-13",
+    "url": "https://www.demandstar.com/app/limited/bids/561220/details"
+   },
+   {
+    "county": "Broward",
+    "agency": "City of Sunrise",
+    "title": "Sunrise Marquee Sign Project",
+    "category": "Other",
+    "due": "2027-01-29",
+    "url": "https://www.demandstar.com/app/limited/bids/561260/details"
+   },
+   {
+    "county": "Pinellas",
+    "agency": "City of St. Petersburg",
+    "title": "Janitorial Supplies",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/stpete/projects/331677"
+   },
+   {
+    "county": "Volusia",
+    "agency": "City of New Smyrna Beach",
+    "title": "Accounting Services",
+    "category": "Consulting & Professional Services",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/cityofnsb/projects/332314"
    }
   ],
   "caption_default": "🦎 26 new government bids posted in Florida today, across 13 counties.\n\n📍 Broward: Fiber Network Expansion (Phase 3b) Project\n📍 Palm Beach: Construction Manager at Risk on a Continuing Contract Basis\n📍 St. Johns: ATMS Service Maintenance and Support Agreement\n\nAll 653 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -62,43 +62,35 @@
   "items": [
    {
     "county": "Polk",
-    "agency": "City of Bartow",
-    "title": "Hardware, Tools, and General Maintenance Supplies and Equipment",
-    "category": "Goods & Supplies",
-    "due": "2031-10-20",
-    "url": "https://procurement.opengov.com/portal/bartowfl"
+    "agency": "City of Winter Haven",
+    "title": "Fireworks Show (Annual Contract)",
+    "category": "Concessions & Programs",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/winterhavenfl/projects/316743"
    },
    {
     "county": "Polk",
-    "agency": "City of Bartow",
-    "title": "ITB-CS - Safety Products, Equipment & Supplies",
-    "category": "Goods & Supplies",
-    "due": "2031-09-24",
-    "url": "https://procurement.opengov.com/portal/bartowfl"
+    "agency": "City of Lakeland",
+    "title": "Annual Landscape & Irrigation Maintenance",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/lakelandgov/projects/332659"
    },
    {
     "county": "Polk",
-    "agency": "City of Bartow",
-    "title": "Water & Wastewater Utilities Supplies, Parts & Equipment",
-    "category": "Goods & Supplies",
-    "due": "2029-05-30",
-    "url": "https://procurement.opengov.com/portal/bartowfl"
-   },
-   {
-    "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Sale of Surplus Land - 1111-1119 W. Pipkin Road, Lakeland, FL",
-    "category": "Property & Real Estate",
-    "due": "2027-01-13",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-057/"
+    "agency": "City of Lakeland",
+    "title": "Peterson Park Fishing Pier & Boardwalk Rehab",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/lakelandgov/projects/332830"
    },
    {
     "county": "Polk",
     "agency": "Polk County BOCC",
-    "title": "Sale of Surplus Land - 1420 W. Pipkin Road, Lakeland, FL",
-    "category": "Property & Real Estate",
-    "due": "2027-01-13",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-060/"
+    "title": "Litter Pickup",
+    "category": "Other",
+    "due": "",
+    "url": "https://www.polkfl.gov/bid-form/cs-20-633/"
    }
   ],
   "caption_default": "📍 County spotlight: Polk. 73 open bids right now, 11 posted this week.\n\n• Hardware, Tools, and General Maintenance Supplies and Equipment\n• ITB-CS - Safety Products, Equipment & Supplies\n• Water & Wastewater Utilities Supplies, Parts & Equipment\n• Sale of Surplus Land - 1111-1119 W. Pipkin Road, Lakeland, FL\n\nEvery Polk bid 👉 https://floridabids.org",
