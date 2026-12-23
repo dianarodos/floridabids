@@ -602,5 +602,24 @@
   "at": "2026-12-23T13:01-05:00",
   "id": "1471999489323697_122120823423546057",
   "status": "posted"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "am",
+  "platform": "instagram",
+  "theme": "new_today",
+  "at": "2026-12-23T13:01-05:00",
+  "id": "17885345622543428",
+  "status": "posted"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "pm",
+  "platform": "facebook",
+  "theme": "category_spotlight",
+  "at": "2026-12-23T13:01-05:00",
+  "id": "122120823351546057",
+  "status": "scheduled",
+  "scheduled_for": "15:00"
  }
 ]
