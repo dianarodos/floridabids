@@ -17,36 +17,36 @@
   "counties": 9,
   "items": [
    {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "LibraryIQ Performance Analytics Software Services",
-    "category": "IT & Technology",
-    "due": "2027-01-20",
-    "url": "https://www.demandstar.com/app/limited/bids/561604/details"
-   },
-   {
-    "county": "Duval",
-    "agency": "Duval County Public Schools",
-    "title": "Part II - Design Build - New Baldwin Middle/High School",
-    "category": "Engineering & Architecture",
-    "due": "2027-01-15",
-    "url": "https://www.demandstar.com/app/limited/bids/561615/details"
-   },
-   {
     "county": "Miami-Dade",
     "agency": "Miami-Dade County",
-    "title": "Automated Weather Observation System (AWOS) Maint.",
-    "category": "Other",
-    "due": "2027-01-11",
+    "title": "Vending Machines",
+    "category": "Property & Real Estate",
+    "due": "2027-01-26",
     "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
    },
    {
     "county": "Charlotte",
     "agency": "Charlotte County BOCC",
-    "title": "Heavy-Lift Agricultural Spray and Spreader Unmanned Aircraft System",
+    "title": "Heavy-Lift Crop Spraying Drone",
     "category": "Other",
     "due": "2027-01-06",
     "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271743?tp=D"
+   },
+   {
+    "county": "Charlotte",
+    "agency": "Charlotte County BOCC",
+    "title": "Geothermal Unit, South County Regional Park",
+    "category": "Other",
+    "due": "2027-01-05",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271903?tp=D"
+   },
+   {
+    "county": "Polk",
+    "agency": "City of Bartow",
+    "title": "City-wide Printing & Binding Services",
+    "category": "Goods & Supplies",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/bartowfl/projects/332642"
    }
   ],
   "caption_default": "🦎 12 new government bids posted in Florida today, across 9 counties.\n\n📍 St. Johns: LibraryIQ Performance Analytics Software Services\n📍 Duval: Part II - Design Build - New Baldwin Middle/High School\n📍 Miami-Dade: Automated Weather Observation System (AWOS) Maint.\n\nAll 662 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -63,15 +63,23 @@
    {
     "county": "Polk",
     "agency": "City of Bartow",
-    "title": "Hardware, Tools, and General Maintenance Supplies and Equipment",
+    "title": "Hardware, Tools & Maintenance Supplies",
     "category": "Goods & Supplies",
     "due": "2031-10-20",
     "url": "https://procurement.opengov.com/portal/bartowfl"
    },
    {
+    "county": "Charlotte",
+    "agency": "Charlotte County BOCC",
+    "title": "Fire/EMS Forestry Boots (annual contract)",
+    "category": "Goods & Supplies",
+    "due": "2027-01-06",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
+   },
+   {
     "county": "Pinellas",
     "agency": "Pinellas County BOCC",
-    "title": "General Solicitation for Emergency/Disaster Response Goods & Services",
+    "title": "Emergency/Disaster Response Goods",
     "category": "Goods & Supplies",
     "due": "2029-07-31",
     "url": "https://procurement.opengov.com/portal/pinellasfl"
@@ -79,26 +87,10 @@
    {
     "county": "St. Johns",
     "agency": "St. Johns County BOCC",
-    "title": "Purchase of Filter Cloths for Anastasia Island WTP",
+    "title": "Filter Cloths, Anastasia Island Water Plant",
     "category": "Goods & Supplies",
     "due": "2027-01-15",
     "url": "https://www.demandstar.com/app/limited/bids/561477/details"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Fire/EMS Forestry Compliant Boots - Annual Contract",
-    "category": "Goods & Supplies",
-    "due": "2027-01-06",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
-   },
-   {
-    "county": "Brevard",
-    "agency": "Brevard Public Schools",
-    "title": "27-0597-SS-JD Switch Vehicles",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/brevardschools/projects/326021"
    }
   ],
   "caption_default": "🔎 Goods & Supplies: 104 open Florida bids, 16 new this week.\n\n• Polk: Hardware, Tools, and General Maintenance Supplies and Equipment\n• Pinellas: General Solicitation for Emergency/Disaster Response Goods & Services\n• St. Johns: Purchase of Filter Cloths for Anastasia Island WTP\n• Charlotte: Fire/EMS Forestry Compliant Boots - Annual Contract\n\nFilter by your business 👉 https://floridabids.org",
