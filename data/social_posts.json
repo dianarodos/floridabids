@@ -593,5 +593,15 @@
   "at": "2026-12-22T17:59-05:00",
   "id": "18420183538088382",
   "status": "posted"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "pm",
+  "platform": "facebook",
+  "theme": "category_spotlight",
+  "at": "2026-12-23T13:01-05:00",
+  "id": "122120823351546057",
+  "status": "scheduled",
+  "scheduled_for": "15:00"
  }
 ]
