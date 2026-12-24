@@ -95,11 +95,27 @@ jobs:
 
       - name: Save the post log
         if: always() && github.event.inputs.dry_run != 'yes' && github.event.inputs.check_token != 'yes'
+        # Runs that start together race to push; merge entries instead of letting a rebase drop one.
         run: |
           git config user.name "floridabids-bot"
           git config user.email "floridabidsalerts@gmail.com"
-          git add -- data/social_posts.json 2>/dev/null || true
-          if git diff --cached --quiet; then echo "No changes"; else
-            git commit -m "Social post ${{ github.event.inputs.slot }} $(TZ=America/New_York date +'%Y-%m-%d %H:%M')"
-            for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
-          fi
+          cp data/social_posts.json "$RUNNER_TEMP/mine.json" 2>/dev/null || exit 0
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python - "$RUNNER_TEMP/mine.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          p = Path("data/social_posts.json")
+          theirs = json.loads(p.read_text()) if p.exists() else []
+          key = lambda e: (e.get("date"), e.get("slot"), e.get("platform"), e.get("id"), e.get("at"))
+          merged = {key(e): e for e in theirs}
+          for e in json.loads(Path(sys.argv[1]).read_text()):
+              merged[key(e)] = {**merged.get(key(e), {}), **e}
+          p.write_text(json.dumps(list(merged.values())[-400:], indent=1))
+          PY
+            git add data/social_posts.json
+            if git diff --cached --quiet; then echo "No changes"; break; fi
+            git commit -q -m "Social post ${{ github.event.inputs.slot }} $(TZ=America/New_York date +'%Y-%m-%d %H:%M')"
+            git push -q origin HEAD:main && break
+            sleep $((RANDOM % 5 + 3))
+          done
