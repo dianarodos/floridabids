@@ -1,286 +1,252 @@
 {
- "date": "2026-12-23",
- "weekday": "Wednesday",
- "nice_date": "Wednesday, December 23",
+ "date": "2026-12-24",
+ "weekday": "Thursday",
+ "nice_date": "Thursday, December 24",
  "post_days": "Mon-Sat",
  "posts_today": true,
  "stats": {
-  "open": 662,
-  "new_today": 12,
-  "new_this_week": 108,
-  "closing_7_days": 15
+  "open": 666,
+  "new_today": 11,
+  "new_this_week": 98,
+  "closing_7_days": 12
  },
  "am": {
   "theme": "new_today",
-  "headline": "12 new Florida bids today",
-  "count": 12,
-  "counties": 9,
+  "headline": "11 new Florida bids today",
+  "count": 11,
+  "counties": 6,
   "items": [
+   {
+    "county": "Duval",
+    "agency": "Duval County Public Schools",
+    "title": "Lenovo Computer Repair Parts",
+    "category": "IT & Technology",
+    "due": "2027-01-28",
+    "url": "https://www.demandstar.com/app/limited/bids/561709/details"
+   },
+   {
+    "county": "Broward",
+    "agency": "City of Sunrise",
+    "title": "Invisio Radio Headsets and Accessories as specified herein or approved Equal",
+    "category": "Other",
+    "due": "2027-01-07",
+    "url": "https://www.demandstar.com/app/limited/bids/561496/details"
+   },
+   {
+    "county": "Brevard",
+    "agency": "Brevard County BOCC",
+    "title": "Mims Water Treatment Plant (WTP) Clarifiers and Sludge Pumping Improvements and Mims WTP Modular Filter Projects",
+    "category": "Construction",
+    "due": "2027-02-03",
+    "url": "https://www.myvendorlink.com/external/bids?a=70"
+   },
+   {
+    "county": "Lee",
+    "agency": "City of Cape Coral",
+    "title": "Construction of Fire Station #10",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/301547"
+   }
+  ],
+  "caption_default": "🦎 11 new government bids posted in Florida today, across 6 counties.\n\n📍 Duval: Lenovo Computer Repair Parts\n📍 Broward: Invisio Radio Headsets and Accessories as specified herein or approved Equal\n📍 Brevard: Mims Water Treatment Plant (WTP) Clarifiers and Sludge Pumping Improvements and Mims WTP Modular Filter Projects\n\nAll 666 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
+  "image": "social/2026-12-24-am.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-24-am.jpg"
+ },
+ "pm": {
+  "theme": "closing_soon",
+  "headline": "Closing this week",
+  "count": 12,
+  "items": [
+   {
+    "county": "Palm Beach",
+    "agency": "City of Lake Worth Beach",
+    "title": "IFB#26-117R - Water Treatment Plant Renovations - Re-Bid",
+    "category": "Construction",
+    "due": "2026-12-29",
+    "url": "https://lakeworthbeachfl.bidsandtenders.net/Module/Tenders/en/Tender/Detail/c9cd96c5-905c-4a2f-928c-8b3bdfea6de6"
+   },
    {
     "county": "Miami-Dade",
     "agency": "Miami-Dade County",
-    "title": "Vending Machines",
-    "category": "Property & Real Estate",
-    "due": "2027-01-26",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Heavy-Lift Crop Spraying Drone",
-    "category": "Other",
-    "due": "2027-01-06",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271743?tp=D"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Geothermal Unit, South County Regional Park",
-    "category": "Other",
-    "due": "2027-01-05",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271903?tp=D"
-   },
-   {
-    "county": "Polk",
-    "agency": "City of Bartow",
-    "title": "City-wide Printing & Binding Services",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/bartowfl/projects/332642"
-   }
-  ],
-  "caption_default": "🦎 12 new government bids posted in Florida today, across 9 counties.\n\n📍 St. Johns: LibraryIQ Performance Analytics Software Services\n📍 Duval: Part II - Design Build - New Baldwin Middle/High School\n📍 Miami-Dade: Automated Weather Observation System (AWOS) Maint.\n\nAll 662 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
-  "image": "social/2026-12-23-am.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-23-am.jpg"
- },
- "pm": {
-  "theme": "category_spotlight",
-  "headline": "Goods & Supplies",
-  "subject": "Goods & Supplies",
-  "count": 104,
-  "new_this_week": 16,
-  "items": [
-   {
-    "county": "Polk",
-    "agency": "City of Bartow",
-    "title": "Hardware, Tools & Maintenance Supplies",
-    "category": "Goods & Supplies",
-    "due": "2031-10-20",
-    "url": "https://procurement.opengov.com/portal/bartowfl"
-   },
-   {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Fire/EMS Forestry Boots (annual contract)",
-    "category": "Goods & Supplies",
-    "due": "2027-01-06",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
-   },
-   {
-    "county": "Pinellas",
-    "agency": "Pinellas County BOCC",
-    "title": "Emergency/Disaster Response Goods",
-    "category": "Goods & Supplies",
-    "due": "2029-07-31",
-    "url": "https://procurement.opengov.com/portal/pinellasfl"
+    "title": "7360: Roadway Resurfacing - Multiple Sites - 1",
+    "category": "Construction",
+    "due": "2026-12-30",
+    "url": "https://www.miamidade.gov/apps/isd/StratProc/Home/SolicitationDetails?solNumber=20260227%20%28MCC%207360%29"
    },
    {
     "county": "St. Johns",
     "agency": "St. Johns County BOCC",
-    "title": "Filter Cloths, Anastasia Island Water Plant",
+    "title": "Purchase of Traffic Signal Parts for SJC Traffic & Transportation",
     "category": "Goods & Supplies",
-    "due": "2027-01-15",
-    "url": "https://www.demandstar.com/app/limited/bids/561477/details"
+    "due": "2026-12-30",
+    "url": "https://www.demandstar.com/app/limited/bids/561418/details"
+   },
+   {
+    "county": "Polk",
+    "agency": "Polk County BOCC",
+    "title": "Christina Fire Rescue Station",
+    "category": "Other",
+    "due": "2026-12-30",
+    "url": "https://www.polkfl.gov/bid-form/bid-27-010/"
+   },
+   {
+    "county": "Volusia",
+    "agency": "Volusia County",
+    "title": "CDBG-DR SMA Healthcare Ridgewood Flood Mitigation Construction",
+    "category": "Construction",
+    "due": "2026-12-31",
+    "url": "https://procurement.opengov.com/portal/volusia"
    }
   ],
-  "caption_default": "🔎 Goods & Supplies: 104 open Florida bids, 16 new this week.\n\n• Polk: Hardware, Tools, and General Maintenance Supplies and Equipment\n• Pinellas: General Solicitation for Emergency/Disaster Response Goods & Services\n• St. Johns: Purchase of Filter Cloths for Anastasia Island WTP\n• Charlotte: Fire/EMS Forestry Compliant Boots - Annual Contract\n\nFilter by your business 👉 https://floridabids.org",
-  "image": "social/2026-12-23-pm.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-23-pm.jpg"
+  "caption_default": "⏰ Last call: 12 Florida bids close in the next 7 days. Don't miss a deadline.\n\n• Palm Beach: IFB#26-117R - Water Treatment Plant Renovations - Re-Bid (due Dec 29)\n• Miami-Dade: 7360: Roadway Resurfacing - Multiple Sites - 1 (due Dec 30)\n• St. Johns: Purchase of Traffic Signal Parts for SJC Traffic & Transportation (due Dec 30)\n• Polk: Christina Fire Rescue Station (due Dec 30)\n\nFull list 👉 https://floridabids.org",
+  "image": "social/2026-12-24-pm.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-24-pm.jpg"
  },
  "video": {
   "note": "Pick 2-3 of these for the script: interesting to a small business, still time to respond.",
   "highlights": [
    {
-    "county": "St. Johns",
-    "agency": "St. Johns County BOCC",
-    "title": "LibraryIQ Performance Analytics Software Services",
-    "category": "IT & Technology",
-    "due": "2027-01-20",
-    "url": "https://www.demandstar.com/app/limited/bids/561604/details"
-   },
-   {
     "county": "Duval",
     "agency": "Duval County Public Schools",
-    "title": "Part II - Design Build - New Baldwin Middle/High School",
-    "category": "Engineering & Architecture",
-    "due": "2027-01-15",
-    "url": "https://www.demandstar.com/app/limited/bids/561615/details"
+    "title": "Lenovo Computer Repair Parts",
+    "category": "IT & Technology",
+    "due": "2027-01-28",
+    "url": "https://www.demandstar.com/app/limited/bids/561709/details"
    },
    {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County",
-    "title": "Automated Weather Observation System (AWOS) Maint.",
+    "county": "Broward",
+    "agency": "City of Sunrise",
+    "title": "Invisio Radio Headsets and Accessories as specified herein or approved Equal",
     "category": "Other",
-    "due": "2027-01-11",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+    "due": "2027-01-07",
+    "url": "https://www.demandstar.com/app/limited/bids/561496/details"
    },
    {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Heavy-Lift Agricultural Spray and Spreader Unmanned Aircraft System",
-    "category": "Other",
-    "due": "2027-01-06",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271743?tp=D"
+    "county": "Brevard",
+    "agency": "Brevard County BOCC",
+    "title": "Mims Water Treatment Plant (WTP) Clarifiers and Sludge Pumping Improvements and Mims WTP Modular Filter Projects",
+    "category": "Construction",
+    "due": "2027-02-03",
+    "url": "https://www.myvendorlink.com/external/bids?a=70"
    },
    {
     "county": "Lee",
-    "agency": "Lee County Port Authority",
-    "title": "On-Airport Rental Car Concession and Counter Space Lease at Page Field Airport (FMY)",
-    "category": "Property & Real Estate",
+    "agency": "City of Cape Coral",
+    "title": "Construction of Fire Station #10",
+    "category": "Construction",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/flylcpa/projects/323988"
+    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/301547"
    },
    {
-    "county": "Pasco",
-    "agency": "City of Zephyrhills",
-    "title": "Professional Engineering & Design-Construction Services - Airport",
-    "category": "Engineering & Architecture",
+    "county": "Miami-Dade",
+    "agency": "City of North Miami Beach",
+    "title": "Sole Source Notice: Purchase of SeaPen Dry Docking System From Solstice Docking Inc",
+    "category": "Construction",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/zephyrhillsfl/projects/335129"
+    "url": "https://procurement.opengov.com/portal/citynmb/projects/336122"
+   },
+   {
+    "county": "Polk",
+    "agency": "City of Lakeland",
+    "title": "MGT1 Replace Radiators with Air-Cooled Heat Exchanger",
+    "category": "Other",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/lakelandgov/projects/335068"
    }
   ]
  },
  "new_today": [
   {
-   "county": "Charlotte",
-   "agency": "Charlotte County BOCC",
-   "title": "Geothermal Unit- South County Regional Park",
-   "category": "Other",
-   "due": "2027-01-05",
-   "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271903?tp=D"
+   "county": "Brevard",
+   "agency": "Brevard County BOCC",
+   "title": "Mims Water Treatment Plant (WTP) Clarifiers and Sludge Pumping Improvements and Mims WTP Modular Filter Projects",
+   "category": "Construction",
+   "due": "2027-02-03",
+   "url": "https://www.myvendorlink.com/external/bids?a=70"
   },
   {
-   "county": "Charlotte",
-   "agency": "Charlotte County BOCC",
-   "title": "Heavy-Lift Agricultural Spray and Spreader Unmanned Aircraft System",
+   "county": "Broward",
+   "agency": "City of Dania Beach",
+   "title": "City of Dania Beach January 2027 Vendor Training Workshop",
+   "category": "Consulting & Professional Services",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/336884"
+  },
+  {
+   "county": "Broward",
+   "agency": "City of Dania Beach",
+   "title": "Open Notice of Intended Sole Source: Bausch Enterprises lifeguard towers.",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/336847"
+  },
+  {
+   "county": "Broward",
+   "agency": "City of Dania Beach",
+   "title": "Open Notice of Intended Sole Source: ESRI Products (ArcGIS) Software",
+   "category": "IT & Technology",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/336868"
+  },
+  {
+   "county": "Broward",
+   "agency": "City of Dania Beach",
+   "title": "Open Notice of Intended Sole Source: Southland Controls Inc. Lime Slaker Parts and Service",
+   "category": "Goods & Supplies",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/336865"
+  },
+  {
+   "county": "Broward",
+   "agency": "City of Sunrise",
+   "title": "Invisio Radio Headsets and Accessories as specified herein or approved Equal",
    "category": "Other",
-   "due": "2027-01-06",
-   "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271743?tp=D"
+   "due": "2027-01-07",
+   "url": "https://www.demandstar.com/app/limited/bids/561496/details"
   },
   {
    "county": "Duval",
    "agency": "Duval County Public Schools",
-   "title": "Part II - Design Build - New Baldwin Middle/High School",
-   "category": "Engineering & Architecture",
-   "due": "2027-01-15",
-   "url": "https://www.demandstar.com/app/limited/bids/561615/details"
-  },
-  {
-   "county": "Hillsborough",
-   "agency": "City of Tampa",
-   "title": "Sunshine 811 Ticket Management System",
-   "category": "Other",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/cityoftampa/projects/330378"
+   "title": "Lenovo Computer Repair Parts",
+   "category": "IT & Technology",
+   "due": "2027-01-28",
+   "url": "https://www.demandstar.com/app/limited/bids/561709/details"
   },
   {
    "county": "Lee",
-   "agency": "Lee County Port Authority",
-   "title": "On-Airport Rental Car Concession and Counter Space Lease at Page Field Airport (FMY)",
-   "category": "Property & Real Estate",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/flylcpa/projects/323988"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County – Comm, Information & Technology",
-   "title": "Psr 202601401866",
-   "category": "Other",
-   "due": "2026-12-28",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "Automated Weather Observation System (AWOS) Maint.",
-   "category": "Other",
-   "due": "2027-01-11",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County",
-   "title": "Vending Machines",
-   "category": "Property & Real Estate",
-   "due": "2027-01-26",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
-  {
-   "county": "Orange",
-   "agency": "Greater Orlando Aviation Authority",
-   "title": "Ramp Control Services",
+   "agency": "City of Cape Coral",
+   "title": "Construction of Fire Station #10",
    "category": "Construction",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/goaa/projects/313434"
+   "url": "https://procurement.opengov.com/portal/capecoralfl/projects/301547"
   },
   {
-   "county": "Pasco",
-   "agency": "City of Zephyrhills",
-   "title": "Professional Engineering & Design-Construction Services - Airport",
-   "category": "Engineering & Architecture",
+   "county": "Miami-Dade",
+   "agency": "City of North Miami Beach",
+   "title": "Sole Source Notice: Purchase of SeaPen Dry Docking System From Solstice Docking Inc",
+   "category": "Construction",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/zephyrhillsfl/projects/335129"
+   "url": "https://procurement.opengov.com/portal/citynmb/projects/336122"
   },
   {
    "county": "Polk",
-   "agency": "City of Bartow",
-   "title": "City-wide On-Demand Printing & Binding Services",
-   "category": "Goods & Supplies",
+   "agency": "City of Lakeland",
+   "title": "MGT1 Replace Radiators with Air-Cooled Heat Exchanger",
+   "category": "Other",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/bartowfl/projects/332642"
+   "url": "https://procurement.opengov.com/portal/lakelandgov/projects/335068"
   },
   {
-   "county": "St. Johns",
-   "agency": "St. Johns County BOCC",
-   "title": "LibraryIQ Performance Analytics Software Services",
-   "category": "IT & Technology",
-   "due": "2027-01-20",
-   "url": "https://www.demandstar.com/app/limited/bids/561604/details"
+   "county": "Polk",
+   "agency": "City of Lakeland",
+   "title": "MGT2 CT Lube Oil Pre-Cooler",
+   "category": "Other",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/lakelandgov/projects/335439"
   }
  ],
  "closing_soon": [
-  {
-   "county": "Duval",
-   "agency": "Duval County Public Schools",
-   "title": "Network Electronics",
-   "category": "IT & Technology",
-   "due": "2026-12-23",
-   "url": "https://www.demandstar.com/app/limited/bids/557254/details"
-  },
-  {
-   "county": "Polk",
-   "agency": "Polk County BOCC",
-   "title": "Mosquito Control Helicopter Maintenance for Parks & Natural Resources",
-   "category": "Facilities & Maintenance",
-   "due": "2026-12-23",
-   "url": "https://www.polkfl.gov/bid-form/bid-26-441/"
-  },
-  {
-   "county": "Polk",
-   "agency": "Polk County BOCC",
-   "title": "Mowing & Maintenance for Various Natural Resources Sites",
-   "category": "Facilities & Maintenance",
-   "due": "2026-12-23",
-   "url": "https://www.polkfl.gov/bid-form/bid-27-025/"
-  },
-  {
-   "county": "Miami-Dade",
-   "agency": "Miami-Dade County – Medical Examiner",
-   "title": "Service Agreement for Peak Generator",
-   "category": "Facilities & Maintenance",
-   "due": "2026-12-23",
-   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-  },
   {
    "county": "Miami-Dade",
    "agency": "Miami-Dade County – Comm, Information & Technology",
@@ -368,6 +334,14 @@
    "category": "Other",
    "due": "2026-12-30",
    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+  },
+  {
+   "county": "Volusia",
+   "agency": "Volusia County",
+   "title": "CDBG-DR SMA Healthcare Ridgewood Flood Mitigation Construction",
+   "category": "Construction",
+   "due": "2026-12-31",
+   "url": "https://procurement.opengov.com/portal/volusia"
   }
  ]
 }
