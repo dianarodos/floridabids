@@ -2,7 +2,7 @@ name: Social post
 # Posts one of today's prepared posts (site/social/today.json, made by the morning run) to Facebook and/or
 # Instagram. Started by Claude after Diana approves the draft in the morning chat, or by hand from the
 # Actions tab. The Meta token lives only in the META_PAGE_TOKEN secret.
-run-name: "Social post: ${{ github.event.inputs.slot }} -> ${{ github.event.inputs.platforms }}${{ github.event.inputs.at != '' && format(' at {0}', github.event.inputs.at) || '' }}${{ github.event.inputs.dry_run == 'yes' && ' (dry run)' || '' }}"
+run-name: "${{ github.event.inputs.check_token == 'yes' && 'Token check' || github.event.inputs.comment_on != '' && format('Add comment to {0}', github.event.inputs.comment_on) || format('Social post: {0}', github.event.inputs.slot) }} -> ${{ github.event.inputs.platforms }}${{ github.event.inputs.at != '' && format(' at {0}', github.event.inputs.at) || '' }}${{ github.event.inputs.dry_run == 'yes' && ' (dry run)' || '' }}"
 
 on:
   workflow_dispatch:
@@ -37,6 +37,14 @@ on:
         description: "Only show what would be posted? (yes/no)"
         required: false
         default: "no"
+      check_token:
+        description: "Only check the Meta token's permissions and expiry? (yes/no)"
+        required: false
+        default: "no"
+      comment_on:
+        description: "Facebook post id: only add link_comment to this existing post (blank = normal post)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -72,7 +80,11 @@ jobs:
           DAY: ${{ github.event.inputs.date }}
           DRY: ${{ github.event.inputs.dry_run }}
           LINK_COMMENT: ${{ github.event.inputs.link_comment }}
+          CHECK: ${{ github.event.inputs.check_token }}
+          COMMENT_ON: ${{ github.event.inputs.comment_on }}
         run: |
+          if [ "$CHECK" = "yes" ]; then python -m social.post --check-token; exit $?; fi
+          if [ -n "$COMMENT_ON" ]; then python -m social.post --comment-on "$COMMENT_ON" --link-comment "$LINK_COMMENT"; exit $?; fi
           printf '%s' "$CAPTION" > "$RUNNER_TEMP/caption.txt"
           args=(--slot "$SLOT" --platforms "$PLATFORMS" --caption-file "$RUNNER_TEMP/caption.txt")
           [ -n "$AT" ] && args+=(--at "$AT")
@@ -82,7 +94,7 @@ jobs:
           python -m social.post "${args[@]}"
 
       - name: Save the post log
-        if: always() && github.event.inputs.dry_run != 'yes'
+        if: always() && github.event.inputs.dry_run != 'yes' && github.event.inputs.check_token != 'yes'
         run: |
           git config user.name "floridabids-bot"
           git config user.email "floridabidsalerts@gmail.com"
