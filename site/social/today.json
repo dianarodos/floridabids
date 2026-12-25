@@ -1,241 +1,162 @@
 {
- "date": "2026-12-24",
- "weekday": "Thursday",
- "nice_date": "Thursday, December 24",
+ "date": "2026-12-25",
+ "weekday": "Friday",
+ "nice_date": "Friday, December 25",
  "post_days": "Mon-Sat",
  "posts_today": true,
  "stats": {
-  "open": 666,
-  "new_today": 11,
-  "new_this_week": 98,
+  "open": 670,
+  "new_today": 4,
+  "new_this_week": 75,
   "closing_7_days": 12
  },
  "am": {
   "theme": "new_today",
-  "headline": "11 new Florida bids today",
-  "count": 11,
-  "counties": 6,
-  "items": [
-   {
-    "county": "Lee",
-    "agency": "City of Cape Coral",
-    "title": "Construction of Fire Station #10",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/301547"
-   },
-   {
-    "county": "Duval",
-    "agency": "Duval County Public Schools",
-    "title": "Lenovo Computer Repair Parts",
-    "category": "IT & Technology",
-    "due": "2027-01-28",
-    "url": "https://www.demandstar.com/app/limited/bids/561709/details"
-   },
-   {
-    "county": "Broward",
-    "agency": "City of Sunrise",
-    "title": "Invisio Radio Headsets & Accessories",
-    "category": "Other",
-    "due": "2027-01-07",
-    "url": "https://www.demandstar.com/app/limited/bids/561496/details"
-   },
-   {
-    "county": "Brevard",
-    "agency": "Brevard County BOCC",
-    "title": "Mims Water Treatment Plant Improvements",
-    "category": "Construction",
-    "due": "2027-02-03",
-    "url": "https://www.myvendorlink.com/external/bids?a=70"
-   }
-  ],
-  "caption_default": "🦎 11 new government bids posted in Florida today, across 6 counties.\n\n📍 Duval: Lenovo Computer Repair Parts\n📍 Broward: Invisio Radio Headsets and Accessories as specified herein or approved Equal\n📍 Brevard: Mims Water Treatment Plant (WTP) Clarifiers and Sludge Pumping Improvements and Mims WTP Modular Filter Projects\n\nAll 666 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
-  "image": "social/2026-12-24-am.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-24-am.jpg"
- },
- "pm": {
-  "theme": "closing_soon",
-  "headline": "Closing this week",
-  "count": 12,
+  "headline": "4 new Florida bids today",
+  "count": 4,
+  "counties": 3,
   "items": [
    {
     "county": "Miami-Dade",
     "agency": "Miami-Dade County",
-    "title": "Summer Food Service Program",
-    "category": "Concessions & Programs",
-    "due": "2026-12-28",
+    "title": "Public Housing Answering Services",
+    "category": "Consulting & Professional Services",
+    "due": "2027-01-15",
     "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
    },
    {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Canine Explosives Detection Teams",
-    "category": "Other",
-    "due": "2026-12-28",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271363?tp=D"
+    "county": "Pinellas",
+    "agency": "Pinellas County BOCC",
+    "title": "Pump Station 016 Improvements - Owner's Representative Services (PID 004360A)",
+    "category": "Consulting & Professional Services",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/pinellasfl/projects/320515"
+   },
+   {
+    "county": "Volusia",
+    "agency": "City of Daytona Beach",
+    "title": "2726ITB - LPGA Boulevard & Jimmy Ann Drive Intersection - REBID",
+    "category": "Construction",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/codb/projects/335481"
    },
    {
     "county": "Miami-Dade",
     "agency": "Miami-Dade County",
-    "title": "Sidewalk Improvements, Multiple Sites",
-    "category": "Construction",
-    "due": "2026-12-30",
-    "url": "https://www.miamidade.gov/apps/isd/StratProc/Home/SolicitationDetails?solNumber=20260219%20%28MCC%207360%29"
+    "title": "Park Item for Resale",
+    "category": "Other",
+    "due": "2027-01-20",
+    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+   }
+  ],
+  "caption_default": "🦎 4 new government bids posted in Florida today, across 3 counties.\n\n📍 Miami-Dade: Public Housing Answering Services\n📍 Pinellas: Pump Station 016 Improvements - Owner's Representative Services (PID 004360A)\n📍 Volusia: 2726ITB - LPGA Boulevard & Jimmy Ann Drive Intersection - REBID\n\nAll 670 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
+  "image": "social/2026-12-25-am.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-25-am.jpg"
+ },
+ "pm": {
+  "theme": "week_recap",
+  "headline": "This week in Florida bids",
+  "count": 75,
+  "counties": [
+   {
+    "county": "Miami-Dade",
+    "new": 11
+   },
+   {
+    "county": "Broward",
+    "new": 11
+   },
+   {
+    "county": "St. Johns",
+    "new": 9
    },
    {
     "county": "Polk",
-    "agency": "Polk County BOCC",
-    "title": "Christina Fire Rescue Station",
-    "category": "Other",
-    "due": "2026-12-30",
-    "url": "https://www.polkfl.gov/bid-form/bid-27-010/"
+    "new": 8
+   },
+   {
+    "county": "Lake",
+    "new": 4
+   },
+   {
+    "county": "Duval",
+    "new": 3
    }
   ],
-  "caption_default": "⏰ Last call: 12 Florida bids close in the next 7 days. Don't miss a deadline.\n\n• Palm Beach: IFB#26-117R - Water Treatment Plant Renovations - Re-Bid (due Dec 29)\n• Miami-Dade: 7360: Roadway Resurfacing - Multiple Sites - 1 (due Dec 30)\n• St. Johns: Purchase of Traffic Signal Parts for SJC Traffic & Transportation (due Dec 30)\n• Polk: Christina Fire Rescue Station (due Dec 30)\n\nFull list 👉 https://floridabids.org",
-  "image": "social/2026-12-24-pm.jpg",
-  "image_url": "https://floridabids.org/social/2026-12-24-pm.jpg"
+  "open": 670,
+  "caption_default": "📊 This week: 75 new Florida government bids.\n\n• Miami-Dade: 11 new\n• Broward: 11 new\n• St. Johns: 9 new\n• Polk: 8 new\n• Lake: 4 new\n\nGet them in your inbox every morning, free 👉 https://floridabids.org",
+  "image": "social/2026-12-25-pm.jpg",
+  "image_url": "https://floridabids.org/social/2026-12-25-pm.jpg"
  },
  "video": {
   "note": "Pick 2-3 of these for the script: interesting to a small business, still time to respond.",
   "highlights": [
    {
-    "county": "Duval",
-    "agency": "Duval County Public Schools",
-    "title": "Lenovo Computer Repair Parts",
-    "category": "IT & Technology",
-    "due": "2027-01-28",
-    "url": "https://www.demandstar.com/app/limited/bids/561709/details"
+    "county": "Miami-Dade",
+    "agency": "Miami-Dade County",
+    "title": "Public Housing Answering Services",
+    "category": "Consulting & Professional Services",
+    "due": "2027-01-15",
+    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
    },
    {
-    "county": "Broward",
-    "agency": "City of Sunrise",
-    "title": "Invisio Radio Headsets and Accessories as specified herein or approved Equal",
-    "category": "Other",
-    "due": "2027-01-07",
-    "url": "https://www.demandstar.com/app/limited/bids/561496/details"
+    "county": "Pinellas",
+    "agency": "Pinellas County BOCC",
+    "title": "Pump Station 016 Improvements - Owner's Representative Services (PID 004360A)",
+    "category": "Consulting & Professional Services",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/pinellasfl/projects/320515"
    },
    {
-    "county": "Brevard",
-    "agency": "Brevard County BOCC",
-    "title": "Mims Water Treatment Plant (WTP) Clarifiers and Sludge Pumping Improvements and Mims WTP Modular Filter Projects",
-    "category": "Construction",
-    "due": "2027-02-03",
-    "url": "https://www.myvendorlink.com/external/bids?a=70"
-   },
-   {
-    "county": "Lee",
-    "agency": "City of Cape Coral",
-    "title": "Construction of Fire Station #10",
+    "county": "Volusia",
+    "agency": "City of Daytona Beach",
+    "title": "2726ITB - LPGA Boulevard & Jimmy Ann Drive Intersection - REBID",
     "category": "Construction",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/capecoralfl/projects/301547"
+    "url": "https://procurement.opengov.com/portal/codb/projects/335481"
    },
    {
     "county": "Miami-Dade",
-    "agency": "City of North Miami Beach",
-    "title": "Sole Source Notice: Purchase of SeaPen Dry Docking System From Solstice Docking Inc",
-    "category": "Construction",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/citynmb/projects/336122"
-   },
-   {
-    "county": "Polk",
-    "agency": "City of Lakeland",
-    "title": "MGT1 Replace Radiators with Air-Cooled Heat Exchanger",
+    "agency": "Miami-Dade County",
+    "title": "Park Item for Resale",
     "category": "Other",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/lakelandgov/projects/335068"
+    "due": "2027-01-20",
+    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
    }
   ]
  },
  "new_today": [
   {
-   "county": "Brevard",
-   "agency": "Brevard County BOCC",
-   "title": "Mims Water Treatment Plant (WTP) Clarifiers and Sludge Pumping Improvements and Mims WTP Modular Filter Projects",
-   "category": "Construction",
-   "due": "2027-02-03",
-   "url": "https://www.myvendorlink.com/external/bids?a=70"
-  },
-  {
-   "county": "Broward",
-   "agency": "City of Dania Beach",
-   "title": "City of Dania Beach January 2027 Vendor Training Workshop",
+   "county": "Miami-Dade",
+   "agency": "Miami-Dade County",
+   "title": "Public Housing Answering Services",
    "category": "Consulting & Professional Services",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/336884"
-  },
-  {
-   "county": "Broward",
-   "agency": "City of Dania Beach",
-   "title": "Open Notice of Intended Sole Source: Bausch Enterprises lifeguard towers.",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/336847"
-  },
-  {
-   "county": "Broward",
-   "agency": "City of Dania Beach",
-   "title": "Open Notice of Intended Sole Source: ESRI Products (ArcGIS) Software",
-   "category": "IT & Technology",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/336868"
-  },
-  {
-   "county": "Broward",
-   "agency": "City of Dania Beach",
-   "title": "Open Notice of Intended Sole Source: Southland Controls Inc. Lime Slaker Parts and Service",
-   "category": "Goods & Supplies",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/daniabeachfl/projects/336865"
-  },
-  {
-   "county": "Broward",
-   "agency": "City of Sunrise",
-   "title": "Invisio Radio Headsets and Accessories as specified herein or approved Equal",
-   "category": "Other",
-   "due": "2027-01-07",
-   "url": "https://www.demandstar.com/app/limited/bids/561496/details"
-  },
-  {
-   "county": "Duval",
-   "agency": "Duval County Public Schools",
-   "title": "Lenovo Computer Repair Parts",
-   "category": "IT & Technology",
-   "due": "2027-01-28",
-   "url": "https://www.demandstar.com/app/limited/bids/561709/details"
-  },
-  {
-   "county": "Lee",
-   "agency": "City of Cape Coral",
-   "title": "Construction of Fire Station #10",
-   "category": "Construction",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/capecoralfl/projects/301547"
+   "due": "2027-01-15",
+   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
   },
   {
    "county": "Miami-Dade",
-   "agency": "City of North Miami Beach",
-   "title": "Sole Source Notice: Purchase of SeaPen Dry Docking System From Solstice Docking Inc",
+   "agency": "Miami-Dade County",
+   "title": "Park Item for Resale",
+   "category": "Other",
+   "due": "2027-01-20",
+   "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+  },
+  {
+   "county": "Pinellas",
+   "agency": "Pinellas County BOCC",
+   "title": "Pump Station 016 Improvements - Owner's Representative Services (PID 004360A)",
+   "category": "Consulting & Professional Services",
+   "due": "",
+   "url": "https://procurement.opengov.com/portal/pinellasfl/projects/320515"
+  },
+  {
+   "county": "Volusia",
+   "agency": "City of Daytona Beach",
+   "title": "2726ITB - LPGA Boulevard & Jimmy Ann Drive Intersection - REBID",
    "category": "Construction",
    "due": "",
-   "url": "https://procurement.opengov.com/portal/citynmb/projects/336122"
-  },
-  {
-   "county": "Polk",
-   "agency": "City of Lakeland",
-   "title": "MGT1 Replace Radiators with Air-Cooled Heat Exchanger",
-   "category": "Other",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/lakelandgov/projects/335068"
-  },
-  {
-   "county": "Polk",
-   "agency": "City of Lakeland",
-   "title": "MGT2 CT Lube Oil Pre-Cooler",
-   "category": "Other",
-   "due": "",
-   "url": "https://procurement.opengov.com/portal/lakelandgov/projects/335439"
+   "url": "https://procurement.opengov.com/portal/codb/projects/335481"
   }
  ],
  "closing_soon": [
