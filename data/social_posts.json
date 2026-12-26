@@ -651,5 +651,15 @@
   "id": "1471999489323697_122121124083546057",
   "status": "posted",
   "note": "approved after 15:00, so posted right away; record restored after push race"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "pm",
+  "platform": "facebook",
+  "theme": "category_spotlight",
+  "at": "2026-12-26T12:38-05:00",
+  "id": "122121637527546057",
+  "status": "scheduled",
+  "scheduled_for": "15:00"
  }
 ]
