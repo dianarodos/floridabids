@@ -17,36 +17,36 @@
   "counties": 7,
   "items": [
    {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County",
-    "title": "E26AV01 - Fueling Systems Consulting Services",
-    "category": "Consulting & Professional Services",
-    "due": "2027-02-10",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
+    "county": "Polk",
+    "agency": "Polk County BOCC",
+    "title": "Mosquito Control Helicopter Maintenance",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://www.polkfl.gov/bid-form/bid-26-441/"
    },
    {
-    "county": "Broward",
-    "agency": "City of Tamarac",
-    "title": "RealVNC Connect Enterprise Subscription Renewal",
-    "category": "IT & Technology",
-    "due": "2027-01-11",
-    "url": "https://tamarac.bidsandtenders.net/Module/Tenders/en/Tender/Detail/708a8952-46fd-48af-9c9d-760c2acbc3f5"
+    "county": "Seminole",
+    "agency": "Seminole County BOCC",
+    "title": "Towing Junk & Abandoned Vehicles",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/seminolefl/projects/334529"
    },
    {
     "county": "Hillsborough",
     "agency": "City of Tampa",
-    "title": "Intent to Single Source Tampa Economic Dashboard Start-Up Ecosystem Data Software",
-    "category": "IT & Technology",
+    "title": "Overhead Door Services",
+    "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/337447"
+    "url": "https://procurement.opengov.com/portal/cityoftampa/projects/337409"
    },
    {
     "county": "Orange",
     "agency": "City of Orlando",
-    "title": "Purchase of Alfa Laval Replacement Belts",
-    "category": "Goods & Supplies",
+    "title": "Sublet Vehicle Repair",
+    "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/orlando/projects/336960"
+    "url": "https://procurement.opengov.com/portal/orlando/projects/328473"
    }
   ],
   "caption_default": "🦎 14 new government bids posted in Florida today, across 7 counties.\n\n📍 Miami-Dade: E26AV01 - Fueling Systems Consulting Services\n📍 Broward: RealVNC Connect Enterprise Subscription Renewal\n📍 Hillsborough: Intent to Single Source Tampa Economic Dashboard Start-Up Ecosystem Data Software\n\nAll 593 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -62,35 +62,27 @@
   "items": [
    {
     "county": "Orange",
-    "agency": "Greater Orlando Aviation Authority",
-    "title": "Express Baggage Handling Services Permit Application",
-    "category": "IT & Technology",
-    "due": "2027-10-30",
-    "url": "https://procurement.opengov.com/portal/goaa"
-   },
-   {
-    "county": "Orange",
-    "agency": "City of Orlando",
-    "title": "-THIS IS NOT A SOLICITATION- Apply to the CRA Residential Painting Program Contractor List",
-    "category": "Notices & Events",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/orlando/projects/330200"
-   },
-   {
-    "county": "Orange",
-    "agency": "City of Orlando",
-    "title": "5 Gallon Drinking Water Delivery and Coolers",
-    "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/orlando/projects/316541"
-   },
-   {
-    "county": "Orange",
     "agency": "Orange County BOCC",
-    "title": "Bonnie Brook Subdivision Drainage Improvements Engineering Design Services",
-    "category": "Engineering & Architecture",
+    "title": "Landscape Maintenance: Taft Area",
+    "category": "Facilities & Maintenance",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/316497"
+    "url": "https://procurement.opengov.com/portal/orangecountyfl/projects/299032"
+   },
+   {
+    "county": "Orange",
+    "agency": "City of Orlando",
+    "title": "Fire Extinguisher & Kitchen Hood Inspection",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/orlando/projects/298917"
+   },
+   {
+    "county": "Orange",
+    "agency": "City of Orlando",
+    "title": "Event Security & Venue Staffing",
+    "category": "Consulting & Professional Services",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/orlando/projects/322016"
    },
    {
     "county": "Orange",
