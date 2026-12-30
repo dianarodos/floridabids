@@ -17,36 +17,36 @@
   "counties": 7,
   "items": [
    {
-    "county": "Miami-Dade",
-    "agency": "Miami-Dade County",
-    "title": "E26SP02: Program Management Consultant",
-    "category": "Consulting & Professional Services",
-    "due": "2027-02-09",
-    "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-   },
-   {
-    "county": "Putnam",
-    "agency": "Putnam County BOCC",
-    "title": "West Putnam Athletic Complex Lighting Improvement Project",
-    "category": "Other",
-    "due": "2027-02-03",
-    "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
+    "county": "Polk",
+    "agency": "Polk County BOCC",
+    "title": "Mowing & Maintenance, Natural Resources Sites",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://www.polkfl.gov/bid-form/bid-27-025/"
    },
    {
     "county": "Lee",
     "agency": "City of Fort Myers",
-    "title": "Affordable Home Construction Program",
-    "category": "Construction",
+    "title": "Fleet Vehicle Washing and Cleaning Services",
+    "category": "Goods & Supplies",
     "due": "",
-    "url": "https://procurement.opengov.com/portal/cityftmyers/projects/336123"
+    "url": "https://procurement.opengov.com/portal/cityftmyers/projects/336128"
    },
    {
     "county": "Pinellas",
     "agency": "City of St. Petersburg",
-    "title": "HVAC, Residential Repairs and Maintenance, Jamestown Apartments",
+    "title": "HVAC & Residential Repairs, Jamestown Apts",
     "category": "Facilities & Maintenance",
     "due": "",
     "url": "https://procurement.opengov.com/portal/stpete/projects/328174"
+   },
+   {
+    "county": "Putnam",
+    "agency": "Putnam County BOCC",
+    "title": "Athletic Complex Lighting Improvements",
+    "category": "Other",
+    "due": "2027-02-03",
+    "url": "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
    }
   ],
   "caption_default": "🦎 11 new government bids posted in Florida today, across 7 counties.\n\n📍 Miami-Dade: E26SP02: Program Management Consultant\n📍 Putnam: West Putnam Athletic Complex Lighting Improvement Project\n📍 Lee: Affordable Home Construction Program\n\nAll 603 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
@@ -61,20 +61,12 @@
   "new_this_week": 5,
   "items": [
    {
-    "county": "Polk",
-    "agency": "City of Bartow",
-    "title": "Hardware, Tools, and General Maintenance Supplies and Equipment",
+    "county": "Charlotte",
+    "agency": "Charlotte County BOCC",
+    "title": "Fire/EMS Boots, Annual Contract",
     "category": "Goods & Supplies",
-    "due": "2031-10-20",
-    "url": "https://procurement.opengov.com/portal/bartowfl"
-   },
-   {
-    "county": "Pinellas",
-    "agency": "Pinellas County BOCC",
-    "title": "General Solicitation for Emergency/Disaster Response Goods & Services",
-    "category": "Goods & Supplies",
-    "due": "2029-07-31",
-    "url": "https://procurement.opengov.com/portal/pinellasfl"
+    "due": "2027-01-06",
+    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
    },
    {
     "county": "St. Johns",
@@ -85,20 +77,20 @@
     "url": "https://www.demandstar.com/app/limited/bids/561477/details"
    },
    {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Fire/EMS Forestry Compliant Boots - Annual Contract",
+    "county": "Polk",
+    "agency": "City of Bartow",
+    "title": "Hardware, Tools & Maintenance Supplies",
     "category": "Goods & Supplies",
-    "due": "2027-01-06",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271803?tp=D"
+    "due": "2031-10-20",
+    "url": "https://procurement.opengov.com/portal/bartowfl"
    },
    {
-    "county": "Brevard",
-    "agency": "Brevard Public Schools",
-    "title": "27-0597-SS-JD Switch Vehicles",
+    "county": "Pinellas",
+    "agency": "Pinellas County BOCC",
+    "title": "Emergency/Disaster Response Goods",
     "category": "Goods & Supplies",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/brevardschools/projects/326021"
+    "due": "2029-07-31",
+    "url": "https://procurement.opengov.com/portal/pinellasfl"
    }
   ],
   "caption_default": "🔎 Goods & Supplies: 100 open Florida bids, 5 new this week.\n\n• Polk: Hardware, Tools, and General Maintenance Supplies and Equipment\n• Pinellas: General Solicitation for Emergency/Disaster Response Goods & Services\n• St. Johns: Purchase of Filter Cloths for Anastasia Island WTP\n• Charlotte: Fire/EMS Forestry Compliant Boots - Annual Contract\n\nFilter by your business 👉 https://floridabids.org",
