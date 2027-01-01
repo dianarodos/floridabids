@@ -17,12 +17,28 @@
   "counties": 4,
   "items": [
    {
-    "county": "Charlotte",
-    "agency": "Charlotte County BOCC",
-    "title": "Bayshore Park Shoreline Construction Phase 1",
-    "category": "Construction",
-    "due": "2027-02-03",
-    "url": "https://purchasingbids.charlottecountyfl.gov/ContractsCatalogs/ShowDoc/271123?tp=D"
+    "county": "Polk",
+    "agency": "City of Winter Haven",
+    "title": "Citywide Pest Control Services",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/winterhavenfl/projects/324002"
+   },
+   {
+    "county": "Polk",
+    "agency": "City of Winter Haven",
+    "title": "Custodial Services, Water Department",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/winterhavenfl/projects/253136"
+   },
+   {
+    "county": "Orange",
+    "agency": "Greater Orlando Aviation Authority",
+    "title": "Fire Alarm Inspection & Repair (airport)",
+    "category": "Facilities & Maintenance",
+    "due": "",
+    "url": "https://procurement.opengov.com/portal/goaa/projects/333263"
    },
    {
     "county": "Miami-Dade",
@@ -31,22 +47,6 @@
     "category": "Other",
     "due": "2027-01-29",
     "url": "https://supplier.miamidade.gov/psc/EXTSUPP/SUPPLIER/ERP/c/SCP_PUBLIC_MENU_FL.SCP_PUB_BID_CMP_FL.GBL"
-   },
-   {
-    "county": "Orange",
-    "agency": "Greater Orlando Aviation Authority",
-    "title": "Fire Alarm System Inspection, Testing, Certification, Maintenance And Repair Services",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/goaa/projects/333263"
-   },
-   {
-    "county": "Polk",
-    "agency": "City of Winter Haven",
-    "title": "IFQ-27-05 Citywide Pest Control Services",
-    "category": "Facilities & Maintenance",
-    "due": "",
-    "url": "https://procurement.opengov.com/portal/winterhavenfl/projects/324002"
    }
   ],
   "caption_default": "🦎 5 new government bids posted in Florida today, across 4 counties.\n\n📍 Charlotte: Bayshore Park Shoreline Construction Phase 1\n📍 Miami-Dade: On-Site Laundromat Services\n📍 Orange: Fire Alarm System Inspection, Testing, Certification, Maintenance And Repair Services\n\nAll 585 open bids, free, updated every morning 👉 https://floridabids.org\n\n#FloridaBids #GovernmentContracts #RFP #SmallBusiness",
