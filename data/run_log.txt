@@ -8,19 +8,19 @@ Traceback (most recent call last):
               ^^^^^^^^^^^^^^
 AttributeError: 'NoneType' object has no attribute 'find_all'
 
-INFO run: columbia-county                  error      0.4s AttributeError: 'NoneType' object has no attribute 'find_all'
-INFO run: polk-county                      ok         0.4s 57
-INFO run: martin-demandstar                ok         0.5s 4
-INFO run: charlotte-county                 ok         0.7s 9
-INFO run: wilton-manors-civicplus          ok         0.7s 9
+INFO run: columbia-county                  error      0.3s AttributeError: 'NoneType' object has no attribute 'find_all'
+INFO run: martin-demandstar                ok         0.3s 4
+INFO run: polk-county                      ok         0.3s 57
+INFO run: charlotte-county                 ok         0.7s 10
+INFO run: wilton-manors-civicplus          ok         0.8s 9
 INFO run: sebastian-civicplus              empty      0.6s 0
-INFO run: fellsmere-govaccess              blocked    0.4s HTTP 403 from https://www.cityoffellsmere.org/rfps
-INFO run: jaxport                          empty      2.0s 0
-INFO run: putnam-county                    ok         2.3s 6
-INFO run: wellington-demandstar            ok         2.1s 3
-INFO run: westlake-govaccess               empty      0.8s 0
-INFO run: fort-pierce-civicplus            ok         0.7s 1
-INFO run: tamarac-bidsandtenders           ok         2.4s 4
+INFO run: fellsmere-govaccess              blocked    0.3s HTTP 403 from https://www.cityoffellsmere.org/rfps
+INFO run: jaxport                          empty      1.7s 0
+INFO run: westlake-govaccess               empty      0.4s 0
+INFO run: putnam-county                    ok         2.2s 6
+INFO run: wellington-demandstar            ok         2.0s 3
+INFO run: fort-pierce-civicplus            ok         0.6s 1
+INFO run: tamarac-bidsandtenders           ok         2.2s 4
 ERROR run: fort-lauderdale-infor failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -30,45 +30,70 @@ Traceback (most recent call last):
     raise RuntimeError(f"expected JSON, got {r.headers.get('content-type')}: {r.text[:200]!r}") from None
 RuntimeError: expected JSON, got None: ''
 
-INFO run: fort-lauderdale-infor            error      2.3s RuntimeError: expected JSON, got None: ''
-INFO run: hillsboro-beach-watch            empty      0.5s 0
-INFO run: haverhill-watch                  empty      0.8s 0
+INFO run: fort-lauderdale-infor            error      2.2s RuntimeError: expected JSON, got None: ''
+INFO run: hillsboro-beach-watch            empty      0.6s 0
+INFO run: hypoluxo-govaccess               empty      0.6s 0
 INFO run: indiantown-govaccess             blocked    0.5s HTTP 403 from https://www.indiantownfl.gov/rfps
-INFO run: hypoluxo-govaccess               empty      0.8s 0
-INFO run: jupiter-inlet-colony-watch       empty      0.7s 0
-INFO run: lake-park-watch                  blocked    0.4s HTTP 403 from https://www.lakeparkflorida.gov/government/departments/town-clerk/bids-rfps/-folder-651
-INFO run: hallandale-beach-page            ok         1.8s 1
-INFO run: lake-clarke-shores-govaccess     blocked    0.6s HTTP 403 from https://www.townoflcs.gov/rfps
-INFO run: sunrise-demandstar               ok         4.1s 7
-INFO run: margate-civicplus                empty      0.7s 0
+INFO run: hallandale-beach-page            ok         2.0s 1
+INFO run: jupiter-inlet-colony-watch       empty      0.6s 0
+INFO run: duval-schools-demandstar         ok         4.3s 3
+INFO run: lake-clarke-shores-govaccess     blocked    0.7s HTTP 403 from https://www.townoflcs.gov/rfps
+INFO run: haverhill-watch                  empty      2.2s 0
+INFO run: lake-park-watch                  blocked    0.3s HTTP 403 from https://www.lakeparkflorida.gov/government/departments/town-clerk/bids-rfps/-folder-651
 INFO run: oakland-park-civicplus           empty      0.5s 0
-INFO run: pembroke-park-page               empty      0.5s 0
-INFO run: south-palm-beach-civicplus       empty      0.9s 0
+INFO run: south-palm-beach-civicplus       empty      0.4s 0
+INFO run: pembroke-park-page               empty      0.9s 0
+INFO run: brevard-vendorlink               ok         5.5s 35
+INFO run: margate-civicplus                empty      1.2s 0
 INFO run: highlands-bidnet                 empty      0.3s 0
-INFO run: lake-worth-beach-bidsandtenders  ok         2.3s 1
-INFO run: duval-schools-demandstar         ok         6.5s 3
+INFO run: sunrise-demandstar               ok         6.0s 7
+INFO run: lake-worth-beach-bidsandtenders  ok         2.2s 1
 INFO run: riviera-beach-bidnet             empty      2.0s 0
-INFO run: greenacres-demandstar            empty      6.2s 0
-INFO run: okeechobee-bidnet                empty      3.8s 0
-INFO run: highland-beach-demandstar        empty      7.8s 0
-INFO run: ace-theater-bidnet               empty      5.7s 0
-INFO run: pahokee-demandstar               empty      8.0s 0
+INFO run: greenacres-demandstar            empty      6.3s 0
+INFO run: okeechobee-bidnet                empty      3.6s 0
+INFO run: highland-beach-demandstar        empty      8.0s 0
+INFO run: ace-theater-bidnet               empty      5.5s 0
+INFO run: pahokee-demandstar               empty      7.8s 0
 INFO run: alachua-housing-bidnet           empty      6.0s 0
-INFO run: st-johns-demandstar              ok         9.6s 16
-INFO run: bal-harbour-bidnet               empty      7.7s 0
-INFO run: st-lucie-demandstar              ok        11.5s 3
+INFO run: st-johns-demandstar              ok         9.0s 16
+INFO run: bal-harbour-bidnet               empty      7.6s 0
+INFO run: st-lucie-demandstar              ok        10.9s 3
 INFO run: bay-county-bidnet                empty      7.9s 0
-INFO run: careersource-tampa-bay-bidnet    empty      9.7s 0
+INFO run: careersource-tampa-bay-bidnet    empty      9.6s 0
 INFO run: cfx-bidnet                       empty      9.9s 0
-INFO run: avon-park-bidnet                 empty     11.8s 0
+INFO run: avon-park-bidnet                 empty     11.6s 0
 INFO run: brooksville-bidnet               empty     12.0s 0
-INFO run: callaway-bidnet                  empty     13.7s 0
+INFO run: callaway-bidnet                  empty     13.6s 0
 INFO run: delray-beach-bidnet              empty     13.9s 0
-INFO run: fort-walton-beach-bidnet         empty     15.7s 0
+INFO run: fort-walton-beach-bidnet         empty     15.6s 0
 INFO run: hialeah-bidnet                   empty     16.0s 0
 INFO run: mary-esther-bidnet               empty     15.9s 0
 INFO run: miami-bidnet                     empty     16.0s 0
 INFO run: miami-beach-bidnet               empty     15.9s 0
+ERROR run: osceola-vendorlink failed:
+Traceback (most recent call last):
+  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
+    fresh = get_reader(src["reader"])(src)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/floridabids/floridabids/scraper/readers/vendorlink.py", line 57, in read
+    with pg.expect_navigation():
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 85, in __exit__
+    self._event.value
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 59, in value
+    raise exception
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 208, in continuation
+    event = await waiter.result()
+            ^^^^^^^^^^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until 'load'
+============================================================
+
+INFO run: osceola-vendorlink               error     35.1s TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until 'load'
+============================================================
 INFO run: milton-bidnet                    empty     16.0s 0
 INFO run: north-miami-beach-bidnet         empty     15.9s 0
 INFO run: pensacola-bidnet                 empty     16.0s 0
@@ -104,47 +129,6 @@ INFO run: lutheran-services-bidnet         empty     16.0s 0
 INFO run: mbvca-bidnet                     empty     16.0s 0
 INFO run: mdc-bidnet                       empty     16.0s 0
 INFO run: miami-hcd-bidnet                 empty     16.0s 0
-INFO run: langd-bidnet                     empty     16.0s 0
-ERROR run: brevard-vendorlink failed:
-Traceback (most recent call last):
-  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
-    fresh = get_reader(src["reader"])(src)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/floridabids/floridabids/scraper/readers/vendorlink.py", line 30, in read
-    with browser.page(src["url"], wait_for="select[id$='ddlStatus']") as pg:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/contextlib.py", line 137, in __enter__
-    return next(self.gen)
-           ^^^^^^^^^^^^^^
-  File "/home/runner/work/floridabids/floridabids/scraper/browser.py", line 37, in page
-    raise RuntimeError(f"{type(e).__name__} on {pg.url} - page title {_safe(pg.title)!r}, "
-RuntimeError: TimeoutError on about:blank - page title '', text ''
-
-INFO run: brevard-vendorlink               error    921.3s RuntimeError: TimeoutError on about:blank - page title '', text ''
-ERROR run: osceola-vendorlink failed:
-Traceback (most recent call last):
-  File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
-    fresh = get_reader(src["reader"])(src)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/floridabids/floridabids/scraper/readers/vendorlink.py", line 57, in read
-    with pg.expect_navigation():
-         ^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 85, in __exit__
-    self._event.value
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 59, in value
-    raise exception
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 208, in continuation
-    event = await waiter.result()
-            ^^^^^^^^^^^^^^^^^^^^^
-playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded.
-=========================== logs ===========================
-waiting for navigation until 'load'
-============================================================
-
-INFO run: osceola-vendorlink               error     36.3s TimeoutError: Timeout 30000ms exceeded.
-=========================== logs ===========================
-waiting for navigation until 'load'
-============================================================
 ERROR run: lake-county failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -170,7 +154,8 @@ Traceback (most recent call last):
     raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
 playwright._impl._errors.TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
 
-INFO run: lake-county                      error     61.4s TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
+INFO run: lake-county                      error     61.2s TimeoutError: Page.wait_for_function: Timeout 60000ms exceeded.
+INFO run: langd-bidnet                     empty     16.0s 0
 ERROR run: jacksonville-oracle failed:
 Traceback (most recent call last):
   File "/home/runner/work/floridabids/floridabids/run.py", line 82, in read_one
@@ -184,15 +169,13 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^
   File "/home/runner/work/floridabids/floridabids/scraper/browser.py", line 37, in page
     raise RuntimeError(f"{type(e).__name__} on {pg.url} - page title {_safe(pg.title)!r}, "
-RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=dd572rw7g536wn_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
+RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=owablh377ua90b_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
 
-INFO run: jacksonville-oracle              error     62.2s RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=dd572rw7g536wn_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
-INFO run: palm-beach-vss                   empty     75.1s 0
-INFO run: miami-dade-informs               ok         7.2s 21
-INFO run: sources done in 1164s
-INFO scraper.emails: unparsed alert from GoBonfire.com: 'Hillsborough County has invited you to the 2 projects' links to ['bonfirehub-us-org-logos.s3.amazonaws.com', 'ea.pstmrk.it', 'hillsboroughcounty.bonfirehub.com', 'www.w3.org']
-INFO run: open bids: 602 across 34 counties (removed 370 closed)
-social: 9 new today; am=new_today pm=closing_soon
+INFO run: jacksonville-oracle              error     61.9s RuntimeError: TimeoutError on https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179&_adf.ctrl-state=owablh377ua90b_4 - page title 'Solicitation Abstracts', text 'Skip to main content Sign In Solicitation Abstracts Time Zone US Eastern Time'
+INFO run: palm-beach-vss                   empty     70.5s 0
+INFO run: miami-dade-informs               ok         7.9s 22
+INFO run: sources done in 242s
+INFO scraper.emails: unparsed alert from GoBonfire.com: 'Hillsborough County has invited you to Aluminum Sulfate, Liquid' links to ['bonfirehub-us-org-logos.s3.amazonaws.com', 'ea.pstmrk.it', 'hillsboroughcounty.bonfirehub.com', 'www.w3.org']
+INFO run: open bids: 585 across 34 counties (removed 413 closed)
+social: 5 new today; am=new_today pm=week_recap
 INFO report: REPORT_EMAIL / BREVO_API_KEY not set; no report sent
-INFO digest: no new bids in s***@outlook.com's counties; daily email skipped
-INFO digest: digest: 28 sent, 0 failed (daily)
